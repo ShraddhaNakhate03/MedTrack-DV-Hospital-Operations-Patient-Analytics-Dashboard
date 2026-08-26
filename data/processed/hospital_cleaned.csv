@@ -1,0 +1,985 @@
+Patient_ID,Age,Gender,Condition,Medication,Admission_Date,Discharge_Date,Patient_State,Year_of_Admission,Length_of_Stay,Readmission,Outcome,Satisfaction,Insurance_Claimed,Total_Cost,Patient Admission Time,Patient Race,Department Referral,Patient Admission Flag,Patient Satisfaction Score,Patient Waittime,Calculated_LOS
+1,45,Female,Heart Disease,Angioplasty,2024-02-07,2024-02-12,Kerala,2024,5,No,Recovered,4,Yes,15000,9:25:00 AM,African American,General Medicine,Not Admission,5.0,32,5
+2,60,Male,Diabetes,Insulin Therapy,2023-03-11,2023-03-14,Goa,2023,3,Yes,Stable,3,No,2000,4:42:00 PM,Asian,Orthopedics,Not Admission,5.0,22,3
+3,32,Female,Fractured Arm,X-Ray and Splint,2025-01-02,2025-01-03,Maharastra,2025,1,No,Recovered,5,Yes,500,12:14:00 AM,White,General Practice,Not Admission,5.0,16,1
+4,75,Male,Stroke,CT Scan and Medication,2023-12-30,2024-01-06,Manipur,2023,7,Yes,Stable,2,No,10000,8:33:00 PM,African American,General Practice,Admission,5.0,38,7
+5,50,Female,Cancer,Surgery and Chemotherapy,2022-05-10,2022-05-20,Mizoram,2022,10,No,Recovered,4,No,25000,7:25:00 PM,African American,General Medicine,Admission,5.0,36,10
+6,68,Male,Hypertension,Medication and Counseling,2025-06-27,2025-06-29,Sikkim,2025,2,No,Stable,4,Yes,1000,12:05:00 PM,Asian,General Medicine,Not Admission,5.0,52,2
+7,55,Female,Appendicitis,Appendectomy,2023-12-13,2023-12-17,Karnataka,2023,4,No,Recovered,3,No,8000,5:25:00 PM,White,General Practice,Not Admission,5.0,57,4
+8,40,Male,Fractured Leg,Cast and Physical Therapy,2022-07-28,2022-08-03,Gujarat,2022,6,No,Recovered,4,Yes,3000,7:46:00 PM,Two or More Races,General Practice,Not Admission,5.0,13,6
+9,70,Female,Heart Attack,Cardiac Catheterization,2023-05-11,2023-05-19,Kerala,2023,8,Yes,Stable,2,No,18000,12:34:00 PM,Two or More Races,General Practice,Not Admission,5.0,48,8
+10,25,Male,Allergic Reaction,Epinephrine Injection,2023-04-25,2023-04-26,Kerala,2023,1,No,Recovered,5,No,100,1:14:00 PM,African American,General Practice,Admission,6.0,14,1
+11,48,Female,Respiratory Infection,Antibiotics and Rest,2024-03-28,2024-03-30,Delhi,2024,2,No,Stable,4,No,800,9:47:00 AM,White,General Medicine,Admission,5.0,15,2
+12,65,Male,Prostate Cancer,Radiation Therapy,2025-05-05,2025-05-14,Delhi,2025,9,No,Recovered,3,No,20000,12:57:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,17,9
+13,30,Female,Childbirth,Delivery and Postnatal Care,2025-10-04,2025-10-07,Bihar,2025,3,No,Recovered,4,No,12000,12:34:00 PM,Two or More Races,General Medicine,Admission,7.0,35,3
+14,52,Male,Kidney Stones,Lithotripsy,2025-09-24,2025-09-28,Delhi,2025,4,No,Recovered,3,No,6000,2:00:00 PM,White,General Practice,Admission,5.0,56,4
+15,58,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-10-28,2023-11-02,Chandigarh,2023,5,No,Stable,4,No,4000,10:47:00 AM,Native American/Alaska Native,General Medicine,Not Admission,2.0,42,5
+16,55,Female,Heart Disease,Angioplasty,2022-10-27,2022-11-02,Nagaland,2022,6,Yes,Recovered,3,Yes,15000,11:18:00 AM,White,General Medicine,Not Admission,5.0,45,6
+17,62,Male,Diabetes,Insulin Therapy,2022-07-04,2022-07-08,Goa,2022,4,No,Stable,4,No,2000,2:19:00 AM,White,General Medicine,Admission,5.0,17,4
+18,35,Female,Fractured Arm,X-Ray and Splint,2025-10-25,2025-10-27,Maharastra,2025,2,Yes,Recovered,5,Yes,500,6:44:00 AM,African American,General Medicine,Not Admission,5.0,43,2
+19,78,Male,Stroke,CT Scan and Medication,2022-04-24,2022-05-02,Tripura,2022,8,No,Stable,2,No,10000,9:54:00 PM,Declined to Identify,General Medicine,Not Admission,5.0,26,8
+20,53,Female,Cancer,Surgery and Chemotherapy,2024-01-29,2024-02-09,Meghalaya,2024,11,Yes,Recovered,4,Yes,25000,7:15:00 PM,Declined to Identify,Orthopedics,Not Admission,5.0,36,11
+21,72,Male,Hypertension,Medication and Counseling,2023-07-16,2023-07-19,Goa,2023,3,No,Stable,4,No,1000,3:09:00 PM,Asian,General Medicine,Not Admission,5.0,60,3
+22,60,Female,Appendicitis,Appendectomy,2022-01-17,2022-01-22,Kerala,2022,5,Yes,Recovered,3,No,8000,1:19:00 PM,African American,General Medicine,Admission,5.0,53,5
+23,45,Male,Fractured Leg,Cast and Physical Therapy,2024-04-20,2024-04-27,Gujarat,2024,7,No,Recovered,4,No,3000,3:28:00 PM,Asian,General Medicine,Not Admission,5.0,55,7
+24,75,Female,Heart Attack,Cardiac Catheterization,2024-07-16,2024-07-25,West Bengal,2024,9,Yes,Stable,2,Yes,18000,11:21:00 PM,African American,General Medicine,Admission,5.0,54,9
+25,28,Male,Allergic Reaction,Epinephrine Injection,2023-09-23,2023-09-25,Kerala,2023,2,No,Recovered,5,Yes,100,6:46:00 PM,African American,General Medicine,Admission,5.0,29,2
+26,52,Female,Respiratory Infection,Antibiotics and Rest,2025-02-25,2025-02-28,Jammu & Kashmir,2025,3,No,Stable,4,Yes,800,12:28:00 PM,African American,General Medicine,Not Admission,3.0,37,3
+27,67,Male,Prostate Cancer,Radiation Therapy,2023-08-09,2023-08-19,Assam,2023,10,No,Recovered,3,Yes,20000,9:24:00 PM,Asian,General Medicine,Not Admission,5.0,40,10
+28,35,Female,Childbirth,Delivery and Postnatal Care,2022-04-05,2022-04-09,Uttar Pradesh,2022,4,No,Recovered,4,No,12000,7:25:00 PM,African American,Orthopedics,Admission,5.0,59,4
+29,50,Male,Kidney Stones,Lithotripsy,2023-06-18,2023-06-23,Punjab,2023,5,No,Recovered,3,Yes,6000,12:20:00 AM,Declined to Identify,General Practice,Not Admission,0.0,50,5
+30,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-04-29,2023-05-05,Chandigarh,2023,6,No,Stable,4,Yes,4000,10:31:00 PM,African American,General Medicine,Not Admission,5.0,23,6
+31,48,Female,Heart Disease,Angioplasty,2025-05-18,2025-05-25,Himachal Pradesh,2025,7,Yes,Recovered,4,Yes,15000,8:49:00 PM,African American,General Medicine,Admission,5.0,36,7
+32,65,Male,Diabetes,Insulin Therapy,2024-07-22,2024-07-27,Puducherry,2024,5,No,Stable,3,No,2000,11:47:00 AM,White,General Medicine,Admission,5.0,51,5
+33,30,Female,Fractured Arm,X-Ray and Splint,2022-10-18,2022-10-21,Himachal Pradesh,2022,3,No,Recovered,5,No,500,3:12:00 AM,Native American/Alaska Native,Orthopedics,Not Admission,5.0,56,3
+34,70,Male,Stroke,CT Scan and Medication,2025-02-07,2025-02-16,Manipur,2025,9,Yes,Stable,2,No,10000,8:08:00 AM,African American,General Medicine,Admission,5.0,36,9
+35,55,Female,Cancer,Surgery and Chemotherapy,2024-03-01,2024-03-13,Assam,2024,12,No,Recovered,4,No,25000,8:29:00 PM,White,General Medicine,Not Admission,5.0,19,12
+36,68,Male,Hypertension,Medication and Counseling,2022-08-10,2022-08-14,Punjab,2022,4,No,Stable,4,Yes,1000,9:07:00 PM,White,General Medicine,Admission,5.0,20,4
+37,45,Female,Appendicitis,Appendectomy,2024-08-19,2024-08-25,Andhra Pradesh,2024,6,No,Recovered,3,Yes,8000,7:54:00 AM,White,General Medicine,Not Admission,5.0,11,6
+38,40,Male,Fractured Leg,Cast and Physical Therapy,2022-09-19,2022-09-27,Puducherry,2022,8,No,Recovered,4,No,3000,10:49:00 PM,White,General Medicine,Not Admission,5.0,45,8
+39,78,Female,Heart Attack,Cardiac Catheterization,2022-04-21,2022-05-01,Kerala,2022,10,Yes,Stable,2,Yes,18000,10:55:00 AM,Asian,Physiotherapy,Admission,5.0,18,10
+40,25,Male,Allergic Reaction,Epinephrine Injection,2024-03-20,2024-03-23,Tamil Nadu,2024,3,No,Recovered,5,No,100,9:28:00 PM,Pacific Islander,General Practice,Admission,1.0,34,3
+41,52,Female,Respiratory Infection,Antibiotics and Rest,2023-11-06,2023-11-10,Meghalaya,2023,4,No,Stable,4,No,800,8:03:00 AM,African American,Orthopedics,Admission,5.0,53,4
+42,58,Male,Prostate Cancer,Radiation Therapy,2025-12-26,2026-01-06,Delhi,2025,11,No,Recovered,3,No,20000,12:34:00 AM,Declined to Identify,Orthopedics,Not Admission,4.0,28,11
+43,32,Female,Childbirth,Delivery and Postnatal Care,2025-07-07,2025-07-12,Madhya Pradesh,2025,5,No,Recovered,4,No,12000,9:28:00 AM,Pacific Islander,General Medicine,Admission,7.0,34,5
+44,55,Male,Kidney Stones,Lithotripsy,2025-08-06,2025-08-12,Delhi,2025,6,No,Recovered,3,Yes,6000,7:51:00 AM,African American,General Medicine,Admission,5.0,22,6
+45,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-07-25,2025-08-01,Odisha,2025,7,No,Stable,4,No,4000,4:04:00 AM,African American,Orthopedics,Not Admission,10.0,20,7
+46,55,Female,Heart Disease,Angioplasty,2023-10-28,2023-11-05,Punjab,2023,8,Yes,Recovered,3,No,15000,5:41:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,23,8
+47,62,Male,Diabetes,Insulin Therapy,2024-07-15,2024-07-21,Goa,2024,6,No,Stable,4,No,2000,8:03:00 AM,Pacific Islander,Physiotherapy,Not Admission,5.0,29,6
+48,35,Female,Fractured Arm,X-Ray and Splint,2023-07-12,2023-07-16,Maharastra,2023,4,Yes,Recovered,5,No,500,10:42:00 AM,African American,General Medicine,Admission,5.0,25,4
+49,78,Male,Stroke,CT Scan and Medication,2025-10-26,2025-11-05,Assam,2025,10,No,Stable,2,No,10000,5:05:00 PM,Two or More Races,General Practice,Not Admission,5.0,46,10
+50,53,Female,Cancer,Surgery and Chemotherapy,2025-03-05,2025-03-18,Mizoram,2025,13,Yes,Recovered,4,No,25000,6:09:00 PM,White,Orthopedics,Not Admission,5.0,20,13
+51,72,Male,Hypertension,Medication and Counseling,2024-04-27,2024-05-02,Kerala,2024,5,No,Stable,4,Yes,1000,12:22:00 AM,African American,General Medicine,Admission,5.0,36,5
+52,60,Female,Appendicitis,Appendectomy,2025-04-11,2025-04-18,Andhra Pradesh,2025,7,Yes,Recovered,3,Yes,8000,8:30:00 PM,Two or More Races,Renal,Admission,8.0,26,7
+53,45,Male,Fractured Leg,Cast and Physical Therapy,2023-08-13,2023-08-22,Punjab,2023,9,No,Recovered,4,No,3000,6:13:00 PM,White,Orthopedics,Not Admission,2.0,36,9
+54,75,Female,Heart Attack,Cardiac Catheterization,2022-02-11,2022-02-22,Kerala,2022,11,Yes,Stable,2,No,18000,3:10:00 PM,Native American/Alaska Native,General Medicine,Admission,5.0,57,11
+55,28,Male,Allergic Reaction,Epinephrine Injection,2025-01-17,2025-01-21,Madhya Pradesh,2025,4,No,Recovered,5,Yes,100,1:53:00 AM,White,Orthopedics,Admission,5.0,11,4
+56,52,Female,Respiratory Infection,Antibiotics and Rest,2024-05-09,2024-05-14,Delhi,2024,5,No,Stable,4,Yes,800,8:55:00 AM,Two or More Races,General Practice,Not Admission,5.0,10,5
+57,67,Male,Prostate Cancer,Radiation Therapy,2024-02-16,2024-02-28,Maharastra,2024,12,No,Recovered,3,No,20000,11:09:00 PM,Two or More Races,Orthopedics,Admission,5.0,17,12
+58,35,Female,Childbirth,Delivery and Postnatal Care,2023-11-29,2023-12-05,Uttar Pradesh,2023,6,No,Recovered,4,No,12000,1:18:00 AM,Native American/Alaska Native,General Medicine,Admission,6.0,59,6
+59,50,Male,Kidney Stones,Lithotripsy,2024-10-03,2024-10-10,Rajasthan,2024,7,No,Recovered,3,No,6000,10:44:00 PM,Two or More Races,General Practice,Admission,5.0,14,7
+60,48,Female,Heart Disease,Angioplasty,2024-08-04,2024-08-13,Kerala,2024,9,Yes,Recovered,4,No,15000,6:27:00 PM,Asian,General Medicine,Not Admission,5.0,43,9
+61,65,Male,Diabetes,Insulin Therapy,2025-02-09,2025-02-16,Puducherry,2025,7,No,Stable,3,Yes,2000,6:23:00 AM,African American,General Practice,Admission,5.0,10,7
+62,30,Female,Fractured Arm,X-Ray and Splint,2024-01-21,2024-01-26,Maharastra,2024,5,No,Recovered,5,No,500,4:33:00 AM,Asian,General Practice,Not Admission,5.0,58,5
+63,70,Male,Stroke,CT Scan and Medication,2023-05-25,2023-06-05,Mizoram,2023,11,Yes,Stable,2,No,10000,11:54:00 AM,Native American/Alaska Native,General Medicine,Admission,5.0,27,11
+64,55,Female,Cancer,Surgery and Chemotherapy,2024-02-06,2024-02-20,Mizoram,2024,14,No,Recovered,4,Yes,25000,7:30:00 PM,White,Orthopedics,Admission,5.0,11,14
+65,68,Male,Hypertension,Medication and Counseling,2023-10-04,2023-10-10,Kerala,2023,6,No,Stable,4,No,1000,12:52:00 AM,White,General Medicine,Admission,5.0,49,6
+66,45,Female,Appendicitis,Appendectomy,2022-01-19,2022-01-27,Kerala,2022,8,No,Recovered,3,No,8000,5:51:00 PM,Declined to Identify,General Medicine,Not Admission,5.0,36,8
+67,40,Male,Fractured Leg,Cast and Physical Therapy,2024-04-17,2024-04-27,Puducherry,2024,10,No,Recovered,4,No,3000,9:10:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,43,10
+68,78,Female,Heart Attack,Cardiac Catheterization,2025-12-10,2025-12-22,West Bengal,2025,12,Yes,Stable,2,Yes,18000,9:39:00 PM,White,General Medicine,Admission,7.0,56,12
+69,25,Male,Allergic Reaction,Epinephrine Injection,2023-04-20,2023-04-25,Madhya Pradesh,2023,5,No,Recovered,5,No,100,4:09:00 AM,African American,General Medicine,Admission,5.0,34,5
+70,52,Female,Respiratory Infection,Antibiotics and Rest,2024-04-15,2024-04-21,Delhi,2024,6,No,Stable,4,No,800,12:47:00 PM,African American,Gastroenterology,Not Admission,2.0,50,6
+71,58,Male,Prostate Cancer,Radiation Therapy,2023-10-24,2023-11-06,Delhi,2023,13,No,Recovered,3,No,20000,10:42:00 AM,Two or More Races,General Medicine,Not Admission,5.0,48,13
+72,32,Female,Childbirth,Delivery and Postnatal Care,2024-02-12,2024-02-19,Uttar Pradesh,2024,7,No,Recovered,4,Yes,12000,4:03:00 AM,Two or More Races,General Medicine,Admission,5.0,22,7
+73,55,Male,Kidney Stones,Lithotripsy,2024-07-25,2024-08-02,Gujarat,2024,8,No,Recovered,3,No,6000,5:22:00 AM,Two or More Races,General Medicine,Not Admission,5.0,57,8
+74,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-09-19,2023-09-28,Odisha,2023,9,No,Stable,4,No,4000,3:46:00 AM,African American,Gastroenterology,Not Admission,9.0,45,9
+75,55,Female,Heart Disease,Angioplasty,2025-12-04,2025-12-14,Kerala,2025,10,Yes,Recovered,3,No,15000,11:43:00 AM,African American,General Practice,Admission,8.0,42,10
+76,62,Male,Diabetes,Insulin Therapy,2025-09-09,2025-09-17,Kerala,2025,8,No,Stable,4,Yes,2000,2:42:00 AM,African American,General Medicine,Admission,8.0,30,8
+77,35,Female,Fractured Arm,X-Ray and Splint,2022-02-19,2022-02-25,Himachal Pradesh,2022,6,Yes,Recovered,5,Yes,500,1:11:00 AM,Asian,General Medicine,Admission,5.0,25,6
+78,78,Male,Stroke,CT Scan and Medication,2025-04-20,2025-05-02,Manipur,2025,12,No,Stable,2,Yes,10000,9:13:00 PM,Declined to Identify,General Practice,Admission,5.0,10,12
+79,53,Female,Cancer,Surgery and Chemotherapy,2022-05-30,2022-06-14,Meghalaya,2022,15,Yes,Recovered,4,No,25000,10:33:00 AM,White,General Practice,Not Admission,5.0,58,15
+80,72,Male,Hypertension,Medication and Counseling,2022-01-07,2022-01-14,Kerala,2022,7,No,Stable,4,Yes,1000,12:09:00 AM,African American,General Practice,Not Admission,5.0,53,7
+81,60,Female,Appendicitis,Appendectomy,2025-04-26,2025-05-05,Karnataka,2025,9,Yes,Recovered,3,No,8000,7:26:00 AM,White,Orthopedics,Not Admission,5.0,55,9
+82,45,Male,Fractured Leg,Cast and Physical Therapy,2025-12-10,2025-12-21,Puducherry,2025,11,No,Recovered,4,No,3000,8:27:00 PM,White,Orthopedics,Not Admission,5.0,19,11
+83,75,Female,Heart Attack,Cardiac Catheterization,2022-11-25,2022-12-08,Punjab,2022,13,Yes,Stable,2,No,18000,8:42:00 PM,Asian,General Practice,Not Admission,6.0,37,13
+84,28,Male,Allergic Reaction,Epinephrine Injection,2023-06-30,2023-07-06,Tamil Nadu,2023,6,No,Recovered,5,No,100,6:34:00 AM,Asian,General Medicine,Admission,5.0,49,6
+85,52,Female,Respiratory Infection,Antibiotics and Rest,2025-05-24,2025-05-31,Meghalaya,2025,7,No,Stable,4,Yes,800,10:08:00 PM,African American,General Medicine,Not Admission,5.0,11,7
+86,67,Male,Prostate Cancer,Radiation Therapy,2025-09-24,2025-10-08,Assam,2025,14,No,Recovered,3,Yes,20000,8:58:00 PM,Two or More Races,General Practice,Not Admission,5.0,18,14
+87,35,Female,Childbirth,Delivery and Postnatal Care,2023-10-09,2023-10-17,Bihar,2023,8,No,Recovered,4,Yes,12000,2:15:00 AM,Two or More Races,Orthopedics,Admission,5.0,12,8
+88,50,Male,Kidney Stones,Lithotripsy,2023-07-07,2023-07-16,Gujarat,2023,9,No,Recovered,3,No,6000,1:35:00 AM,Asian,General Practice,Admission,5.0,17,9
+89,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-05-23,2025-06-02,Chandigarh,2025,10,No,Stable,4,Yes,4000,5:52:00 PM,Two or More Races,General Medicine,Admission,5.0,17,10
+90,48,Female,Heart Disease,Angioplasty,2024-12-12,2024-12-23,Kerala,2024,11,Yes,Recovered,4,Yes,15000,5:25:00 PM,African American,Cardiology,Admission,5.0,42,11
+91,65,Male,Diabetes,Insulin Therapy,2025-12-18,2025-12-27,Kerala,2025,9,No,Stable,3,No,2000,7:47:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,42,9
+92,30,Female,Fractured Arm,X-Ray and Splint,2023-04-22,2023-04-29,Haryana,2023,7,No,Recovered,5,No,500,10:09:00 PM,Two or More Races,General Medicine,Not Admission,5.0,30,7
+93,70,Male,Stroke,CT Scan and Medication,2022-11-19,2022-12-02,Manipur,2022,13,Yes,Stable,2,No,10000,12:42:00 AM,Declined to Identify,General Medicine,Admission,5.0,57,13
+94,55,Female,Cancer,Surgery and Chemotherapy,2022-02-20,2022-03-08,Assam,2022,16,No,Recovered,4,No,25000,12:26:00 AM,Two or More Races,General Medicine,Not Admission,5.0,47,16
+95,68,Male,Hypertension,Medication and Counseling,2022-10-01,2022-10-09,Punjab,2022,8,No,Stable,4,Yes,1000,6:03:00 PM,Two or More Races,General Medicine,Admission,5.0,30,8
+96,45,Female,Appendicitis,Appendectomy,2022-09-03,2022-09-13,Tamil Nadu,2022,10,No,Recovered,3,No,8000,11:51:00 AM,African American,General Medicine,Admission,5.0,39,10
+97,40,Male,Fractured Leg,Cast and Physical Therapy,2022-09-25,2022-10-07,Gujarat,2022,12,No,Recovered,4,No,3000,8:51:00 AM,Native American/Alaska Native,General Medicine,Not Admission,5.0,33,12
+98,78,Female,Heart Attack,Cardiac Catheterization,2022-11-01,2022-11-15,Punjab,2022,14,Yes,Stable,2,No,18000,12:43:00 AM,Declined to Identify,General Medicine,Admission,0.0,38,14
+99,25,Male,Allergic Reaction,Epinephrine Injection,2022-11-29,2022-12-06,Kerala,2022,7,No,Recovered,5,Yes,100,3:15:00 PM,Asian,General Medicine,Admission,5.0,19,7
+100,52,Female,Respiratory Infection,Antibiotics and Rest,2024-11-28,2024-12-06,Jammu & Kashmir,2024,8,No,Stable,4,No,800,3:14:00 AM,White,General Medicine,Not Admission,5.0,49,8
+101,58,Male,Prostate Cancer,Radiation Therapy,2023-11-19,2023-12-04,Karnataka,2023,15,No,Recovered,3,Yes,20000,1:44:00 AM,African American,Neurology,Not Admission,5.0,20,15
+102,32,Female,Childbirth,Delivery and Postnatal Care,2023-10-05,2023-10-14,Bihar,2023,9,No,Recovered,4,No,12000,1:50:00 PM,Two or More Races,General Medicine,Admission,3.0,44,9
+103,55,Male,Kidney Stones,Lithotripsy,2024-09-02,2024-09-12,Delhi,2024,10,No,Recovered,3,No,6000,3:18:00 AM,White,General Medicine,Not Admission,8.0,16,10
+104,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-08-27,2024-09-07,Tamil Nadu,2024,11,No,Stable,4,No,4000,11:24:00 PM,Two or More Races,General Practice,Not Admission,5.0,35,11
+105,55,Female,Heart Disease,Angioplasty,2025-08-07,2025-08-19,Punjab,2025,12,Yes,Recovered,3,Yes,15000,6:16:00 AM,African American,General Medicine,Admission,0.0,40,12
+106,62,Male,Diabetes,Insulin Therapy,2024-04-02,2024-04-12,Kerala,2024,10,No,Stable,4,No,2000,3:30:00 PM,White,Physiotherapy,Admission,5.0,25,10
+107,35,Female,Fractured Arm,X-Ray and Splint,2024-05-19,2024-05-27,Maharastra,2024,8,Yes,Recovered,5,No,500,3:48:00 PM,Asian,Orthopedics,Not Admission,10.0,34,8
+108,78,Male,Stroke,CT Scan and Medication,2022-06-03,2022-06-17,Manipur,2022,14,No,Stable,2,No,10000,12:08:00 PM,Declined to Identify,Gastroenterology,Admission,5.0,22,14
+109,53,Female,Cancer,Surgery and Chemotherapy,2023-07-21,2023-08-07,Nagaland,2023,17,Yes,Recovered,4,No,25000,7:01:00 AM,Asian,General Medicine,Not Admission,5.0,36,17
+110,72,Male,Hypertension,Medication and Counseling,2023-04-02,2023-04-11,Punjab,2023,9,No,Stable,4,Yes,1000,2:18:00 AM,Two or More Races,General Practice,Not Admission,3.0,60,9
+111,60,Female,Appendicitis,Appendectomy,2024-04-28,2024-05-09,Kerala,2024,11,Yes,Recovered,3,Yes,8000,11:38:00 PM,White,General Medicine,Not Admission,5.0,20,11
+112,45,Male,Fractured Leg,Cast and Physical Therapy,2025-01-08,2025-01-21,Gujarat,2025,13,No,Recovered,4,No,3000,6:06:00 PM,Asian,General Medicine,Admission,10.0,54,13
+113,75,Female,Heart Attack,Cardiac Catheterization,2024-08-23,2024-09-07,Punjab,2024,15,Yes,Stable,2,Yes,18000,7:44:00 PM,African American,Orthopedics,Admission,5.0,10,15
+114,28,Male,Allergic Reaction,Epinephrine Injection,2025-07-31,2025-08-08,Kerala,2025,8,No,Recovered,5,No,100,1:37:00 AM,White,Neurology,Not Admission,5.0,56,8
+115,52,Female,Respiratory Infection,Antibiotics and Rest,2023-05-10,2023-05-19,Puducherry,2023,9,No,Stable,4,No,800,7:52:00 PM,African American,General Practice,Not Admission,7.0,51,9
+116,67,Male,Prostate Cancer,Radiation Therapy,2025-11-08,2025-11-24,Assam,2025,16,No,Recovered,3,No,20000,7:19:00 PM,White,Renal,Admission,5.0,44,16
+117,35,Female,Childbirth,Delivery and Postnatal Care,2024-08-16,2024-08-26,Rajasthan,2024,10,No,Recovered,4,Yes,12000,5:03:00 AM,African American,Orthopedics,Not Admission,5.0,46,10
+118,50,Male,Kidney Stones,Lithotripsy,2024-06-06,2024-06-17,Delhi,2024,11,No,Recovered,3,No,6000,2:46:00 PM,Declined to Identify,General Medicine,Not Admission,5.0,55,11
+119,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-12-21,2026-01-02,Tamil Nadu,2025,12,No,Stable,4,No,4000,8:06:00 AM,White,General Medicine,Admission,3.0,23,12
+120,65,Male,Diabetes,Insulin Therapy,2025-01-15,2025-01-26,Puducherry,2025,11,No,Stable,3,No,2000,2:47:00 AM,White,General Medicine,Admission,5.0,48,11
+121,30,Female,Fractured Arm,X-Ray and Splint,2025-02-18,2025-02-27,Maharastra,2025,9,No,Recovered,5,Yes,500,3:59:00 PM,White,Orthopedics,Not Admission,0.0,19,9
+122,70,Male,Stroke,CT Scan and Medication,2024-03-05,2024-03-20,Mizoram,2024,15,Yes,Stable,2,No,10000,4:39:00 AM,White,General Medicine,Not Admission,5.0,59,15
+123,55,Female,Cancer,Surgery and Chemotherapy,2023-06-22,2023-07-10,Kerala,2023,18,No,Recovered,4,No,25000,7:39:00 AM,White,General Medicine,Admission,5.0,46,18
+124,68,Male,Hypertension,Medication and Counseling,2022-01-31,2022-02-10,Goa,2022,10,No,Stable,4,Yes,1000,2:33:00 AM,Pacific Islander,General Medicine,Not Admission,10.0,10,10
+125,45,Female,Appendicitis,Appendectomy,2025-05-10,2025-05-22,Karnataka,2025,12,No,Recovered,3,No,8000,10:14:00 AM,White,Gastroenterology,Admission,6.0,31,12
+126,40,Male,Fractured Leg,Cast and Physical Therapy,2023-11-19,2023-12-03,Puducherry,2023,14,No,Recovered,4,Yes,3000,11:02:00 AM,Pacific Islander,General Medicine,Admission,5.0,27,14
+127,78,Female,Heart Attack,Cardiac Catheterization,2022-11-06,2022-11-22,West Bengal,2022,16,Yes,Stable,2,No,18000,9:30:00 AM,White,General Medicine,Not Admission,4.0,57,16
+128,25,Male,Allergic Reaction,Epinephrine Injection,2023-12-17,2023-12-26,Kerala,2023,9,No,Recovered,5,Yes,100,9:57:00 PM,Declined to Identify,General Medicine,Admission,5.0,16,9
+129,52,Female,Respiratory Infection,Antibiotics and Rest,2022-01-01,2022-01-11,Jammu & Kashmir,2022,10,No,Stable,4,No,800,2:23:00 PM,Native American/Alaska Native,General Medicine,Admission,5.0,44,10
+130,58,Male,Prostate Cancer,Radiation Therapy,2023-03-20,2023-04-06,Delhi,2023,17,No,Recovered,3,Yes,20000,6:14:00 AM,White,Orthopedics,Admission,10.0,33,17
+131,32,Female,Childbirth,Delivery and Postnatal Care,2024-03-12,2024-03-23,Odisha,2024,11,No,Recovered,4,Yes,12000,8:36:00 PM,African American,General Medicine,Not Admission,5.0,35,11
+132,55,Male,Kidney Stones,Lithotripsy,2023-09-18,2023-09-30,Delhi,2023,12,No,Recovered,3,No,6000,1:59:00 AM,Native American/Alaska Native,General Medicine,Not Admission,3.0,37,12
+133,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-12-11,2022-12-24,Odisha,2022,13,No,Stable,4,Yes,4000,7:11:00 PM,Two or More Races,General Medicine,Admission,5.0,16,13
+134,55,Female,Heart Disease,Angioplasty,2024-11-28,2024-12-12,Tamil Nadu,2024,14,Yes,Recovered,3,No,15000,4:20:00 PM,African American,General Medicine,Not Admission,7.0,55,14
+135,62,Male,Diabetes,Insulin Therapy,2024-12-25,2025-01-06,Goa,2024,12,No,Stable,4,No,2000,1:41:00 AM,White,Orthopedics,Admission,5.0,59,12
+136,35,Female,Fractured Arm,X-Ray and Splint,2023-08-28,2023-09-07,Himachal Pradesh,2023,10,Yes,Recovered,5,Yes,500,7:25:00 AM,African American,General Medicine,Admission,5.0,55,10
+137,78,Male,Stroke,CT Scan and Medication,2024-08-30,2024-09-15,Assam,2024,16,No,Stable,2,No,10000,11:12:00 AM,Declined to Identify,General Practice,Not Admission,5.0,25,16
+138,53,Female,Cancer,Surgery and Chemotherapy,2025-12-08,2025-12-27,Punjab,2025,19,Yes,Recovered,4,No,25000,2:39:00 AM,White,General Medicine,Not Admission,7.0,36,19
+139,72,Male,Hypertension,Medication and Counseling,2025-11-19,2025-11-30,Goa,2025,11,No,Stable,4,Yes,1000,5:08:00 PM,White,General Medicine,Admission,5.0,43,11
+140,60,Female,Appendicitis,Appendectomy,2022-11-17,2022-11-30,Karnataka,2022,13,Yes,Recovered,3,No,8000,4:39:00 PM,African American,General Medicine,Admission,5.0,27,13
+141,45,Male,Fractured Leg,Cast and Physical Therapy,2024-09-05,2024-09-20,Gujarat,2024,15,No,Recovered,4,Yes,3000,1:51:00 AM,Two or More Races,Orthopedics,Not Admission,0.0,24,15
+142,75,Female,Heart Attack,Cardiac Catheterization,2023-04-29,2023-05-16,Kerala,2023,17,Yes,Stable,2,No,18000,12:48:00 AM,African American,General Practice,Not Admission,5.0,33,17
+143,28,Male,Allergic Reaction,Epinephrine Injection,2023-07-22,2023-08-01,Kerala,2023,10,No,Recovered,5,No,100,9:32:00 AM,White,General Medicine,Admission,5.0,48,10
+144,52,Female,Respiratory Infection,Antibiotics and Rest,2025-09-13,2025-09-24,Delhi,2025,11,No,Stable,4,No,800,11:33:00 AM,Two or More Races,General Practice,Admission,5.0,30,11
+145,67,Male,Prostate Cancer,Radiation Therapy,2025-01-13,2025-01-31,Delhi,2025,18,No,Recovered,3,No,20000,4:20:00 PM,Native American/Alaska Native,General Practice,Not Admission,5.0,43,18
+146,35,Female,Childbirth,Delivery and Postnatal Care,2025-05-30,2025-06-11,Jharkhand,2025,12,No,Recovered,4,No,12000,3:26:00 AM,Two or More Races,General Practice,Admission,5.0,13,12
+147,50,Male,Kidney Stones,Lithotripsy,2022-10-09,2022-10-22,Punjab,2022,13,No,Recovered,3,No,6000,9:39:00 AM,Pacific Islander,General Practice,Not Admission,5.0,34,13
+148,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-07-01,2023-07-15,Chandigarh,2023,14,No,Stable,4,No,4000,8:53:00 AM,Two or More Races,General Medicine,Admission,5.0,31,14
+149,48,Female,Heart Disease,Angioplasty,2025-02-08,2025-02-23,Tamil Nadu,2025,15,Yes,Recovered,4,No,15000,1:06:00 PM,African American,General Medicine,Admission,5.0,48,15
+150,65,Male,Diabetes,Insulin Therapy,2024-06-07,2024-06-20,Puducherry,2024,13,No,Stable,3,No,2000,3:50:00 PM,Two or More Races,General Medicine,Not Admission,5.0,48,13
+151,30,Female,Fractured Arm,X-Ray and Splint,2023-05-07,2023-05-18,Himachal Pradesh,2023,11,No,Recovered,5,No,500,2:43:00 AM,African American,General Medicine,Admission,5.0,44,11
+152,70,Male,Stroke,CT Scan and Medication,2023-05-01,2023-05-18,Tripura,2023,17,Yes,Stable,2,No,10000,11:24:00 AM,White,General Medicine,Admission,3.0,17,17
+153,55,Female,Cancer,Surgery and Chemotherapy,2023-01-25,2023-02-14,Nagaland,2023,20,No,Recovered,4,No,25000,8:01:00 PM,African American,General Medicine,Admission,5.0,11,20
+154,68,Male,Hypertension,Medication and Counseling,2025-04-09,2025-04-21,Goa,2025,12,No,Stable,4,Yes,1000,10:06:00 PM,White,General Medicine,Admission,5.0,54,12
+155,45,Female,Appendicitis,Appendectomy,2023-01-08,2023-01-22,Andhra Pradesh,2023,14,No,Recovered,3,No,8000,2:49:00 AM,Two or More Races,General Practice,Admission,5.0,57,14
+156,40,Male,Fractured Leg,Cast and Physical Therapy,2025-03-03,2025-03-19,Himachal Pradesh,2025,16,No,Recovered,4,No,3000,5:34:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,14,16
+157,78,Female,Heart Attack,Cardiac Catheterization,2024-03-19,2024-04-06,West Bengal,2024,18,Yes,Stable,2,No,18000,2:55:00 PM,White,General Medicine,Not Admission,2.0,55,18
+158,25,Male,Allergic Reaction,Epinephrine Injection,2022-08-04,2022-08-15,Madhya Pradesh,2022,11,No,Recovered,5,No,100,9:49:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,34,11
+159,52,Female,Respiratory Infection,Antibiotics and Rest,2025-10-15,2025-10-27,Jammu & Kashmir,2025,12,No,Stable,4,No,800,11:08:00 AM,Declined to Identify,Physiotherapy,Not Admission,6.0,37,12
+160,58,Male,Prostate Cancer,Radiation Therapy,2023-09-07,2023-09-26,Delhi,2023,19,No,Recovered,3,No,20000,7:11:00 AM,White,General Medicine,Not Admission,5.0,41,19
+161,32,Female,Childbirth,Delivery and Postnatal Care,2025-01-16,2025-01-29,Madhya Pradesh,2025,13,No,Recovered,4,No,12000,7:16:00 PM,White,General Practice,Not Admission,9.0,16,13
+162,55,Male,Kidney Stones,Lithotripsy,2023-04-24,2023-05-08,Delhi,2023,14,No,Recovered,3,No,6000,12:19:00 AM,Native American/Alaska Native,General Medicine,Admission,5.0,47,14
+163,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-10-16,2025-10-31,Chandigarh,2025,15,No,Stable,4,No,4000,12:32:00 PM,African American,Cardiology,Admission,5.0,10,15
+164,55,Female,Heart Disease,Angioplasty,2024-12-29,2025-01-14,Kerala,2024,16,Yes,Recovered,3,No,15000,3:09:00 AM,White,General Medicine,Admission,5.0,57,16
+165,62,Male,Diabetes,Insulin Therapy,2024-09-15,2024-09-29,Chandigarh,2024,14,No,Stable,4,Yes,2000,7:08:00 AM,White,Cardiology,Not Admission,4.0,52,14
+166,35,Female,Fractured Arm,X-Ray and Splint,2024-12-05,2024-12-17,Himachal Pradesh,2024,12,Yes,Recovered,5,No,500,3:00:00 AM,Two or More Races,General Medicine,Not Admission,5.0,23,12
+167,78,Male,Stroke,CT Scan and Medication,2022-08-18,2022-09-05,Tripura,2022,18,No,Stable,2,No,10000,10:35:00 PM,Two or More Races,General Medicine,Admission,5.0,15,18
+168,53,Female,Cancer,Surgery and Chemotherapy,2023-10-02,2023-10-23,Nagaland,2023,21,Yes,Recovered,4,Yes,25000,11:45:00 PM,Declined to Identify,General Medicine,Admission,5.0,23,21
+169,72,Male,Hypertension,Medication and Counseling,2023-03-04,2023-03-17,Kerala,2023,13,No,Stable,4,No,1000,1:45:00 AM,African American,General Medicine,Admission,5.0,58,13
+170,60,Female,Appendicitis,Appendectomy,2025-08-09,2025-08-24,Kerala,2025,15,Yes,Recovered,3,No,8000,8:19:00 PM,Pacific Islander,General Practice,Not Admission,7.0,39,15
+171,45,Male,Fractured Leg,Cast and Physical Therapy,2022-09-09,2022-09-26,Himachal Pradesh,2022,17,No,Recovered,4,No,3000,10:01:00 AM,African American,General Medicine,Not Admission,5.0,19,17
+172,75,Female,Heart Attack,Cardiac Catheterization,2022-06-11,2022-06-30,Punjab,2022,19,Yes,Stable,2,No,18000,5:45:00 PM,Native American/Alaska Native,Orthopedics,Not Admission,5.0,49,19
+173,28,Male,Allergic Reaction,Epinephrine Injection,2025-02-08,2025-02-20,Madhya Pradesh,2025,12,No,Recovered,5,No,100,1:10:00 PM,White,General Practice,Not Admission,5.0,45,12
+174,52,Female,Respiratory Infection,Antibiotics and Rest,2024-07-12,2024-07-25,Meghalaya,2024,13,No,Stable,4,Yes,800,12:03:00 PM,African American,General Medicine,Not Admission,5.0,18,13
+175,67,Male,Prostate Cancer,Radiation Therapy,2023-05-30,2023-06-19,Assam,2023,20,No,Recovered,3,No,20000,12:12:00 AM,African American,General Medicine,Not Admission,5.0,23,20
+176,35,Female,Childbirth,Delivery and Postnatal Care,2023-04-13,2023-04-27,Bihar,2023,14,No,Recovered,4,Yes,12000,6:57:00 AM,Two or More Races,General Medicine,Not Admission,5.0,18,14
+177,50,Male,Kidney Stones,Lithotripsy,2024-05-17,2024-06-01,Gujarat,2024,15,No,Recovered,3,No,6000,9:02:00 AM,African American,General Medicine,Admission,5.0,31,15
+178,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-07-01,2022-07-17,Odisha,2022,16,No,Stable,4,No,4000,2:51:00 PM,Asian,General Medicine,Not Admission,3.0,23,16
+179,48,Female,Heart Disease,Angioplasty,2024-06-23,2024-07-10,Kerala,2024,17,Yes,Recovered,4,Yes,15000,10:42:00 AM,African American,General Practice,Not Admission,4.0,43,17
+180,30,Female,Fractured Arm,X-Ray and Splint,2024-12-05,2024-12-18,Himachal Pradesh,2024,13,No,Recovered,5,No,500,3:36:00 PM,Asian,General Practice,Admission,5.0,30,13
+181,70,Male,Stroke,CT Scan and Medication,2023-10-09,2023-10-28,Tripura,2023,19,Yes,Stable,2,No,10000,1:35:00 PM,White,General Practice,Admission,7.0,36,19
+182,55,Female,Cancer,Surgery and Chemotherapy,2023-10-20,2023-11-11,Mizoram,2023,22,No,Recovered,4,No,25000,12:10:00 PM,Declined to Identify,General Practice,Admission,5.0,27,22
+183,68,Male,Hypertension,Medication and Counseling,2022-02-07,2022-02-21,Kerala,2022,14,No,Stable,4,No,1000,1:00:00 AM,Declined to Identify,Physiotherapy,Not Admission,4.0,60,14
+184,45,Female,Appendicitis,Appendectomy,2023-03-05,2023-03-21,Karnataka,2023,16,No,Recovered,3,No,8000,3:11:00 AM,White,Gastroenterology,Admission,7.0,18,16
+185,40,Male,Fractured Leg,Cast and Physical Therapy,2024-02-20,2024-03-09,Gujarat,2024,18,No,Recovered,4,Yes,3000,11:54:00 PM,White,General Medicine,Not Admission,3.0,47,18
+186,78,Female,Heart Attack,Cardiac Catheterization,2024-05-06,2024-05-26,Kerala,2024,20,Yes,Stable,2,Yes,18000,1:07:00 AM,White,Physiotherapy,Admission,5.0,14,20
+187,25,Male,Allergic Reaction,Epinephrine Injection,2025-04-16,2025-04-29,Tamil Nadu,2025,13,No,Recovered,5,Yes,100,10:06:00 PM,Two or More Races,General Medicine,Admission,5.0,47,13
+188,52,Female,Respiratory Infection,Antibiotics and Rest,2022-05-11,2022-05-25,Jammu & Kashmir,2022,14,No,Stable,4,Yes,800,11:09:00 AM,African American,General Medicine,Not Admission,5.0,51,14
+189,58,Male,Prostate Cancer,Radiation Therapy,2023-03-01,2023-03-22,Delhi,2023,21,No,Recovered,3,Yes,20000,8:04:00 AM,African American,General Medicine,Not Admission,5.0,11,21
+190,32,Female,Childbirth,Delivery and Postnatal Care,2025-01-16,2025-01-31,Bihar,2025,15,No,Recovered,4,No,12000,8:34:00 AM,Two or More Races,General Medicine,Admission,5.0,43,15
+191,55,Male,Kidney Stones,Lithotripsy,2024-10-02,2024-10-18,Delhi,2024,16,No,Recovered,3,Yes,6000,11:56:00 AM,White,General Practice,Admission,5.0,53,16
+192,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-03-20,2024-04-06,Chandigarh,2024,17,No,Stable,4,No,4000,5:53:00 AM,Declined to Identify,General Medicine,Admission,5.0,34,17
+193,55,Female,Heart Disease,Angioplasty,2024-03-24,2024-04-11,Tamil Nadu,2024,18,Yes,Recovered,3,Yes,15000,8:52:00 PM,Asian,General Medicine,Admission,5.0,34,18
+194,62,Male,Diabetes,Insulin Therapy,2024-03-09,2024-03-25,Goa,2024,16,No,Stable,4,Yes,2000,1:25:00 PM,African American,General Medicine,Not Admission,5.0,14,16
+195,35,Female,Fractured Arm,X-Ray and Splint,2024-09-30,2024-10-14,Maharastra,2024,14,Yes,Recovered,5,Yes,500,8:50:00 PM,Two or More Races,General Medicine,Admission,5.0,28,14
+196,78,Male,Stroke,CT Scan and Medication,2025-06-29,2025-07-19,Tripura,2025,20,No,Stable,2,Yes,10000,12:26:00 AM,Native American/Alaska Native,General Practice,Admission,5.0,11,20
+197,53,Female,Cancer,Surgery and Chemotherapy,2023-09-28,2023-10-21,Mizoram,2023,23,Yes,Recovered,4,No,25000,4:06:00 AM,African American,Gastroenterology,Admission,5.0,32,23
+198,72,Male,Hypertension,Medication and Counseling,2024-12-12,2024-12-27,Punjab,2024,15,No,Stable,4,No,1000,10:20:00 AM,White,General Practice,Not Admission,5.0,22,15
+199,60,Female,Appendicitis,Appendectomy,2024-08-30,2024-09-16,Tamil Nadu,2024,17,Yes,Recovered,3,No,8000,6:51:00 AM,Native American/Alaska Native,General Medicine,Admission,5.0,44,17
+200,45,Male,Fractured Leg,Cast and Physical Therapy,2025-08-15,2025-09-03,Puducherry,2025,19,No,Recovered,4,No,3000,3:07:00 AM,White,Cardiology,Not Admission,5.0,45,19
+201,75,Female,Heart Attack,Cardiac Catheterization,2023-09-09,2023-09-30,Kerala,2023,21,Yes,Stable,2,No,18000,12:53:00 PM,African American,General Medicine,Admission,5.0,28,21
+202,28,Male,Allergic Reaction,Epinephrine Injection,2022-08-09,2022-08-23,Madhya Pradesh,2022,14,No,Recovered,5,No,100,9:12:00 PM,Asian,General Medicine,Admission,5.0,40,14
+203,52,Female,Respiratory Infection,Antibiotics and Rest,2023-06-11,2023-06-26,Delhi,2023,15,No,Stable,4,No,800,5:29:00 PM,Two or More Races,General Practice,Not Admission,1.0,38,15
+204,67,Male,Prostate Cancer,Radiation Therapy,2024-08-30,2024-09-21,Karnataka,2024,22,No,Recovered,3,No,20000,2:06:00 PM,African American,General Medicine,Not Admission,5.0,16,22
+205,35,Female,Childbirth,Delivery and Postnatal Care,2023-05-23,2023-06-08,Bihar,2023,16,No,Recovered,4,Yes,12000,4:51:00 PM,White,General Medicine,Admission,5.0,49,16
+206,50,Male,Kidney Stones,Lithotripsy,2025-01-04,2025-01-21,Gujarat,2025,17,No,Recovered,3,No,6000,7:26:00 PM,White,General Medicine,Admission,3.0,59,17
+207,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-10-24,2024-11-11,Odisha,2024,18,No,Stable,4,Yes,4000,11:34:00 AM,Asian,General Medicine,Not Admission,5.0,13,18
+208,48,Female,Heart Disease,Angioplasty,2024-09-08,2024-09-27,Kerala,2024,19,Yes,Recovered,4,Yes,15000,1:23:00 PM,Two or More Races,Orthopedics,Admission,10.0,29,19
+209,65,Male,Diabetes,Insulin Therapy,2022-06-29,2022-07-16,Puducherry,2022,17,No,Stable,3,No,2000,6:24:00 PM,Asian,General Medicine,Not Admission,5.0,51,17
+210,30,Female,Fractured Arm,X-Ray and Splint,2023-03-18,2023-04-02,Maharastra,2023,15,No,Recovered,5,Yes,500,6:37:00 PM,White,General Practice,Not Admission,5.0,25,15
+211,70,Male,Stroke,CT Scan and Medication,2025-12-13,2026-01-03,Tripura,2025,21,Yes,Stable,2,Yes,10000,2:26:00 AM,Two or More Races,General Medicine,Admission,0.0,29,21
+212,55,Female,Cancer,Surgery and Chemotherapy,2023-04-15,2023-05-09,Meghalaya,2023,24,No,Recovered,4,No,25000,4:31:00 AM,White,General Medicine,Not Admission,5.0,40,24
+213,68,Male,Hypertension,Medication and Counseling,2024-06-02,2024-06-18,Sikkim,2024,16,No,Stable,4,Yes,1000,9:01:00 AM,Declined to Identify,Physiotherapy,Not Admission,5.0,45,16
+214,45,Female,Appendicitis,Appendectomy,2022-03-31,2022-04-18,Tamil Nadu,2022,18,No,Recovered,3,No,8000,12:24:00 PM,Asian,Orthopedics,Admission,5.0,33,18
+215,40,Male,Fractured Leg,Cast and Physical Therapy,2024-08-28,2024-09-17,Gujarat,2024,20,No,Recovered,4,No,3000,11:47:00 AM,Declined to Identify,General Practice,Not Admission,2.0,17,20
+216,78,Female,Heart Attack,Cardiac Catheterization,2024-07-20,2024-08-11,Kerala,2024,22,Yes,Stable,2,No,18000,4:03:00 AM,African American,General Medicine,Admission,4.0,36,22
+217,25,Male,Allergic Reaction,Epinephrine Injection,2022-10-18,2022-11-02,Madhya Pradesh,2022,15,No,Recovered,5,No,100,12:21:00 PM,White,General Practice,Admission,5.0,55,15
+218,52,Female,Respiratory Infection,Antibiotics and Rest,2025-01-29,2025-02-14,Delhi,2025,16,No,Stable,4,No,800,10:35:00 AM,White,Physiotherapy,Not Admission,5.0,59,16
+219,58,Male,Prostate Cancer,Radiation Therapy,2022-04-06,2022-04-29,Assam,2022,23,No,Recovered,3,No,20000,9:40:00 PM,African American,General Medicine,Not Admission,0.0,49,23
+220,32,Female,Childbirth,Delivery and Postnatal Care,2024-01-12,2024-01-29,Bihar,2024,17,No,Recovered,4,No,12000,1:00:00 AM,African American,General Medicine,Not Admission,5.0,56,17
+221,55,Male,Kidney Stones,Lithotripsy,2025-09-04,2025-09-22,Delhi,2025,18,No,Recovered,3,Yes,6000,9:51:00 AM,African American,General Medicine,Not Admission,5.0,14,18
+222,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-05-14,2023-06-02,Chandigarh,2023,19,No,Stable,4,No,4000,2:21:00 PM,African American,General Practice,Admission,5.0,25,19
+223,55,Female,Heart Disease,Angioplasty,2022-05-10,2022-05-30,Punjab,2022,20,Yes,Recovered,3,No,15000,2:23:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,22,20
+224,62,Male,Diabetes,Insulin Therapy,2024-10-30,2024-11-17,Chandigarh,2024,18,No,Stable,4,No,2000,3:36:00 PM,Native American/Alaska Native,Cardiology,Admission,4.0,16,18
+225,35,Female,Fractured Arm,X-Ray and Splint,2022-07-10,2022-07-26,Maharastra,2022,16,Yes,Recovered,5,Yes,500,2:43:00 AM,Two or More Races,Neurology,Admission,5.0,46,16
+226,78,Male,Stroke,CT Scan and Medication,2024-09-17,2024-10-09,Manipur,2024,22,No,Stable,2,Yes,10000,2:21:00 AM,White,General Medicine,Not Admission,5.0,30,22
+227,53,Female,Cancer,Surgery and Chemotherapy,2025-04-25,2025-05-20,Punjab,2025,25,Yes,Recovered,4,No,25000,4:01:00 AM,White,General Medicine,Not Admission,9.0,35,25
+228,72,Male,Hypertension,Medication and Counseling,2023-03-19,2023-04-05,Sikkim,2023,17,No,Stable,4,No,1000,9:46:00 PM,African American,General Medicine,Not Admission,5.0,17,17
+229,60,Female,Appendicitis,Appendectomy,2022-06-04,2022-06-23,Tamil Nadu,2022,19,Yes,Recovered,3,No,8000,3:49:00 AM,African American,General Practice,Not Admission,5.0,40,19
+230,45,Male,Fractured Leg,Cast and Physical Therapy,2025-07-25,2025-08-15,Himachal Pradesh,2025,21,No,Recovered,4,Yes,3000,1:06:00 AM,White,General Practice,Admission,5.0,53,21
+231,75,Female,Heart Attack,Cardiac Catheterization,2023-06-23,2023-07-16,Kerala,2023,23,Yes,Stable,2,No,18000,3:59:00 AM,Native American/Alaska Native,Orthopedics,Not Admission,5.0,57,23
+232,28,Male,Allergic Reaction,Epinephrine Injection,2024-02-19,2024-03-06,Tamil Nadu,2024,16,No,Recovered,5,No,100,5:50:00 AM,Two or More Races,Orthopedics,Not Admission,5.0,12,16
+233,52,Female,Respiratory Infection,Antibiotics and Rest,2023-06-22,2023-07-09,Meghalaya,2023,17,No,Stable,4,No,800,9:15:00 PM,White,General Medicine,Admission,5.0,37,17
+234,67,Male,Prostate Cancer,Radiation Therapy,2023-10-13,2023-11-06,Kerala,2023,24,No,Recovered,3,No,20000,11:58:00 AM,African American,Orthopedics,Not Admission,5.0,43,24
+235,35,Female,Childbirth,Delivery and Postnatal Care,2023-11-01,2023-11-19,Bihar,2023,18,No,Recovered,4,Yes,12000,12:12:00 PM,White,General Medicine,Admission,5.0,59,18
+236,50,Male,Kidney Stones,Lithotripsy,2025-11-09,2025-11-28,Delhi,2025,19,No,Recovered,3,Yes,6000,2:35:00 AM,Two or More Races,General Medicine,Admission,8.0,20,19
+237,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-02-14,2025-03-06,Tamil Nadu,2025,20,No,Stable,4,Yes,4000,5:46:00 AM,Declined to Identify,Gastroenterology,Not Admission,1.0,26,20
+238,48,Female,Heart Disease,Angioplasty,2024-02-18,2024-03-10,Punjab,2024,21,Yes,Recovered,4,No,15000,3:33:00 PM,Pacific Islander,General Practice,Not Admission,5.0,56,21
+239,65,Male,Diabetes,Insulin Therapy,2024-08-10,2024-08-29,Tamil Nadu,2024,19,No,Stable,3,Yes,2000,6:36:00 PM,White,General Medicine,Not Admission,5.0,52,19
+240,70,Male,Stroke,CT Scan and Medication,2023-07-10,2023-08-02,Mizoram,2023,23,Yes,Stable,2,No,10000,2:13:00 AM,Asian,General Medicine,Admission,5.0,56,23
+241,55,Female,Cancer,Surgery and Chemotherapy,2023-04-12,2023-05-08,Mizoram,2023,26,No,Recovered,4,No,25000,9:20:00 PM,African American,General Medicine,Admission,5.0,10,26
+242,68,Male,Hypertension,Medication and Counseling,2022-03-05,2022-03-23,Sikkim,2022,18,No,Stable,4,Yes,1000,5:28:00 PM,Declined to Identify,General Medicine,Admission,5.0,52,18
+243,45,Female,Appendicitis,Appendectomy,2022-06-05,2022-06-25,Tamil Nadu,2022,20,No,Recovered,3,Yes,8000,4:37:00 PM,White,General Practice,Not Admission,9.0,18,20
+244,40,Male,Fractured Leg,Cast and Physical Therapy,2023-10-09,2023-10-31,Gujarat,2023,22,No,Recovered,4,Yes,3000,10:04:00 AM,Two or More Races,General Practice,Admission,5.0,58,22
+245,78,Female,Heart Attack,Cardiac Catheterization,2023-12-29,2024-01-22,West Bengal,2023,24,Yes,Stable,2,No,18000,2:46:00 PM,African American,Physiotherapy,Not Admission,5.0,45,24
+246,25,Male,Allergic Reaction,Epinephrine Injection,2025-04-14,2025-05-01,Madhya Pradesh,2025,17,No,Recovered,5,Yes,100,12:52:00 PM,African American,Orthopedics,Not Admission,5.0,32,17
+247,52,Female,Respiratory Infection,Antibiotics and Rest,2022-06-23,2022-07-11,Delhi,2022,18,No,Stable,4,No,800,11:22:00 PM,African American,General Medicine,Admission,0.0,43,18
+248,58,Male,Prostate Cancer,Radiation Therapy,2023-06-15,2023-07-10,Assam,2023,25,No,Recovered,3,No,20000,3:29:00 PM,Pacific Islander,General Medicine,Admission,5.0,28,25
+249,32,Female,Childbirth,Delivery and Postnatal Care,2022-08-14,2022-09-02,Uttar Pradesh,2022,19,No,Recovered,4,No,12000,5:41:00 AM,Two or More Races,General Practice,Admission,5.0,55,19
+250,55,Male,Kidney Stones,Lithotripsy,2023-08-02,2023-08-22,Delhi,2023,20,No,Recovered,3,No,6000,2:16:00 PM,African American,General Medicine,Admission,5.0,37,20
+251,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-06-27,2022-07-18,Tamil Nadu,2022,21,No,Stable,4,No,4000,7:54:00 AM,African American,Orthopedics,Not Admission,5.0,51,21
+252,55,Female,Heart Disease,Angioplasty,2024-09-10,2024-10-02,Kerala,2024,22,Yes,Recovered,3,No,15000,5:12:00 PM,Declined to Identify,General Medicine,Admission,5.0,12,22
+253,62,Male,Diabetes,Insulin Therapy,2022-09-01,2022-09-21,Andhra Pradesh,2022,20,No,Stable,4,Yes,2000,2:07:00 AM,Two or More Races,General Medicine,Not Admission,7.0,52,20
+254,35,Female,Fractured Arm,X-Ray and Splint,2024-03-28,2024-04-15,Maharastra,2024,18,Yes,Recovered,5,No,500,3:07:00 PM,White,Renal,Not Admission,10.0,28,18
+255,78,Male,Stroke,CT Scan and Medication,2025-09-03,2025-09-27,Manipur,2025,24,No,Stable,2,Yes,10000,1:38:00 AM,Asian,Orthopedics,Not Admission,5.0,26,24
+256,53,Female,Cancer,Surgery and Chemotherapy,2025-07-12,2025-08-08,Meghalaya,2025,27,Yes,Recovered,4,Yes,25000,7:47:00 PM,Two or More Races,General Practice,Admission,5.0,17,27
+257,72,Male,Hypertension,Medication and Counseling,2022-10-13,2022-11-01,Sikkim,2022,19,No,Stable,4,Yes,1000,5:27:00 PM,White,General Medicine,Not Admission,5.0,27,19
+258,60,Female,Appendicitis,Appendectomy,2024-11-12,2024-12-03,Tamil Nadu,2024,21,Yes,Recovered,3,Yes,8000,2:46:00 AM,Two or More Races,Orthopedics,Not Admission,5.0,54,21
+259,45,Male,Fractured Leg,Cast and Physical Therapy,2022-05-21,2022-06-13,Himachal Pradesh,2022,23,No,Recovered,4,No,3000,7:28:00 AM,Two or More Races,General Practice,Admission,0.0,20,23
+260,75,Female,Heart Attack,Cardiac Catheterization,2025-07-29,2025-08-23,West Bengal,2025,25,Yes,Stable,2,No,18000,11:25:00 PM,White,General Practice,Not Admission,5.0,15,25
+261,28,Male,Allergic Reaction,Epinephrine Injection,2022-05-19,2022-06-06,Kerala,2022,18,No,Recovered,5,No,100,8:49:00 AM,White,General Medicine,Admission,5.0,16,18
+262,52,Female,Respiratory Infection,Antibiotics and Rest,2023-03-14,2023-04-02,Jammu & Kashmir,2023,19,No,Stable,4,No,800,9:27:00 AM,African American,Cardiology,Admission,5.0,13,19
+263,67,Male,Prostate Cancer,Radiation Therapy,2023-07-14,2023-08-09,Kerala,2023,26,No,Recovered,3,Yes,20000,1:10:00 AM,African American,Neurology,Not Admission,5.0,46,26
+264,35,Female,Childbirth,Delivery and Postnatal Care,2025-03-21,2025-04-10,Uttar Pradesh,2025,20,No,Recovered,4,Yes,12000,10:29:00 PM,African American,Gastroenterology,Admission,3.0,16,20
+265,50,Male,Kidney Stones,Lithotripsy,2022-03-02,2022-03-23,Delhi,2022,21,No,Recovered,3,No,6000,12:44:00 AM,African American,Orthopedics,Not Admission,5.0,33,21
+266,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-05-09,2023-05-31,Chandigarh,2023,22,No,Stable,4,Yes,4000,5:15:00 PM,African American,General Medicine,Admission,5.0,47,22
+267,48,Female,Heart Disease,Angioplasty,2022-12-17,2023-01-09,Punjab,2022,23,Yes,Recovered,4,Yes,15000,11:56:00 AM,White,General Medicine,Admission,5.0,22,23
+268,65,Male,Diabetes,Insulin Therapy,2023-05-22,2023-06-12,Andhra Pradesh,2023,21,No,Stable,3,Yes,2000,3:03:00 AM,White,General Medicine,Not Admission,5.0,29,21
+269,30,Female,Fractured Arm,X-Ray and Splint,2022-01-08,2022-01-27,Himachal Pradesh,2022,19,No,Recovered,5,No,500,9:02:00 AM,African American,General Medicine,Admission,5.0,16,19
+270,70,Male,Stroke,CT Scan and Medication,2024-01-01,2024-01-26,Mizoram,2024,25,Yes,Stable,2,Yes,10000,11:38:00 PM,White,General Practice,Admission,7.0,38,25
+271,55,Female,Cancer,Surgery and Chemotherapy,2025-12-25,2026-01-22,Assam,2025,28,No,Recovered,4,No,25000,8:31:00 AM,White,General Practice,Not Admission,5.0,14,28
+272,68,Male,Hypertension,Medication and Counseling,2024-03-10,2024-03-30,Punjab,2024,20,No,Stable,4,No,1000,7:52:00 PM,White,General Practice,Admission,5.0,26,20
+273,45,Female,Appendicitis,Appendectomy,2022-12-12,2023-01-03,Karnataka,2022,22,No,Recovered,3,Yes,8000,6:06:00 AM,White,Orthopedics,Admission,5.0,12,22
+274,40,Male,Fractured Leg,Cast and Physical Therapy,2024-03-24,2024-04-17,Himachal Pradesh,2024,24,No,Recovered,4,Yes,3000,11:41:00 PM,White,General Medicine,Admission,10.0,60,24
+275,78,Female,Heart Attack,Cardiac Catheterization,2022-11-26,2022-12-22,Punjab,2022,26,Yes,Stable,2,Yes,18000,8:21:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,48,26
+276,25,Male,Allergic Reaction,Epinephrine Injection,2025-02-15,2025-03-06,Kerala,2025,19,No,Recovered,5,No,100,10:22:00 PM,Declined to Identify,General Practice,Admission,0.0,35,19
+277,52,Female,Respiratory Infection,Antibiotics and Rest,2022-02-24,2022-03-16,Delhi,2022,20,No,Stable,4,No,800,7:27:00 PM,White,General Medicine,Admission,5.0,40,20
+278,58,Male,Prostate Cancer,Radiation Therapy,2024-08-23,2024-09-19,Assam,2024,27,No,Recovered,3,Yes,20000,5:26:00 PM,White,General Medicine,Not Admission,5.0,43,27
+279,32,Female,Childbirth,Delivery and Postnatal Care,2022-10-21,2022-11-11,Rajasthan,2022,21,No,Recovered,4,Yes,12000,11:47:00 PM,Native American/Alaska Native,General Medicine,Admission,3.0,31,21
+280,55,Male,Kidney Stones,Lithotripsy,2023-05-06,2023-05-28,Delhi,2023,22,No,Recovered,3,No,6000,11:48:00 PM,Pacific Islander,General Medicine,Admission,5.0,51,22
+281,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-12-17,2023-01-09,Odisha,2022,23,No,Stable,4,No,4000,11:08:00 PM,White,General Medicine,Admission,5.0,44,23
+282,55,Female,Heart Disease,Angioplasty,2023-10-20,2023-11-13,Tamil Nadu,2023,24,Yes,Recovered,3,Yes,15000,11:06:00 AM,Asian,General Medicine,Admission,5.0,53,24
+283,62,Male,Diabetes,Insulin Therapy,2022-11-17,2022-12-09,Tamil Nadu,2022,22,No,Stable,4,No,2000,11:43:00 AM,African American,General Medicine,Not Admission,5.0,57,22
+284,35,Female,Fractured Arm,X-Ray and Splint,2022-08-20,2022-09-09,Haryana,2022,20,Yes,Recovered,5,Yes,500,2:34:00 PM,White,Orthopedics,Admission,5.0,19,20
+285,78,Male,Stroke,CT Scan and Medication,2023-04-11,2023-05-07,Tripura,2023,26,No,Stable,2,Yes,10000,10:00:00 PM,Asian,General Medicine,Admission,5.0,13,26
+286,53,Female,Cancer,Surgery and Chemotherapy,2025-12-23,2026-01-21,Assam,2025,29,Yes,Recovered,4,No,25000,1:11:00 PM,Native American/Alaska Native,General Medicine,Admission,5.0,38,29
+287,72,Male,Hypertension,Medication and Counseling,2024-05-15,2024-06-05,Punjab,2024,21,No,Stable,4,No,1000,11:52:00 PM,Pacific Islander,General Medicine,Admission,6.0,13,21
+288,60,Female,Appendicitis,Appendectomy,2024-05-20,2024-06-12,Kerala,2024,23,Yes,Recovered,3,Yes,8000,10:32:00 PM,African American,Orthopedics,Not Admission,5.0,60,23
+289,45,Male,Fractured Leg,Cast and Physical Therapy,2022-01-07,2022-02-01,Gujarat,2022,25,No,Recovered,4,Yes,3000,3:19:00 AM,White,General Medicine,Admission,5.0,60,25
+290,75,Female,Heart Attack,Cardiac Catheterization,2025-09-16,2025-10-13,Punjab,2025,27,Yes,Stable,2,No,18000,9:54:00 PM,White,General Medicine,Admission,5.0,60,27
+291,52,Female,Respiratory Infection,Antibiotics and Rest,2023-11-19,2023-12-10,Delhi,2023,21,No,Stable,4,Yes,800,9:31:00 AM,African American,Orthopedics,Admission,5.0,26,21
+292,67,Male,Prostate Cancer,Radiation Therapy,2025-01-16,2025-02-13,Delhi,2025,28,No,Recovered,3,No,20000,1:56:00 PM,Two or More Races,General Medicine,Not Admission,0.0,19,28
+293,35,Female,Childbirth,Delivery and Postnatal Care,2025-01-31,2025-02-22,Rajasthan,2025,22,No,Recovered,4,No,12000,6:40:00 PM,Asian,General Medicine,Not Admission,5.0,29,22
+294,50,Male,Kidney Stones,Lithotripsy,2025-09-30,2025-10-23,Gujarat,2025,23,No,Recovered,3,Yes,6000,10:30:00 PM,White,General Medicine,Admission,5.0,11,23
+295,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-11-04,2022-11-28,Chandigarh,2022,24,No,Stable,4,Yes,4000,8:24:00 AM,White,General Medicine,Not Admission,5.0,11,24
+296,48,Female,Heart Disease,Angioplasty,2025-11-04,2025-11-29,Punjab,2025,25,Yes,Recovered,4,Yes,15000,3:08:00 PM,Two or More Races,General Practice,Admission,5.0,14,25
+297,65,Male,Diabetes,Insulin Therapy,2022-03-17,2022-04-09,Goa,2022,23,No,Stable,3,Yes,2000,3:54:00 AM,African American,Cardiology,Not Admission,5.0,17,23
+298,30,Female,Fractured Arm,X-Ray and Splint,2025-05-10,2025-05-31,Haryana,2025,21,No,Recovered,5,No,500,7:37:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,55,21
+299,70,Male,Stroke,CT Scan and Medication,2025-10-19,2025-11-15,Assam,2025,27,Yes,Stable,2,No,10000,3:13:00 PM,African American,General Medicine,Not Admission,5.0,21,27
+300,55,Female,Cancer,Surgery and Chemotherapy,2023-01-08,2023-02-07,Assam,2023,30,No,Recovered,4,No,25000,1:07:00 PM,African American,General Medicine,Admission,5.0,44,30
+301,68,Male,Hypertension,Medication and Counseling,2023-02-09,2023-03-03,Goa,2023,22,No,Stable,4,No,1000,1:45:00 AM,Asian,General Practice,Admission,3.0,44,22
+302,45,Female,Appendicitis,Appendectomy,2024-02-16,2024-03-11,Andhra Pradesh,2024,24,No,Recovered,3,No,8000,9:56:00 AM,Two or More Races,General Medicine,Not Admission,5.0,30,24
+303,40,Male,Fractured Leg,Cast and Physical Therapy,2024-09-14,2024-10-10,Puducherry,2024,26,No,Recovered,4,No,3000,2:46:00 AM,Two or More Races,General Medicine,Admission,5.0,34,26
+304,78,Female,Heart Attack,Cardiac Catheterization,2025-06-06,2025-07-04,West Bengal,2025,28,Yes,Stable,2,No,18000,4:29:00 PM,Asian,General Medicine,Admission,5.0,21,28
+305,25,Male,Allergic Reaction,Epinephrine Injection,2023-09-28,2023-10-19,Madhya Pradesh,2023,21,No,Recovered,5,Yes,100,9:20:00 AM,African American,General Practice,Admission,5.0,43,21
+306,52,Female,Respiratory Infection,Antibiotics and Rest,2023-05-05,2023-05-27,Jammu & Kashmir,2023,22,No,Stable,4,No,800,10:52:00 PM,Native American/Alaska Native,Neurology,Admission,5.0,15,22
+307,58,Male,Prostate Cancer,Radiation Therapy,2024-07-25,2024-08-23,Delhi,2024,29,No,Recovered,3,No,20000,10:45:00 AM,Two or More Races,General Medicine,Not Admission,5.0,18,29
+308,32,Female,Childbirth,Delivery and Postnatal Care,2025-11-27,2025-12-20,Madhya Pradesh,2025,23,No,Recovered,4,No,12000,10:26:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,13,23
+309,55,Male,Kidney Stones,Lithotripsy,2024-02-20,2024-03-15,Delhi,2024,24,No,Recovered,3,No,6000,1:00:00 AM,White,General Medicine,Admission,5.0,23,24
+310,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-07-25,2024-08-19,Tamil Nadu,2024,25,No,Stable,4,No,4000,8:52:00 PM,African American,General Medicine,Admission,5.0,43,25
+311,55,Female,Heart Disease,Angioplasty,2024-04-21,2024-05-17,Tamil Nadu,2024,26,Yes,Recovered,3,No,15000,3:27:00 PM,Two or More Races,General Medicine,Admission,5.0,27,26
+312,62,Male,Diabetes,Insulin Therapy,2023-04-18,2023-05-12,Puducherry,2023,24,No,Stable,4,No,2000,9:08:00 PM,Two or More Races,General Practice,Not Admission,8.0,34,24
+313,35,Female,Fractured Arm,X-Ray and Splint,2022-02-05,2022-02-27,Haryana,2022,22,Yes,Recovered,5,No,500,9:19:00 PM,White,General Medicine,Not Admission,5.0,55,22
+314,78,Male,Stroke,CT Scan and Medication,2025-06-05,2025-07-03,Manipur,2025,28,No,Stable,2,No,10000,7:23:00 AM,White,General Practice,Admission,5.0,12,28
+315,53,Female,Cancer,Surgery and Chemotherapy,2023-04-07,2023-05-08,Meghalaya,2023,31,Yes,Recovered,4,Yes,25000,8:55:00 PM,Pacific Islander,Physiotherapy,Not Admission,9.0,27,31
+316,72,Male,Hypertension,Medication and Counseling,2023-09-11,2023-10-04,Sikkim,2023,23,No,Stable,4,No,1000,3:00:00 PM,Two or More Races,General Medicine,Not Admission,5.0,33,23
+317,60,Female,Appendicitis,Appendectomy,2022-05-06,2022-05-31,West Bengal,2022,25,Yes,Recovered,3,No,8000,7:16:00 PM,Two or More Races,Cardiology,Admission,5.0,18,25
+318,45,Male,Fractured Leg,Cast and Physical Therapy,2022-07-04,2022-07-31,Gujarat,2022,27,No,Recovered,4,No,3000,11:31:00 PM,Two or More Races,General Practice,Not Admission,5.0,21,27
+319,75,Female,Heart Attack,Cardiac Catheterization,2022-06-12,2022-07-11,Punjab,2022,29,Yes,Stable,2,Yes,18000,2:23:00 AM,Two or More Races,General Medicine,Admission,8.0,24,29
+320,28,Male,Allergic Reaction,Epinephrine Injection,2025-03-16,2025-04-07,Kerala,2025,22,No,Recovered,5,Yes,100,3:29:00 AM,Declined to Identify,Physiotherapy,Admission,5.0,31,22
+321,52,Female,Respiratory Infection,Antibiotics and Rest,2025-05-15,2025-06-07,Jammu & Kashmir,2025,23,No,Stable,4,Yes,800,12:04:00 AM,African American,General Practice,Not Admission,5.0,54,23
+322,67,Male,Prostate Cancer,Radiation Therapy,2023-12-18,2024-01-17,Assam,2023,30,No,Recovered,3,No,20000,8:39:00 AM,Two or More Races,General Medicine,Not Admission,5.0,39,30
+323,35,Female,Childbirth,Delivery and Postnatal Care,2022-10-30,2022-11-23,Uttar Pradesh,2022,24,No,Recovered,4,Yes,12000,10:41:00 AM,Declined to Identify,General Practice,Admission,5.0,14,24
+324,50,Male,Kidney Stones,Lithotripsy,2024-10-30,2024-11-24,Punjab,2024,25,No,Recovered,3,Yes,6000,5:59:00 AM,White,General Medicine,Admission,5.0,42,25
+325,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-01-06,2024-02-01,Chandigarh,2024,26,No,Stable,4,No,4000,11:24:00 AM,White,Physiotherapy,Admission,5.0,56,26
+326,48,Female,Heart Disease,Angioplasty,2023-10-15,2023-11-11,Kerala,2023,27,Yes,Recovered,4,No,15000,11:36:00 AM,Two or More Races,General Medicine,Not Admission,5.0,47,27
+327,65,Male,Diabetes,Insulin Therapy,2023-08-10,2023-09-04,Puducherry,2023,25,No,Stable,3,Yes,2000,6:53:00 PM,Two or More Races,General Practice,Admission,1.0,43,25
+328,30,Female,Fractured Arm,X-Ray and Splint,2024-09-26,2024-10-19,Maharastra,2024,23,No,Recovered,5,No,500,8:52:00 AM,African American,General Medicine,Not Admission,5.0,23,23
+329,70,Male,Stroke,CT Scan and Medication,2023-01-24,2023-02-22,Mizoram,2023,29,Yes,Stable,2,No,10000,8:44:00 PM,African American,General Medicine,Admission,5.0,48,29
+330,55,Female,Cancer,Surgery and Chemotherapy,2022-02-22,2022-03-26,Mizoram,2022,32,No,Recovered,4,Yes,25000,7:55:00 AM,African American,Physiotherapy,Admission,5.0,27,32
+331,68,Male,Hypertension,Medication and Counseling,2022-02-02,2022-02-26,Sikkim,2022,24,No,Stable,4,Yes,1000,6:05:00 AM,White,General Medicine,Not Admission,5.0,35,24
+332,45,Female,Appendicitis,Appendectomy,2025-07-29,2025-08-24,West Bengal,2025,26,No,Recovered,3,Yes,8000,7:32:00 PM,Asian,General Practice,Admission,5.0,12,26
+333,40,Male,Fractured Leg,Cast and Physical Therapy,2022-12-13,2023-01-10,Puducherry,2022,28,No,Recovered,4,Yes,3000,11:45:00 AM,African American,General Practice,Admission,5.0,12,28
+334,78,Female,Heart Attack,Cardiac Catheterization,2023-11-01,2023-12-01,West Bengal,2023,30,Yes,Stable,2,No,18000,9:11:00 PM,African American,General Medicine,Admission,2.0,21,30
+335,25,Male,Allergic Reaction,Epinephrine Injection,2024-12-27,2025-01-19,Madhya Pradesh,2024,23,No,Recovered,5,Yes,100,1:32:00 AM,Two or More Races,Orthopedics,Not Admission,5.0,44,23
+336,52,Female,Respiratory Infection,Antibiotics and Rest,2022-07-16,2022-08-09,Jammu & Kashmir,2022,24,No,Stable,4,Yes,800,9:48:00 PM,White,Orthopedics,Not Admission,6.0,12,24
+337,58,Male,Prostate Cancer,Radiation Therapy,2023-02-01,2023-03-04,Kerala,2023,31,No,Recovered,3,No,20000,5:21:00 AM,Declined to Identify,Orthopedics,Admission,5.0,20,31
+338,32,Female,Childbirth,Delivery and Postnatal Care,2023-02-18,2023-03-15,Bihar,2023,25,No,Recovered,4,Yes,12000,5:53:00 PM,Two or More Races,General Practice,Admission,5.0,35,25
+339,55,Male,Kidney Stones,Lithotripsy,2023-08-06,2023-09-01,Haryana,2023,26,No,Recovered,3,No,6000,10:24:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,56,26
+340,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-11-15,2024-12-12,Tamil Nadu,2024,27,No,Stable,4,No,4000,8:30:00 PM,Declined to Identify,General Medicine,Not Admission,5.0,16,27
+341,55,Female,Heart Disease,Angioplasty,2025-01-14,2025-02-11,Kerala,2025,28,Yes,Recovered,3,No,15000,3:09:00 AM,Two or More Races,General Medicine,Not Admission,1.0,27,28
+342,62,Male,Diabetes,Insulin Therapy,2023-07-06,2023-08-01,Goa,2023,26,No,Stable,4,Yes,2000,11:26:00 AM,African American,General Medicine,Not Admission,5.0,52,26
+343,35,Female,Fractured Arm,X-Ray and Splint,2023-12-28,2024-01-21,Himachal Pradesh,2023,24,Yes,Recovered,5,Yes,500,1:31:00 AM,White,Neurology,Admission,5.0,36,24
+344,78,Male,Stroke,CT Scan and Medication,2024-10-05,2024-11-04,Tripura,2024,30,No,Stable,2,No,10000,12:33:00 AM,Asian,General Medicine,Admission,5.0,11,30
+345,53,Female,Cancer,Surgery and Chemotherapy,2023-09-26,2023-10-29,Nagaland,2023,33,Yes,Recovered,4,No,25000,1:39:00 AM,White,General Medicine,Not Admission,0.0,27,33
+346,72,Male,Hypertension,Medication and Counseling,2022-04-25,2022-05-20,Goa,2022,25,No,Stable,4,No,1000,12:35:00 AM,Declined to Identify,General Medicine,Admission,5.0,12,25
+347,60,Female,Appendicitis,Appendectomy,2025-12-04,2025-12-31,Punjab,2025,27,Yes,Recovered,3,No,8000,9:55:00 PM,White,Cardiology,Admission,5.0,35,27
+348,45,Male,Fractured Leg,Cast and Physical Therapy,2024-11-02,2024-12-01,Gujarat,2024,29,No,Recovered,4,No,3000,8:11:00 AM,Two or More Races,General Medicine,Not Admission,5.0,41,29
+349,75,Female,Heart Attack,Cardiac Catheterization,2025-08-18,2025-09-18,Punjab,2025,31,Yes,Stable,2,No,18000,12:39:00 AM,African American,General Medicine,Admission,5.0,25,31
+350,28,Male,Allergic Reaction,Epinephrine Injection,2024-03-27,2024-04-20,Kerala,2024,24,No,Recovered,5,No,100,7:57:00 AM,African American,General Practice,Admission,5.0,34,24
+351,67,Male,Prostate Cancer,Radiation Therapy,2025-06-03,2025-07-05,Assam,2025,32,No,Recovered,3,No,20000,11:23:00 AM,White,General Practice,Not Admission,5.0,48,32
+352,35,Female,Childbirth,Delivery and Postnatal Care,2024-12-17,2025-01-12,Bihar,2024,26,No,Recovered,4,No,12000,5:35:00 AM,Two or More Races,General Medicine,Not Admission,5.0,37,26
+353,50,Male,Kidney Stones,Lithotripsy,2023-11-26,2023-12-23,Delhi,2023,27,No,Recovered,3,No,6000,9:43:00 AM,White,General Medicine,Not Admission,5.0,40,27
+354,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-09-13,2022-10-11,Chandigarh,2022,28,No,Stable,4,Yes,4000,10:27:00 PM,Two or More Races,General Medicine,Admission,5.0,56,28
+355,48,Female,Heart Disease,Angioplasty,2022-01-13,2022-02-11,Tamil Nadu,2022,29,Yes,Recovered,4,No,15000,8:53:00 AM,Pacific Islander,General Medicine,Admission,3.0,13,29
+356,65,Male,Diabetes,Insulin Therapy,2024-06-09,2024-07-06,Puducherry,2024,27,No,Stable,3,Yes,2000,5:07:00 AM,Declined to Identify,General Practice,Admission,5.0,32,27
+357,30,Female,Fractured Arm,X-Ray and Splint,2025-05-03,2025-05-28,Himachal Pradesh,2025,25,No,Recovered,5,No,500,9:55:00 AM,Declined to Identify,General Medicine,Admission,5.0,33,25
+358,70,Male,Stroke,CT Scan and Medication,2025-01-23,2025-02-23,Tripura,2025,31,Yes,Stable,2,No,10000,12:32:00 AM,Declined to Identify,General Medicine,Admission,5.0,34,31
+359,55,Female,Cancer,Surgery and Chemotherapy,2024-01-22,2024-02-25,Mizoram,2024,34,No,Recovered,4,Yes,25000,3:50:00 AM,White,General Practice,Not Admission,5.0,54,34
+360,68,Male,Hypertension,Medication and Counseling,2022-06-02,2022-06-28,Goa,2022,26,No,Stable,4,Yes,1000,10:40:00 PM,Asian,General Medicine,Not Admission,1.0,23,26
+361,45,Female,Appendicitis,Appendectomy,2024-05-03,2024-05-31,Karnataka,2024,28,No,Recovered,3,Yes,8000,10:39:00 PM,White,Gastroenterology,Not Admission,5.0,49,28
+362,40,Male,Fractured Leg,Cast and Physical Therapy,2022-08-27,2022-09-26,Himachal Pradesh,2022,30,No,Recovered,4,Yes,3000,7:37:00 AM,Native American/Alaska Native,General Practice,Not Admission,3.0,31,30
+363,78,Female,Heart Attack,Cardiac Catheterization,2025-07-06,2025-08-07,Punjab,2025,32,Yes,Stable,2,No,18000,8:34:00 AM,Pacific Islander,General Practice,Admission,5.0,56,32
+364,25,Male,Allergic Reaction,Epinephrine Injection,2025-06-01,2025-06-26,Kerala,2025,25,No,Recovered,5,Yes,100,11:12:00 PM,Two or More Races,General Medicine,Not Admission,5.0,48,25
+365,52,Female,Respiratory Infection,Antibiotics and Rest,2022-10-20,2022-11-15,Delhi,2022,26,No,Stable,4,No,800,12:03:00 AM,African American,Orthopedics,Not Admission,5.0,16,26
+366,58,Male,Prostate Cancer,Radiation Therapy,2024-02-29,2024-04-02,Kerala,2024,33,No,Recovered,3,No,20000,1:17:00 PM,White,General Medicine,Admission,9.0,59,33
+367,32,Female,Childbirth,Delivery and Postnatal Care,2023-04-09,2023-05-06,Uttar Pradesh,2023,27,No,Recovered,4,Yes,12000,12:13:00 PM,African American,General Medicine,Not Admission,5.0,43,27
+368,55,Male,Kidney Stones,Lithotripsy,2022-12-20,2023-01-17,Delhi,2022,28,No,Recovered,3,No,6000,5:17:00 PM,African American,General Medicine,Not Admission,0.0,47,28
+369,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-03-31,2025-04-29,Odisha,2025,29,No,Stable,4,Yes,4000,6:30:00 PM,Native American/Alaska Native,General Medicine,Admission,5.0,17,29
+370,55,Female,Heart Disease,Angioplasty,2024-08-05,2024-09-04,Tamil Nadu,2024,30,Yes,Recovered,3,No,15000,8:02:00 AM,White,General Medicine,Not Admission,2.0,46,30
+371,62,Male,Diabetes,Insulin Therapy,2023-10-08,2023-11-05,Goa,2023,28,No,Stable,4,Yes,2000,11:11:00 PM,Two or More Races,General Medicine,Admission,1.0,20,28
+372,35,Female,Fractured Arm,X-Ray and Splint,2025-05-24,2025-06-19,Maharastra,2025,26,Yes,Recovered,5,No,500,7:41:00 PM,White,General Practice,Not Admission,5.0,14,26
+373,78,Male,Stroke,CT Scan and Medication,2022-02-24,2022-03-29,Tripura,2022,33,No,Stable,2,No,10000,2:21:00 AM,African American,General Practice,Admission,5.0,47,33
+374,53,Female,Cancer,Surgery and Chemotherapy,2023-08-17,2023-09-21,Meghalaya,2023,35,Yes,Recovered,4,No,25000,1:39:00 PM,Two or More Races,General Medicine,Admission,0.0,32,35
+375,72,Male,Hypertension,Medication and Counseling,2025-12-27,2026-01-23,Punjab,2025,27,No,Stable,4,No,1000,3:53:00 AM,White,General Medicine,Admission,5.0,30,27
+376,60,Female,Appendicitis,Appendectomy,2025-04-02,2025-05-01,Kerala,2025,29,Yes,Recovered,3,No,8000,6:44:00 AM,White,General Medicine,Admission,5.0,42,29
+377,45,Male,Fractured Leg,Cast and Physical Therapy,2023-09-16,2023-10-17,Himachal Pradesh,2023,31,No,Recovered,4,No,3000,11:27:00 PM,African American,General Medicine,Admission,5.0,44,31
+378,75,Female,Heart Attack,Cardiac Catheterization,2024-12-15,2025-01-17,West Bengal,2024,33,Yes,Stable,2,No,18000,10:06:00 AM,White,General Practice,Not Admission,8.0,35,33
+379,28,Male,Allergic Reaction,Epinephrine Injection,2025-11-27,2025-12-23,Kerala,2025,26,No,Recovered,5,Yes,100,2:36:00 AM,Pacific Islander,General Practice,Admission,5.0,30,26
+380,52,Female,Respiratory Infection,Antibiotics and Rest,2023-04-08,2023-05-05,Delhi,2023,27,No,Stable,4,No,800,3:27:00 PM,Two or More Races,General Medicine,Admission,5.0,11,27
+381,67,Male,Prostate Cancer,Radiation Therapy,2023-04-17,2023-05-21,Delhi,2023,34,No,Recovered,3,No,20000,7:48:00 AM,Two or More Races,Orthopedics,Admission,7.0,46,34
+382,35,Female,Childbirth,Delivery and Postnatal Care,2023-01-15,2023-02-12,Bihar,2023,28,No,Recovered,4,Yes,12000,1:02:00 AM,African American,General Practice,Admission,1.0,58,28
+383,50,Male,Kidney Stones,Lithotripsy,2023-04-13,2023-05-12,Haryana,2023,29,No,Recovered,3,No,6000,3:48:00 PM,African American,Orthopedics,Not Admission,5.0,41,29
+384,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-08-12,2024-09-11,Chandigarh,2024,30,No,Stable,4,No,4000,6:33:00 AM,Asian,General Medicine,Admission,5.0,51,30
+385,48,Female,Heart Disease,Angioplasty,2022-09-12,2022-10-13,Kerala,2022,31,Yes,Recovered,4,No,15000,11:44:00 PM,African American,Physiotherapy,Not Admission,4.0,49,31
+386,65,Male,Diabetes,Insulin Therapy,2025-09-30,2025-10-29,Kerala,2025,29,No,Stable,3,No,2000,12:24:00 AM,Two or More Races,General Medicine,Admission,7.0,27,29
+387,30,Female,Fractured Arm,X-Ray and Splint,2023-10-15,2023-11-11,Himachal Pradesh,2023,27,No,Recovered,5,No,500,5:49:00 PM,African American,Gastroenterology,Not Admission,5.0,40,27
+388,70,Male,Stroke,CT Scan and Medication,2023-11-04,2023-12-08,Manipur,2023,34,Yes,Stable,2,No,10000,9:55:00 AM,White,General Medicine,Not Admission,5.0,26,34
+389,55,Female,Cancer,Surgery and Chemotherapy,2024-01-29,2024-03-05,Assam,2024,36,No,Recovered,4,Yes,25000,12:55:00 AM,Declined to Identify,General Medicine,Admission,2.0,46,36
+390,68,Male,Hypertension,Medication and Counseling,2022-10-24,2022-11-21,Sikkim,2022,28,No,Stable,4,No,1000,5:42:00 PM,Asian,General Medicine,Admission,5.0,42,28
+391,45,Female,Appendicitis,Appendectomy,2022-09-05,2022-10-05,Andhra Pradesh,2022,30,No,Recovered,3,No,8000,10:56:00 PM,White,General Medicine,Admission,5.0,42,30
+392,40,Male,Fractured Leg,Cast and Physical Therapy,2022-11-08,2022-12-10,Gujarat,2022,32,No,Recovered,4,No,3000,6:32:00 PM,Two or More Races,General Medicine,Admission,5.0,58,32
+393,78,Female,Heart Attack,Cardiac Catheterization,2023-08-10,2023-09-13,Kerala,2023,34,Yes,Stable,2,No,18000,3:29:00 PM,White,General Medicine,Not Admission,5.0,36,34
+394,25,Male,Allergic Reaction,Epinephrine Injection,2025-11-01,2025-11-28,Madhya Pradesh,2025,27,No,Recovered,5,No,100,8:56:00 PM,White,Orthopedics,Not Admission,5.0,19,27
+395,52,Female,Respiratory Infection,Antibiotics and Rest,2022-12-15,2023-01-12,Meghalaya,2022,28,No,Stable,4,Yes,800,10:01:00 AM,White,General Medicine,Not Admission,5.0,19,28
+396,58,Male,Prostate Cancer,Radiation Therapy,2025-07-24,2025-08-28,Delhi,2025,35,No,Recovered,3,No,20000,8:49:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,48,35
+397,32,Female,Childbirth,Delivery and Postnatal Care,2024-08-02,2024-08-31,Uttar Pradesh,2024,29,No,Recovered,4,No,12000,4:01:00 PM,African American,General Medicine,Not Admission,5.0,19,29
+398,55,Male,Kidney Stones,Lithotripsy,2024-01-11,2024-02-10,Delhi,2024,30,No,Recovered,3,No,6000,5:38:00 AM,Asian,General Medicine,Not Admission,5.0,32,30
+399,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-07-10,2025-08-10,Odisha,2025,31,No,Stable,4,No,4000,1:53:00 AM,Two or More Races,General Practice,Not Admission,5.0,52,31
+400,55,Female,Heart Disease,Angioplasty,2024-11-29,2024-12-31,Punjab,2024,32,Yes,Recovered,3,No,15000,4:56:00 AM,Two or More Races,General Medicine,Not Admission,5.0,22,32
+401,62,Male,Diabetes,Insulin Therapy,2024-01-11,2024-02-10,Kerala,2024,30,No,Stable,4,No,2000,9:43:00 PM,White,General Medicine,Not Admission,3.0,38,30
+402,35,Female,Fractured Arm,X-Ray and Splint,2024-03-03,2024-03-31,Maharastra,2024,28,Yes,Recovered,5,No,500,7:27:00 PM,Asian,General Medicine,Not Admission,5.0,56,28
+403,78,Male,Stroke,CT Scan and Medication,2024-04-15,2024-05-20,Manipur,2024,35,No,Stable,2,No,10000,4:48:00 PM,Asian,General Practice,Not Admission,5.0,12,35
+404,53,Female,Cancer,Surgery and Chemotherapy,2024-02-24,2024-04-01,Mizoram,2024,37,Yes,Recovered,4,Yes,25000,9:57:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,58,37
+405,72,Male,Hypertension,Medication and Counseling,2024-04-07,2024-05-06,Goa,2024,29,No,Stable,4,No,1000,9:05:00 PM,White,General Medicine,Admission,5.0,37,29
+406,60,Female,Appendicitis,Appendectomy,2025-05-04,2025-06-04,Tamil Nadu,2025,31,Yes,Recovered,3,No,8000,5:35:00 PM,African American,General Medicine,Admission,5.0,41,31
+407,45,Male,Fractured Leg,Cast and Physical Therapy,2022-01-24,2022-02-26,Puducherry,2022,33,No,Recovered,4,Yes,3000,12:05:00 AM,African American,General Medicine,Not Admission,5.0,12,33
+408,75,Female,Heart Attack,Cardiac Catheterization,2023-11-21,2023-12-26,West Bengal,2023,35,Yes,Stable,2,Yes,18000,3:17:00 AM,African American,General Practice,Admission,5.0,58,35
+409,28,Male,Allergic Reaction,Epinephrine Injection,2023-01-29,2023-02-26,Madhya Pradesh,2023,28,No,Recovered,5,No,100,9:06:00 AM,White,General Medicine,Not Admission,3.0,30,28
+410,52,Female,Respiratory Infection,Antibiotics and Rest,2022-11-03,2022-12-02,Delhi,2022,29,No,Stable,4,Yes,800,2:49:00 PM,White,General Practice,Admission,5.0,59,29
+411,35,Female,Childbirth,Delivery and Postnatal Care,2022-09-22,2022-10-22,Rajasthan,2022,30,No,Recovered,4,Yes,12000,2:13:00 PM,African American,Gastroenterology,Admission,5.0,60,30
+412,50,Male,Kidney Stones,Lithotripsy,2024-09-19,2024-10-20,Delhi,2024,31,No,Recovered,3,No,6000,7:32:00 PM,Asian,General Medicine,Admission,5.0,32,31
+413,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-05-23,2023-06-24,Chandigarh,2023,32,No,Stable,4,No,4000,12:34:00 PM,Asian,General Medicine,Admission,5.0,57,32
+414,48,Female,Heart Disease,Angioplasty,2023-12-02,2024-01-04,Punjab,2023,33,Yes,Recovered,4,No,15000,11:06:00 AM,Native American/Alaska Native,General Practice,Admission,5.0,42,33
+415,65,Male,Diabetes,Insulin Therapy,2024-05-03,2024-06-03,Puducherry,2024,31,No,Stable,3,Yes,2000,3:02:00 AM,White,General Medicine,Not Admission,5.0,45,31
+416,30,Female,Fractured Arm,X-Ray and Splint,2024-06-21,2024-07-20,Maharastra,2024,29,No,Recovered,5,Yes,500,1:58:00 PM,African American,General Medicine,Not Admission,8.0,15,29
+417,70,Male,Stroke,CT Scan and Medication,2025-12-18,2026-01-23,Tripura,2025,36,Yes,Stable,2,Yes,10000,9:46:00 AM,White,Orthopedics,Not Admission,5.0,15,36
+418,55,Female,Cancer,Surgery and Chemotherapy,2023-05-01,2023-06-08,Assam,2023,38,No,Recovered,4,Yes,25000,12:11:00 AM,African American,General Medicine,Not Admission,5.0,24,38
+419,68,Male,Hypertension,Medication and Counseling,2023-03-23,2023-04-22,Sikkim,2023,30,No,Stable,4,Yes,1000,3:31:00 PM,Native American/Alaska Native,General Medicine,Admission,5.0,39,30
+420,45,Female,Appendicitis,Appendectomy,2022-10-17,2022-11-18,Karnataka,2022,32,No,Recovered,3,No,8000,12:40:00 AM,Asian,Cardiology,Admission,5.0,34,32
+421,40,Male,Fractured Leg,Cast and Physical Therapy,2023-03-31,2023-05-04,Gujarat,2023,34,No,Recovered,4,No,3000,3:52:00 PM,African American,Orthopedics,Admission,5.0,36,34
+422,78,Female,Heart Attack,Cardiac Catheterization,2022-03-24,2022-04-29,Kerala,2022,36,Yes,Stable,2,Yes,18000,7:27:00 PM,Two or More Races,General Medicine,Admission,5.0,60,36
+423,25,Male,Allergic Reaction,Epinephrine Injection,2022-08-23,2022-09-21,Maharastra,2022,29,No,Recovered,5,No,100,3:54:00 PM,Two or More Races,Orthopedics,Admission,5.0,21,29
+424,52,Female,Respiratory Infection,Antibiotics and Rest,2025-09-13,2025-10-13,Meghalaya,2025,30,No,Stable,4,No,800,2:11:00 AM,White,General Medicine,Not Admission,2.0,46,30
+425,58,Male,Prostate Cancer,Radiation Therapy,2023-12-09,2024-01-15,Delhi,2023,37,No,Recovered,3,No,20000,8:54:00 PM,Asian,Orthopedics,Not Admission,9.0,11,37
+426,32,Female,Childbirth,Delivery and Postnatal Care,2025-11-12,2025-12-13,Madhya Pradesh,2025,31,No,Recovered,4,Yes,12000,8:18:00 AM,White,General Practice,Admission,5.0,51,31
+427,55,Male,Kidney Stones,Lithotripsy,2025-02-03,2025-03-07,Gujarat,2025,32,No,Recovered,3,No,6000,10:20:00 AM,African American,General Medicine,Not Admission,5.0,55,32
+428,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-02-27,2024-03-31,Tamil Nadu,2024,33,No,Stable,4,No,4000,9:29:00 PM,Native American/Alaska Native,General Practice,Not Admission,5.0,35,33
+429,55,Female,Heart Disease,Angioplasty,2022-02-09,2022-03-15,Kerala,2022,34,Yes,Recovered,3,No,15000,4:09:00 PM,White,General Medicine,Not Admission,5.0,24,34
+430,62,Male,Diabetes,Insulin Therapy,2025-06-03,2025-07-05,Goa,2025,32,No,Stable,4,No,2000,8:33:00 PM,Declined to Identify,Orthopedics,Not Admission,5.0,35,32
+431,35,Female,Fractured Arm,X-Ray and Splint,2024-08-19,2024-09-18,Maharastra,2024,30,Yes,Recovered,5,Yes,500,3:57:00 PM,Declined to Identify,General Medicine,Not Admission,5.0,53,30
+432,78,Male,Stroke,CT Scan and Medication,2024-05-08,2024-06-14,Manipur,2024,37,No,Stable,2,No,10000,6:03:00 PM,Native American/Alaska Native,General Practice,Not Admission,0.0,17,37
+433,53,Female,Cancer,Surgery and Chemotherapy,2024-02-18,2024-03-28,Punjab,2024,39,Yes,Recovered,4,No,25000,2:32:00 AM,Two or More Races,General Medicine,Admission,5.0,28,39
+434,72,Male,Hypertension,Medication and Counseling,2025-07-28,2025-08-28,Sikkim,2025,31,No,Stable,4,Yes,1000,6:10:00 PM,African American,General Medicine,Admission,4.0,17,31
+435,60,Female,Appendicitis,Appendectomy,2025-05-08,2025-06-10,Kerala,2025,33,Yes,Recovered,3,No,8000,1:26:00 PM,White,General Practice,Admission,5.0,48,33
+436,45,Male,Fractured Leg,Cast and Physical Therapy,2024-03-17,2024-04-21,Himachal Pradesh,2024,35,No,Recovered,4,No,3000,3:53:00 PM,Declined to Identify,General Medicine,Not Admission,10.0,18,35
+437,75,Female,Heart Attack,Cardiac Catheterization,2025-02-10,2025-03-19,Kerala,2025,37,Yes,Stable,2,Yes,18000,4:20:00 AM,Asian,General Medicine,Admission,5.0,13,37
+438,28,Male,Allergic Reaction,Epinephrine Injection,2023-06-14,2023-07-14,Madhya Pradesh,2023,30,No,Recovered,5,No,100,7:25:00 AM,White,General Medicine,Admission,5.0,53,30
+439,52,Female,Respiratory Infection,Antibiotics and Rest,2023-04-28,2023-05-29,Meghalaya,2023,31,No,Stable,4,No,800,2:15:00 AM,White,Cardiology,Admission,5.0,57,31
+440,67,Male,Prostate Cancer,Radiation Therapy,2025-03-01,2025-04-08,Delhi,2025,38,No,Recovered,3,No,20000,4:58:00 AM,White,General Medicine,Not Admission,5.0,48,38
+441,35,Female,Childbirth,Delivery and Postnatal Care,2024-03-31,2024-05-02,Jharkhand,2024,32,No,Recovered,4,No,12000,2:46:00 AM,African American,General Medicine,Admission,0.0,43,32
+442,50,Male,Kidney Stones,Lithotripsy,2024-08-17,2024-09-19,Haryana,2024,33,No,Recovered,3,No,6000,7:22:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,21,33
+443,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-04-23,2022-05-27,Tamil Nadu,2022,34,No,Stable,4,No,4000,8:30:00 AM,Pacific Islander,Gastroenterology,Not Admission,10.0,47,34
+444,48,Female,Heart Disease,Angioplasty,2022-07-20,2022-08-24,Tamil Nadu,2022,35,Yes,Recovered,4,No,15000,5:35:00 PM,African American,General Medicine,Not Admission,5.0,37,35
+445,65,Male,Diabetes,Insulin Therapy,2022-04-17,2022-05-20,Puducherry,2022,33,No,Stable,3,Yes,2000,7:37:00 AM,Pacific Islander,General Practice,Admission,5.0,13,33
+446,30,Female,Fractured Arm,X-Ray and Splint,2022-01-14,2022-02-14,Himachal Pradesh,2022,31,No,Recovered,5,Yes,500,4:46:00 PM,Pacific Islander,General Medicine,Admission,5.0,38,31
+447,70,Male,Stroke,CT Scan and Medication,2023-08-17,2023-09-24,Mizoram,2023,38,Yes,Stable,2,No,10000,10:33:00 PM,African American,Physiotherapy,Admission,5.0,36,38
+448,55,Female,Cancer,Surgery and Chemotherapy,2023-03-29,2023-05-08,Mizoram,2023,40,No,Recovered,4,No,25000,3:04:00 PM,Declined to Identify,General Medicine,Admission,5.0,54,40
+449,68,Male,Hypertension,Medication and Counseling,2022-05-25,2022-06-26,Sikkim,2022,32,No,Stable,4,Yes,1000,2:50:00 PM,Pacific Islander,Gastroenterology,Admission,5.0,19,32
+450,45,Female,Appendicitis,Appendectomy,2022-09-12,2022-10-16,Karnataka,2022,34,No,Recovered,3,No,8000,8:27:00 AM,Two or More Races,Physiotherapy,Admission,5.0,58,34
+451,40,Male,Fractured Leg,Cast and Physical Therapy,2025-11-17,2025-12-23,Puducherry,2025,36,No,Recovered,4,No,3000,8:07:00 AM,Asian,General Medicine,Admission,5.0,23,36
+452,78,Female,Heart Attack,Cardiac Catheterization,2024-10-31,2024-12-08,Kerala,2024,38,Yes,Stable,2,No,18000,9:20:00 PM,Two or More Races,General Practice,Not Admission,5.0,54,38
+453,25,Male,Allergic Reaction,Epinephrine Injection,2024-11-14,2024-12-15,Kerala,2024,31,No,Recovered,5,Yes,100,6:01:00 PM,White,General Medicine,Not Admission,5.0,60,31
+454,52,Female,Respiratory Infection,Antibiotics and Rest,2024-09-02,2024-10-04,Delhi,2024,32,No,Stable,4,No,800,12:56:00 PM,Two or More Races,General Medicine,Not Admission,5.0,50,32
+455,58,Male,Prostate Cancer,Radiation Therapy,2022-07-25,2022-09-02,Kerala,2022,39,No,Recovered,3,Yes,20000,1:41:00 AM,Declined to Identify,General Medicine,Not Admission,6.0,36,39
+456,32,Female,Childbirth,Delivery and Postnatal Care,2022-12-15,2023-01-17,Odisha,2022,33,No,Recovered,4,No,12000,1:38:00 PM,Native American/Alaska Native,General Medicine,Not Admission,5.0,29,33
+457,55,Male,Kidney Stones,Lithotripsy,2023-07-05,2023-08-08,Haryana,2023,34,No,Recovered,3,No,6000,6:28:00 PM,Two or More Races,General Medicine,Not Admission,5.0,26,34
+458,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-08-31,2025-10-05,Tamil Nadu,2025,35,No,Stable,4,No,4000,2:53:00 AM,Two or More Races,General Medicine,Not Admission,5.0,25,35
+459,55,Female,Heart Disease,Angioplasty,2025-10-22,2025-11-27,Kerala,2025,36,Yes,Recovered,3,No,15000,3:51:00 AM,Native American/Alaska Native,General Medicine,Admission,5.0,28,36
+460,62,Male,Diabetes,Insulin Therapy,2024-03-20,2024-04-23,Goa,2024,34,No,Stable,4,No,2000,5:54:00 AM,White,General Medicine,Not Admission,5.0,31,34
+461,35,Female,Fractured Arm,X-Ray and Splint,2023-02-15,2023-03-19,Himachal Pradesh,2023,32,Yes,Recovered,5,No,500,8:03:00 PM,African American,Orthopedics,Admission,5.0,36,32
+462,78,Male,Stroke,CT Scan and Medication,2023-10-06,2023-11-14,Tripura,2023,39,No,Stable,2,Yes,10000,2:11:00 AM,African American,Orthopedics,Admission,5.0,31,39
+463,53,Female,Cancer,Surgery and Chemotherapy,2022-11-06,2022-12-17,Meghalaya,2022,41,Yes,Recovered,4,No,25000,7:43:00 PM,White,General Practice,Admission,2.0,30,41
+464,72,Male,Hypertension,Medication and Counseling,2024-06-28,2024-07-31,Sikkim,2024,33,No,Stable,4,No,1000,5:14:00 AM,Two or More Races,General Medicine,Not Admission,9.0,30,33
+465,60,Female,Appendicitis,Appendectomy,2024-01-16,2024-02-20,Andhra Pradesh,2024,35,Yes,Recovered,3,No,8000,12:58:00 AM,Native American/Alaska Native,General Medicine,Not Admission,1.0,36,35
+466,45,Male,Fractured Leg,Cast and Physical Therapy,2022-07-16,2022-08-22,Gujarat,2022,37,No,Recovered,4,Yes,3000,9:59:00 AM,African American,General Medicine,Admission,5.0,43,37
+467,75,Female,Heart Attack,Cardiac Catheterization,2024-03-24,2024-05-02,West Bengal,2024,39,Yes,Stable,2,Yes,18000,3:17:00 AM,White,General Practice,Admission,5.0,52,39
+468,28,Male,Allergic Reaction,Epinephrine Injection,2025-06-03,2025-07-05,Kerala,2025,32,No,Recovered,5,No,100,1:00:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,31,32
+469,52,Female,Respiratory Infection,Antibiotics and Rest,2022-05-05,2022-06-07,Jammu & Kashmir,2022,33,No,Stable,4,Yes,800,2:59:00 PM,White,General Medicine,Not Admission,5.0,13,33
+470,67,Male,Prostate Cancer,Radiation Therapy,2022-10-01,2022-11-10,Assam,2022,40,No,Recovered,3,Yes,20000,3:35:00 PM,Two or More Races,General Medicine,Not Admission,5.0,18,40
+471,50,Male,Kidney Stones,Lithotripsy,2024-04-23,2024-05-28,Rajasthan,2024,35,No,Recovered,3,No,6000,7:42:00 PM,White,General Medicine,Admission,5.0,23,35
+472,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-09-01,2022-10-07,Chandigarh,2022,36,No,Stable,4,No,4000,5:04:00 PM,Two or More Races,General Practice,Not Admission,5.0,14,36
+473,48,Female,Heart Disease,Angioplasty,2023-04-30,2023-06-06,Tamil Nadu,2023,37,Yes,Recovered,4,Yes,15000,11:13:00 PM,White,General Practice,Not Admission,4.0,10,37
+474,65,Male,Diabetes,Insulin Therapy,2024-03-02,2024-04-06,Kerala,2024,35,No,Stable,3,Yes,2000,12:55:00 AM,Native American/Alaska Native,Cardiology,Not Admission,10.0,18,35
+475,30,Female,Fractured Arm,X-Ray and Splint,2025-01-27,2025-03-01,Punjab,2025,33,No,Recovered,5,No,500,2:52:00 AM,Native American/Alaska Native,General Medicine,Admission,2.0,54,33
+476,70,Male,Stroke,CT Scan and Medication,2024-10-14,2024-11-23,Tripura,2024,40,Yes,Stable,2,No,10000,4:16:00 AM,White,General Medicine,Not Admission,1.0,28,40
+477,55,Female,Cancer,Surgery and Chemotherapy,2022-11-20,2023-01-01,Assam,2022,42,No,Recovered,4,Yes,25000,10:35:00 PM,Two or More Races,General Medicine,Not Admission,5.0,59,42
+478,68,Male,Hypertension,Medication and Counseling,2022-04-18,2022-05-22,Sikkim,2022,34,No,Stable,4,No,1000,8:39:00 PM,White,General Medicine,Admission,5.0,36,34
+479,45,Female,Appendicitis,Appendectomy,2023-03-02,2023-04-07,Karnataka,2023,36,No,Recovered,3,No,8000,5:26:00 PM,White,General Medicine,Not Admission,5.0,30,36
+480,40,Male,Fractured Leg,Cast and Physical Therapy,2024-08-28,2024-10-05,Himachal Pradesh,2024,38,No,Recovered,4,No,3000,8:10:00 PM,Two or More Races,Orthopedics,Not Admission,8.0,25,38
+481,78,Female,Heart Attack,Cardiac Catheterization,2022-02-19,2022-03-31,Kerala,2022,40,Yes,Stable,2,Yes,18000,3:47:00 AM,African American,Neurology,Admission,5.0,24,40
+482,25,Male,Allergic Reaction,Epinephrine Injection,2025-01-07,2025-02-09,Madhya Pradesh,2025,33,No,Recovered,5,No,100,12:17:00 AM,White,General Medicine,Not Admission,8.0,50,33
+483,52,Female,Respiratory Infection,Antibiotics and Rest,2022-10-28,2022-12-01,Delhi,2022,34,No,Stable,4,No,800,7:24:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,33,34
+484,58,Male,Prostate Cancer,Radiation Therapy,2023-12-16,2024-01-26,Delhi,2023,41,No,Recovered,3,No,20000,12:34:00 PM,Pacific Islander,General Medicine,Admission,5.0,40,41
+485,32,Female,Childbirth,Delivery and Postnatal Care,2023-01-04,2023-02-08,Jharkhand,2023,35,No,Recovered,4,No,12000,8:29:00 PM,White,General Medicine,Admission,5.0,45,35
+486,55,Male,Kidney Stones,Lithotripsy,2022-12-19,2023-01-24,Gujarat,2022,36,No,Recovered,3,No,6000,11:22:00 AM,White,General Medicine,Not Admission,5.0,55,36
+487,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-02-07,2022-03-16,Tamil Nadu,2022,37,No,Stable,4,No,4000,12:59:00 PM,White,General Medicine,Admission,5.0,37,37
+488,55,Female,Heart Disease,Angioplasty,2025-10-18,2025-11-25,Tamil Nadu,2025,38,Yes,Recovered,3,Yes,15000,4:43:00 PM,African American,Renal,Admission,5.0,50,38
+489,62,Male,Diabetes,Insulin Therapy,2024-10-29,2024-12-04,Chandigarh,2024,36,No,Stable,4,No,2000,12:22:00 AM,White,General Practice,Admission,5.0,33,36
+490,35,Female,Fractured Arm,X-Ray and Splint,2023-01-12,2023-02-15,Himachal Pradesh,2023,34,Yes,Recovered,5,Yes,500,12:02:00 AM,Asian,General Medicine,Not Admission,5.0,17,34
+491,78,Male,Stroke,CT Scan and Medication,2025-04-08,2025-05-19,Manipur,2025,41,No,Stable,2,Yes,10000,11:49:00 PM,African American,Orthopedics,Not Admission,5.0,33,41
+492,53,Female,Cancer,Surgery and Chemotherapy,2022-07-10,2022-08-22,Meghalaya,2022,43,Yes,Recovered,4,Yes,25000,2:04:00 PM,Two or More Races,General Practice,Admission,5.0,24,43
+493,72,Male,Hypertension,Medication and Counseling,2022-12-12,2023-01-16,Sikkim,2022,35,No,Stable,4,No,1000,3:24:00 AM,African American,General Medicine,Admission,5.0,22,35
+494,60,Female,Appendicitis,Appendectomy,2025-04-15,2025-05-22,Kerala,2025,37,Yes,Recovered,3,Yes,8000,9:43:00 PM,White,Cardiology,Not Admission,5.0,10,37
+495,45,Male,Fractured Leg,Cast and Physical Therapy,2023-09-14,2023-10-23,Gujarat ,2023,39,No,Recovered,4,No,3000,5:06:00 PM,Declined to Identify,Orthopedics,Not Admission,5.0,50,39
+496,75,Female,Heart Attack,Cardiac Catheterization,2023-10-02,2023-11-12,Punjab,2023,41,Yes,Stable,2,Yes,18000,8:12:00 AM,African American,General Medicine,Admission,8.0,32,41
+497,28,Male,Allergic Reaction,Epinephrine Injection,2025-09-27,2025-10-31,Delhi,2025,34,No,Recovered,5,Yes,100,2:04:00 AM,African American,Orthopedics,Not Admission,5.0,22,34
+498,52,Female,Respiratory Infection,Antibiotics and Rest,2022-02-06,2022-03-13,Jammu & Kashmir,2022,35,No,Stable,4,Yes,800,12:04:00 PM,White,General Practice,Not Admission,5.0,22,35
+499,67,Male,Prostate Cancer,Radiation Therapy,2024-08-09,2024-09-20,Assam,2024,42,No,Recovered,3,No,20000,1:14:00 AM,White,Orthopedics,Not Admission,5.0,32,42
+500,35,Female,Childbirth,Delivery and Postnatal Care,2024-01-07,2024-02-12,Jharkhand,2024,36,No,Recovered,4,No,12000,1:10:00 PM,African American,Orthopedics,Admission,5.0,11,36
+501,50,Male,Kidney Stones,Lithotripsy,2025-04-10,2025-05-17,Haryana,2025,37,No,Recovered,3,No,6000,11:04:00 PM,Pacific Islander,Orthopedics,Not Admission,5.0,53,37
+502,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-08-11,2023-09-18,Chandigarh,2023,38,No,Stable,4,Yes,4000,7:47:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,16,38
+503,48,Female,Heart Disease,Angioplasty,2025-07-19,2025-08-27,Punjab,2025,39,Yes,Recovered,4,Yes,15000,9:06:00 AM,Declined to Identify,Orthopedics,Admission,5.0,26,39
+504,65,Male,Diabetes,Insulin Therapy,2024-06-30,2024-08-06,Kerala,2024,37,No,Stable,3,Yes,2000,8:21:00 AM,White,General Medicine,Admission,5.0,46,37
+505,30,Female,Fractured Arm,X-Ray and Splint,2024-06-25,2024-07-30,Himachal Pradesh,2024,35,No,Recovered,5,No,500,11:40:00 AM,African American,Orthopedics,Admission,5.0,37,35
+506,70,Male,Stroke,CT Scan and Medication,2023-12-27,2024-02-07,Manipur,2023,42,Yes,Stable,2,No,10000,10:32:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,29,42
+507,55,Female,Cancer,Surgery and Chemotherapy,2024-12-17,2025-01-30,Meghalaya,2024,44,No,Recovered,4,No,25000,6:31:00 PM,Native American/Alaska Native,General Practice,Not Admission,8.0,26,44
+508,68,Male,Hypertension,Medication and Counseling,2023-04-26,2023-06-01,Sikkim,2023,36,No,Stable,4,No,1000,12:30:00 PM,African American,General Medicine,Admission,7.0,27,36
+509,45,Female,Appendicitis,Appendectomy,2023-12-20,2024-01-27,Kerala,2023,38,No,Recovered,3,No,8000,4:02:00 PM,White,General Medicine,Admission,8.0,15,38
+510,40,Male,Fractured Leg,Cast and Physical Therapy,2024-06-23,2024-08-02,Gujarat,2024,40,No,Recovered,4,No,3000,11:01:00 PM,African American,General Practice,Not Admission,5.0,32,40
+511,78,Female,Heart Attack,Cardiac Catheterization,2023-08-20,2023-10-01,Punjab,2023,42,Yes,Stable,2,No,18000,2:48:00 AM,White,General Practice,Not Admission,5.0,38,42
+512,25,Male,Allergic Reaction,Epinephrine Injection,2024-08-03,2024-09-07,Madhya Pradesh,2024,35,No,Recovered,5,Yes,100,7:03:00 AM,Two or More Races,General Medicine,Not Admission,5.0,27,35
+513,52,Female,Respiratory Infection,Antibiotics and Rest,2024-01-29,2024-03-05,Delhi,2024,36,No,Stable,4,No,800,5:00:00 AM,Two or More Races,General Medicine,Admission,5.0,52,36
+514,58,Male,Prostate Cancer,Radiation Therapy,2024-07-21,2024-09-02,Kerala,2024,43,No,Recovered,3,No,20000,7:36:00 PM,White,General Practice,Admission,5.0,53,43
+515,32,Female,Childbirth,Delivery and Postnatal Care,2022-05-09,2022-06-15,Bihar,2022,37,No,Recovered,4,No,12000,9:26:00 PM,Two or More Races,Gastroenterology,Not Admission,3.0,15,37
+516,55,Male,Kidney Stones,Lithotripsy,2022-01-24,2022-03-03,Haryana,2022,38,No,Recovered,3,Yes,6000,4:44:00 PM,African American,General Medicine,Not Admission,5.0,15,38
+517,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-05-22,2023-06-30,Odisha,2023,39,No,Stable,4,No,4000,10:40:00 AM,White,General Practice,Admission,5.0,29,39
+518,55,Female,Heart Disease,Angioplasty,2023-03-25,2023-05-04,Punjab,2023,40,Yes,Recovered,3,Yes,15000,6:29:00 PM,White,Orthopedics,Admission,5.0,19,40
+519,62,Male,Diabetes,Insulin Therapy,2024-10-18,2024-11-25,Goa,2024,38,No,Stable,4,Yes,2000,10:08:00 PM,White,Orthopedics,Admission,5.0,19,38
+520,35,Female,Fractured Arm,X-Ray and Splint,2022-07-16,2022-08-21,Maharastra,2022,36,Yes,Recovered,5,Yes,500,3:09:00 AM,African American,Cardiology,Not Admission,5.0,50,36
+521,78,Male,Stroke,CT Scan and Medication,2025-04-29,2025-06-11,Mizoram,2025,43,No,Stable,2,Yes,10000,10:19:00 PM,Two or More Races,Orthopedics,Not Admission,0.0,49,43
+522,53,Female,Cancer,Surgery and Chemotherapy,2022-07-12,2022-08-26,Meghalaya,2022,45,Yes,Recovered,4,No,25000,6:52:00 PM,Two or More Races,Orthopedics,Admission,9.0,42,45
+523,72,Male,Hypertension,Medication and Counseling,2022-03-16,2022-04-23,Sikkim,2022,38,No,Stable,4,Yes,1000,8:16:00 PM,White,Cardiology,Not Admission,5.0,41,38
+524,60,Female,Appendicitis,Appendectomy,2023-08-21,2023-09-29,Andhra Pradesh,2023,39,Yes,Recovered,3,No,8000,10:15:00 PM,White,General Practice,Admission,7.0,56,39
+525,45,Male,Fractured Leg,Cast and Physical Therapy,2023-10-30,2023-12-10,Puducherry,2023,41,No,Recovered,4,Yes,3000,5:24:00 PM,Asian,General Medicine,Admission,5.0,29,41
+526,75,Female,Heart Attack,Cardiac Catheterization,2023-04-29,2023-06-11,West Bengal,2023,43,Yes,Stable,2,No,18000,7:08:00 PM,White,General Medicine,Not Admission,2.0,44,43
+527,28,Male,Allergic Reaction,Epinephrine Injection,2024-02-06,2024-03-13,Kerala,2024,36,No,Recovered,5,No,100,1:06:00 AM,African American,General Practice,Not Admission,5.0,18,36
+528,52,Female,Respiratory Infection,Antibiotics and Rest,2023-12-24,2024-01-30,Jammu & Kashmir,2023,37,No,Stable,4,No,800,11:59:00 PM,White,General Medicine,Admission,5.0,49,37
+529,67,Male,Prostate Cancer,Radiation Therapy,2022-03-04,2022-04-17,Assam,2022,44,No,Recovered,3,No,20000,3:13:00 AM,White,General Practice,Admission,5.0,38,44
+530,35,Female,Childbirth,Delivery and Postnatal Care,2023-01-15,2023-02-22,Uttar Pradesh,2023,38,No,Recovered,4,Yes,12000,2:17:00 PM,Asian,General Medicine,Not Admission,7.0,32,38
+531,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-03-28,2022-05-07,Tamil Nadu,2022,40,No,Stable,4,No,4000,10:10:00 PM,Native American/Alaska Native,General Medicine,Not Admission,5.0,38,40
+532,48,Female,Heart Disease,Angioplasty,2025-05-02,2025-06-12,Punjab,2025,41,Yes,Recovered,4,No,15000,12:05:00 PM,Two or More Races,Orthopedics,Admission,4.0,48,41
+533,65,Male,Diabetes,Insulin Therapy,2023-04-30,2023-06-08,Kerala,2023,39,No,Stable,3,Yes,2000,4:45:00 PM,White,General Medicine,Admission,5.0,46,39
+534,30,Female,Fractured Arm,X-Ray and Splint,2022-06-30,2022-08-06,Maharastra,2022,37,No,Recovered,5,Yes,500,5:16:00 PM,Asian,General Medicine,Not Admission,5.0,45,37
+535,70,Male,Stroke,CT Scan and Medication,2022-10-30,2022-12-13,Manipur,2022,44,Yes,Stable,2,No,10000,12:38:00 PM,Asian,General Medicine,Admission,7.0,22,44
+536,55,Female,Cancer,Surgery and Chemotherapy,2022-03-19,2022-05-04,Assam,2022,46,No,Recovered,4,No,25000,6:01:00 AM,African American,Cardiology,Admission,4.0,57,46
+537,68,Male,Hypertension,Medication and Counseling,2025-03-19,2025-04-28,Punjab,2025,40,No,Stable,4,No,1000,5:52:00 PM,White,General Medicine,Not Admission,5.0,39,40
+538,45,Female,Appendicitis,Appendectomy,2023-08-21,2023-10-02,Tamil Nadu,2023,42,No,Recovered,3,No,8000,11:20:00 PM,White,General Medicine,Not Admission,6.0,54,42
+539,40,Male,Fractured Leg,Cast and Physical Therapy,2024-09-20,2024-11-01,Gujarat,2024,42,No,Recovered,4,No,3000,1:02:00 PM,Asian,General Practice,Not Admission,5.0,34,42
+540,78,Female,Heart Attack,Cardiac Catheterization,2023-05-17,2023-06-30,Punjab,2023,44,Yes,Stable,2,No,18000,10:00:00 PM,White,General Practice,Not Admission,7.0,41,44
+541,25,Male,Allergic Reaction,Epinephrine Injection,2025-01-25,2025-03-03,Kerala,2025,37,No,Recovered,5,No,100,5:41:00 AM,Native American/Alaska Native,General Practice,Admission,9.0,49,37
+542,52,Female,Respiratory Infection,Antibiotics and Rest,2022-12-19,2023-01-26,Meghalaya,2022,38,No,Stable,4,Yes,800,5:51:00 PM,African American,General Medicine,Admission,5.0,36,38
+543,58,Male,Prostate Cancer,Radiation Therapy,2023-07-18,2023-09-01,Delhi,2023,45,No,Recovered,3,Yes,20000,1:51:00 AM,Two or More Races,Orthopedics,Not Admission,5.0,49,45
+544,32,Female,Childbirth,Delivery and Postnatal Care,2023-09-15,2023-10-24,Rajasthan,2023,39,No,Recovered,4,No,12000,2:32:00 PM,Asian,General Medicine,Admission,5.0,41,39
+545,55,Male,Kidney Stones,Lithotripsy,2022-10-09,2022-11-18,Haryana,2022,40,No,Recovered,3,No,6000,6:55:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,33,40
+546,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-12-14,2023-01-24,Chandigarh,2022,41,No,Stable,4,Yes,4000,3:47:00 PM,African American,Orthopedics,Not Admission,2.0,54,41
+547,55,Female,Heart Disease,Angioplasty,2024-12-31,2025-02-11,Tamil Nadu,2024,42,Yes,Recovered,3,No,15000,7:38:00 PM,White,General Medicine,Admission,5.0,56,42
+548,62,Male,Diabetes,Insulin Therapy,2024-04-14,2024-05-24,Kerala,2024,40,No,Stable,4,Yes,2000,12:29:00 AM,African American,General Medicine,Not Admission,7.0,47,40
+549,35,Female,Fractured Arm,X-Ray and Splint,2024-02-07,2024-03-16,Maharastra,2024,38,Yes,Recovered,5,No,500,11:15:00 AM,White,General Medicine,Not Admission,5.0,42,38
+550,78,Male,Stroke,CT Scan and Medication,2024-09-06,2024-10-21,Mizoram,2024,45,No,Stable,2,No,10000,3:47:00 PM,African American,General Medicine,Not Admission,5.0,18,45
+551,53,Female,Cancer,Surgery and Chemotherapy,2025-09-10,2025-10-27,Assam,2025,47,Yes,Recovered,4,No,25000,9:42:00 PM,Declined to Identify,General Medicine,Not Admission,5.0,23,47
+552,72,Male,Hypertension,Medication and Counseling,2022-02-08,2022-03-21,Goa,2022,41,No,Stable,4,Yes,1000,4:05:00 PM,White,General Medicine,Admission,2.0,42,41
+553,60,Female,Appendicitis,Appendectomy,2025-05-02,2025-06-14,West Bengal,2025,43,Yes,Recovered,3,No,8000,12:07:00 PM,Pacific Islander,General Practice,Admission,0.0,22,43
+554,45,Male,Fractured Leg,Cast and Physical Therapy,2022-01-14,2022-02-26,Himachal Pradesh,2022,43,No,Recovered,4,No,3000,7:28:00 AM,White,General Medicine,Admission,1.0,55,43
+555,75,Female,Heart Attack,Cardiac Catheterization,2022-01-29,2022-03-15,West Bengal,2022,45,Yes,Stable,2,No,18000,6:32:00 AM,White,Orthopedics,Admission,5.0,49,45
+556,28,Male,Allergic Reaction,Epinephrine Injection,2024-11-21,2024-12-29,Madhya Pradesh,2024,38,No,Recovered,5,Yes,100,5:56:00 PM,White,General Medicine,Not Admission,9.0,10,38
+557,52,Female,Respiratory Infection,Antibiotics and Rest,2024-01-20,2024-02-28,Puducherry,2024,39,No,Stable,4,No,800,1:38:00 PM,Pacific Islander,Orthopedics,Not Admission,5.0,18,39
+558,67,Male,Prostate Cancer,Radiation Therapy,2022-08-31,2022-10-16,Delhi,2022,46,No,Recovered,3,Yes,20000,3:06:00 AM,Asian,General Medicine,Admission,5.0,29,46
+559,35,Female,Childbirth,Delivery and Postnatal Care,2024-03-15,2024-04-24,Madhya Pradesh,2024,40,No,Recovered,4,Yes,12000,3:13:00 AM,White,General Medicine,Not Admission,5.0,57,40
+560,50,Male,Kidney Stones,Lithotripsy,2022-05-24,2022-07-04,Haryana,2022,41,No,Recovered,3,Yes,6000,1:53:00 AM,Two or More Races,General Practice,Not Admission,5.0,57,41
+561,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-10-11,2023-11-22,Odisha,2023,42,No,Stable,4,Yes,4000,7:34:00 AM,White,General Medicine,Admission,5.0,11,42
+562,48,Female,Heart Disease,Angioplasty,2025-02-24,2025-04-08,Kerala,2025,43,Yes,Recovered,4,No,15000,11:27:00 AM,White,General Medicine,Not Admission,5.0,38,43
+563,65,Male,Diabetes,Insulin Therapy,2024-07-18,2024-08-28,Goa,2024,41,No,Stable,3,No,2000,5:53:00 AM,Asian,General Medicine,Admission,5.0,54,41
+564,30,Female,Fractured Arm,X-Ray and Splint,2023-05-23,2023-07-01,Maharastra,2023,39,No,Recovered,5,No,500,3:04:00 PM,White,General Medicine,Admission,5.0,23,39
+565,70,Male,Stroke,CT Scan and Medication,2023-04-20,2023-06-05,Tripura,2023,46,Yes,Stable,2,Yes,10000,4:44:00 AM,Declined to Identify,Physiotherapy,Admission,9.0,13,46
+566,55,Female,Cancer,Surgery and Chemotherapy,2023-03-29,2023-05-16,Assam,2023,48,No,Recovered,4,No,25000,12:18:00 PM,White,General Medicine,Admission,5.0,20,48
+567,68,Male,Hypertension,Medication and Counseling,2024-04-13,2024-05-25,Goa,2024,42,No,Stable,4,No,1000,9:28:00 PM,White,General Medicine,Admission,5.0,13,42
+568,45,Female,Appendicitis,Appendectomy,2022-01-21,2022-03-06,Andhra Pradesh,2022,44,No,Recovered,3,Yes,8000,6:09:00 PM,Declined to Identify,General Medicine,Admission,5.0,11,44
+569,40,Male,Fractured Leg,Cast and Physical Therapy,2024-05-29,2024-07-12,Himachal Pradesh,2024,44,No,Recovered,4,No,3000,7:30:00 AM,Declined to Identify,Neurology,Not Admission,5.0,10,44
+570,78,Female,Heart Attack,Cardiac Catheterization,2022-08-10,2022-09-25,Punjab,2022,46,Yes,Stable,2,Yes,18000,12:33:00 AM,Declined to Identify,Physiotherapy,Not Admission,5.0,18,46
+571,25,Male,Allergic Reaction,Epinephrine Injection,2023-06-03,2023-07-12,Kerala,2023,39,No,Recovered,5,Yes,100,12:30:00 AM,Declined to Identify,General Practice,Not Admission,5.0,49,39
+572,52,Female,Respiratory Infection,Antibiotics and Rest,2024-01-18,2024-02-27,Puducherry,2024,40,No,Stable,4,Yes,800,3:51:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,59,40
+573,58,Male,Prostate Cancer,Radiation Therapy,2023-01-21,2023-03-09,Maharastra,2023,47,No,Recovered,3,No,20000,1:08:00 AM,White,General Practice,Admission,5.0,49,47
+574,32,Female,Childbirth,Delivery and Postnatal Care,2024-03-20,2024-04-30,Bihar,2024,41,No,Recovered,4,Yes,12000,7:08:00 AM,White,General Medicine,Admission,2.0,34,41
+575,55,Male,Kidney Stones,Lithotripsy,2025-04-20,2025-06-01,Haryana,2025,42,No,Recovered,3,No,6000,10:18:00 PM,African American,Orthopedics,Not Admission,5.0,35,42
+576,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-05-24,2025-07-06,Chandigarh,2025,43,No,Stable,4,No,4000,1:08:00 PM,African American,General Medicine,Admission,5.0,32,43
+577,55,Female,Heart Disease,Angioplasty,2024-08-21,2024-10-04,Kerala,2024,44,Yes,Recovered,3,No,15000,3:52:00 PM,White,General Medicine,Not Admission,3.0,23,44
+578,62,Male,Diabetes,Insulin Therapy,2023-06-03,2023-07-15,Puducherry,2023,42,No,Stable,4,No,2000,1:00:00 AM,African American,General Medicine,Not Admission,5.0,26,42
+579,35,Female,Fractured Arm,X-Ray and Splint,2022-05-22,2022-07-01,Himachal Pradesh,2022,40,Yes,Recovered,5,Yes,500,4:36:00 AM,White,General Practice,Not Admission,5.0,20,40
+580,78,Male,Stroke,CT Scan and Medication,2025-12-30,2026-02-15,Tripura,2025,47,No,Stable,2,No,10000,7:14:00 AM,White,Physiotherapy,Admission,5.0,58,47
+581,53,Female,Cancer,Surgery and Chemotherapy,2025-09-18,2025-11-06,Assam,2025,49,Yes,Recovered,4,Yes,25000,9:45:00 PM,African American,General Medicine,Admission,4.0,25,49
+582,72,Male,Hypertension,Medication and Counseling,2023-09-13,2023-10-26,Goa,2023,43,No,Stable,4,Yes,1000,7:07:00 AM,White,General Practice,Admission,5.0,11,43
+583,60,Female,Appendicitis,Appendectomy,2023-09-18,2023-11-02,Punjab,2023,45,Yes,Recovered,3,Yes,8000,12:29:00 PM,Native American/Alaska Native,General Medicine,Not Admission,1.0,35,45
+584,45,Male,Fractured Leg,Cast and Physical Therapy,2025-01-21,2025-03-07,Gujarat,2025,45,No,Recovered,4,No,3000,6:56:00 PM,African American,General Medicine,Not Admission,4.0,57,45
+585,75,Female,Heart Attack,Cardiac Catheterization,2022-08-21,2022-10-07,West Bengal,2022,47,Yes,Stable,2,No,18000,7:41:00 PM,White,Orthopedics,Not Admission,5.0,30,47
+586,28,Male,Allergic Reaction,Epinephrine Injection,2022-12-03,2023-01-12,Madhya Pradesh,2022,40,No,Recovered,5,Yes,100,7:38:00 PM,Two or More Races,General Practice,Not Admission,5.0,22,40
+587,52,Female,Respiratory Infection,Antibiotics and Rest,2025-10-23,2025-12-03,Jammu & Kashmir,2025,41,No,Stable,4,Yes,800,5:35:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,50,41
+588,67,Male,Prostate Cancer,Radiation Therapy,2024-11-01,2024-12-19,Karnataka,2024,48,No,Recovered,3,No,20000,6:21:00 PM,Asian,General Medicine,Admission,5.0,55,48
+589,35,Female,Childbirth,Delivery and Postnatal Care,2023-12-25,2024-02-05,Bihar,2023,42,No,Recovered,4,No,12000,10:13:00 AM,White,Physiotherapy,Not Admission,5.0,43,42
+590,50,Male,Kidney Stones,Lithotripsy,2024-12-05,2025-01-17,Punjab,2024,43,No,Recovered,3,No,6000,7:38:00 PM,Asian,General Medicine,Admission,5.0,55,43
+591,48,Female,Heart Disease,Angioplasty,2024-05-18,2024-07-02,Tamil Nadu,2024,45,Yes,Recovered,4,No,15000,5:36:00 PM,Declined to Identify,Cardiology,Not Admission,5.0,18,45
+592,65,Male,Diabetes,Insulin Therapy,2022-05-12,2022-06-24,Puducherry,2022,43,No,Stable,3,No,2000,10:41:00 AM,Asian,General Practice,Not Admission,3.0,53,43
+593,30,Female,Fractured Arm,X-Ray and Splint,2025-09-13,2025-10-24,Himachal Pradesh,2025,41,No,Recovered,5,No,500,6:39:00 PM,Two or More Races,Orthopedics,Admission,10.0,21,41
+594,70,Male,Stroke,CT Scan and Medication,2025-03-31,2025-05-18,Tripura,2025,48,Yes,Stable,2,Yes,10000,11:03:00 PM,White,General Medicine,Not Admission,5.0,21,48
+595,55,Female,Cancer,Surgery and Chemotherapy,2023-03-18,2023-05-07,Meghalaya,2023,50,No,Recovered,4,No,25000,10:11:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,26,50
+596,68,Male,Hypertension,Medication and Counseling,2022-03-29,2022-05-12,Arunachal Pradesh,2022,44,No,Stable,4,No,1000,7:56:00 PM,White,Cardiology,Admission,5.0,34,44
+597,45,Female,Appendicitis,Appendectomy,2024-09-20,2024-11-05,Andhra Pradesh,2024,46,No,Recovered,3,No,8000,2:46:00 PM,African American,General Medicine,Admission,5.0,56,46
+598,40,Male,Fractured Leg,Cast and Physical Therapy,2024-05-26,2024-07-11,Himachal Pradesh,2024,46,No,Recovered,4,No,3000,5:11:00 PM,Two or More Races,General Medicine,Admission,8.0,54,46
+599,78,Female,Heart Attack,Cardiac Catheterization,2024-08-08,2024-09-25,Kerala,2024,48,Yes,Stable,2,No,18000,1:51:00 PM,Native American/Alaska Native,General Medicine,Not Admission,5.0,57,48
+600,25,Male,Allergic Reaction,Epinephrine Injection,2023-07-14,2023-08-24,Tamil Nadu,2023,41,No,Recovered,5,Yes,100,6:29:00 PM,White,Physiotherapy,Admission,4.0,49,41
+601,52,Female,Respiratory Infection,Antibiotics and Rest,2025-11-08,2025-12-20,Puducherry,2025,42,No,Stable,4,No,800,11:55:00 PM,Declined to Identify,General Medicine,Admission,5.0,49,42
+602,58,Male,Prostate Cancer,Radiation Therapy,2025-11-13,2026-01-01,Kerala,2025,49,No,Recovered,3,No,20000,2:12:00 PM,Two or More Races,Orthopedics,Not Admission,5.0,38,49
+603,32,Female,Childbirth,Delivery and Postnatal Care,2024-11-07,2024-12-20,Bihar,2024,43,No,Recovered,4,No,12000,9:24:00 PM,African American,General Practice,Admission,10.0,58,43
+604,55,Male,Kidney Stones,Lithotripsy,2025-04-29,2025-06-12,Gujarat,2025,44,No,Recovered,3,No,6000,5:30:00 AM,White,Physiotherapy,Not Admission,5.0,59,44
+605,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-02-10,2022-03-27,Odisha,2022,45,No,Stable,4,Yes,4000,8:39:00 PM,White,General Medicine,Admission,5.0,39,45
+606,55,Female,Heart Disease,Angioplasty,2025-02-28,2025-04-15,Punjab,2025,46,Yes,Recovered,3,No,15000,4:48:00 PM,White,General Medicine,Admission,5.0,41,46
+607,62,Male,Diabetes,Insulin Therapy,2023-12-08,2024-01-21,Puducherry,2023,44,No,Stable,4,No,2000,5:32:00 AM,African American,General Medicine,Not Admission,5.0,28,44
+608,35,Female,Fractured Arm,X-Ray and Splint,2022-02-08,2022-03-22,Maharastra,2022,42,Yes,Recovered,5,No,500,10:22:00 PM,Native American/Alaska Native,General Medicine,Not Admission,5.0,52,42
+609,78,Male,Stroke,CT Scan and Medication,2024-01-21,2024-03-10,Mizoram,2024,49,No,Stable,2,Yes,10000,5:08:00 AM,White,Neurology,Admission,5.0,48,49
+610,53,Female,Cancer,Surgery and Chemotherapy,2024-10-23,2024-12-13,Mizoram,2024,51,Yes,Recovered,4,No,25000,2:00:00 AM,White,General Medicine,Not Admission,4.0,58,51
+611,72,Male,Hypertension,Medication and Counseling,2024-10-03,2024-11-17,Goa,2024,45,No,Stable,4,No,1000,11:19:00 PM,Two or More Races,General Practice,Not Admission,5.0,58,45
+612,60,Female,Appendicitis,Appendectomy,2023-02-02,2023-03-21,Andhra Pradesh,2023,47,Yes,Recovered,3,No,8000,3:56:00 PM,Declined to Identify,General Practice,Not Admission,6.0,36,47
+613,45,Male,Fractured Leg,Cast and Physical Therapy,2025-08-17,2025-10-03,Puducherry,2025,47,No,Recovered,4,No,3000,10:32:00 PM,Native American/Alaska Native,Renal,Not Admission,5.0,31,47
+614,75,Female,Heart Attack,Cardiac Catheterization,2022-11-30,2023-01-18,Kerala,2022,49,Yes,Stable,2,No,18000,4:06:00 AM,Pacific Islander,General Medicine,Admission,5.0,60,49
+615,28,Male,Allergic Reaction,Epinephrine Injection,2023-05-26,2023-07-07,Madhya Pradesh,2023,42,No,Recovered,5,No,100,9:46:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,46,42
+616,52,Female,Respiratory Infection,Antibiotics and Rest,2023-07-06,2023-08-18,Delhi,2023,43,No,Stable,4,No,800,10:14:00 PM,White,General Medicine,Admission,0.0,47,43
+617,67,Male,Prostate Cancer,Radiation Therapy,2024-06-16,2024-08-05,Delhi,2024,50,No,Recovered,3,Yes,20000,8:05:00 AM,White,General Medicine,Admission,5.0,53,50
+618,35,Female,Childbirth,Delivery and Postnatal Care,2023-01-09,2023-02-22,Bihar,2023,44,No,Recovered,4,Yes,12000,4:39:00 AM,African American,General Medicine,Admission,5.0,47,44
+619,50,Male,Kidney Stones,Lithotripsy,2022-08-17,2022-10-01,Haryana,2022,45,No,Recovered,3,Yes,6000,2:46:00 PM,Declined to Identify,General Practice,Admission,5.0,21,45
+620,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-09-28,2024-11-13,Chandigarh,2024,46,No,Stable,4,No,4000,8:49:00 PM,African American,Orthopedics,Admission,5.0,18,46
+621,48,Female,Heart Disease,Angioplasty,2024-05-21,2024-07-07,Himachal Pradesh,2024,47,Yes,Recovered,4,Yes,15000,3:54:00 AM,Native American/Alaska Native,General Medicine,Not Admission,2.0,53,47
+622,65,Male,Diabetes,Insulin Therapy,2022-03-06,2022-04-20,Goa,2022,45,No,Stable,3,No,2000,9:47:00 PM,African American,General Practice,Admission,5.0,50,45
+623,30,Female,Fractured Arm,X-Ray and Splint,2023-07-12,2023-08-24,Himachal Pradesh,2023,43,No,Recovered,5,No,500,2:40:00 AM,African American,General Medicine,Not Admission,5.0,17,43
+624,70,Male,Stroke,CT Scan and Medication,2023-05-30,2023-07-19,Manipur,2023,50,Yes,Stable,2,Yes,10000,6:11:00 PM,White,Orthopedics,Admission,1.0,16,50
+625,55,Female,Cancer,Surgery and Chemotherapy,2024-08-20,2024-10-11,Kerala,2024,52,No,Recovered,4,No,25000,4:02:00 PM,Asian,Cardiology,Not Admission,7.0,10,52
+626,68,Male,Hypertension,Medication and Counseling,2022-06-23,2022-08-08,Arunachal Pradesh,2022,46,No,Stable,4,No,1000,12:03:00 AM,Two or More Races,Orthopedics,Admission,5.0,39,46
+627,45,Female,Appendicitis,Appendectomy,2024-03-01,2024-04-18,Karnataka,2024,48,No,Recovered,3,No,8000,10:17:00 PM,African American,General Medicine,Admission,5.0,54,48
+628,40,Male,Fractured Leg,Cast and Physical Therapy,2024-08-20,2024-10-07,Puducherry,2024,48,No,Recovered,4,Yes,3000,11:11:00 PM,Declined to Identify,General Medicine,Admission,5.0,37,48
+629,78,Female,Heart Attack,Cardiac Catheterization,2025-01-24,2025-03-15,Kerala,2025,50,Yes,Stable,2,No,18000,3:24:00 AM,African American,General Practice,Not Admission,5.0,55,50
+630,25,Male,Allergic Reaction,Epinephrine Injection,2023-10-17,2023-11-29,Kerala,2023,43,No,Recovered,5,Yes,100,11:48:00 PM,White,General Medicine,Admission,5.0,16,43
+631,52,Female,Respiratory Infection,Antibiotics and Rest,2023-11-20,2024-01-03,Meghalaya,2023,44,No,Stable,4,Yes,800,2:54:00 PM,White,General Medicine,Not Admission,9.0,12,44
+632,58,Male,Prostate Cancer,Radiation Therapy,2025-03-03,2025-04-23,Assam,2025,51,No,Recovered,3,Yes,20000,2:14:00 PM,African American,General Medicine,Admission,5.0,11,51
+633,32,Female,Childbirth,Delivery and Postnatal Care,2024-10-02,2024-11-16,Uttar Pradesh,2024,45,No,Recovered,4,Yes,12000,5:42:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,52,45
+634,55,Male,Kidney Stones,Lithotripsy,2022-07-24,2022-09-08,Rajasthan,2022,46,No,Recovered,3,Yes,6000,7:05:00 AM,African American,General Medicine,Not Admission,5.0,25,46
+635,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-04-11,2023-05-28,Tamil Nadu,2023,47,No,Stable,4,No,4000,12:24:00 PM,Native American/Alaska Native,General Medicine,Not Admission,4.0,53,47
+636,55,Female,Heart Disease,Angioplasty,2025-10-01,2025-11-18,Kerala,2025,48,Yes,Recovered,3,Yes,15000,2:12:00 PM,Declined to Identify,General Practice,Admission,5.0,33,48
+637,62,Male,Diabetes,Insulin Therapy,2024-11-23,2025-01-08,Goa,2024,46,No,Stable,4,Yes,2000,11:04:00 AM,White,General Medicine,Not Admission,5.0,55,46
+638,35,Female,Fractured Arm,X-Ray and Splint,2024-05-12,2024-06-25,Himachal Pradesh,2024,44,Yes,Recovered,5,No,500,9:12:00 PM,African American,Orthopedics,Not Admission,5.0,19,44
+639,78,Male,Stroke,CT Scan and Medication,2022-05-05,2022-06-25,Tripura,2022,51,No,Stable,2,No,10000,9:23:00 AM,Two or More Races,General Medicine,Not Admission,5.0,22,51
+640,53,Female,Cancer,Surgery and Chemotherapy,2024-04-22,2024-06-14,Mizoram,2024,53,Yes,Recovered,4,Yes,25000,4:09:00 AM,African American,General Practice,Not Admission,5.0,32,53
+641,72,Male,Hypertension,Medication and Counseling,2022-07-03,2022-08-19,Sikkim,2022,47,No,Stable,4,No,1000,2:57:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,34,47
+642,60,Female,Appendicitis,Appendectomy,2024-08-31,2024-10-19,Kerala,2024,49,Yes,Recovered,3,No,8000,1:33:00 PM,African American,General Medicine,Not Admission,5.0,29,49
+643,45,Male,Fractured Leg,Cast and Physical Therapy,2024-05-06,2024-06-24,Gujarat,2024,49,No,Recovered,4,No,3000,3:37:00 PM,White,Orthopedics,Not Admission,5.0,40,49
+644,75,Female,Heart Attack,Cardiac Catheterization,2024-02-08,2024-03-30,Kerala,2024,51,Yes,Stable,2,Yes,18000,10:36:00 AM,Declined to Identify,General Medicine,Admission,5.0,49,51
+645,28,Male,Allergic Reaction,Epinephrine Injection,2022-04-08,2022-05-22,Kerala,2022,44,No,Recovered,5,No,100,11:17:00 AM,Pacific Islander,General Practice,Not Admission,5.0,10,44
+646,52,Female,Respiratory Infection,Antibiotics and Rest,2025-10-27,2025-12-11,Puducherry,2025,45,No,Stable,4,Yes,800,3:27:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,52,45
+647,67,Male,Prostate Cancer,Radiation Therapy,2023-02-06,2023-03-30,Karnataka,2023,52,No,Recovered,3,No,20000,10:51:00 AM,Native American/Alaska Native,General Medicine,Not Admission,5.0,28,52
+648,35,Female,Childbirth,Delivery and Postnatal Care,2024-03-28,2024-05-13,Uttar Pradesh,2024,46,No,Recovered,4,No,12000,3:07:00 PM,Asian,General Medicine,Admission,5.0,13,46
+649,50,Male,Kidney Stones,Lithotripsy,2024-10-01,2024-11-17,Haryana,2024,47,No,Recovered,3,No,6000,11:35:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,47,47
+650,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-10-29,2025-12-16,Odisha,2025,48,No,Stable,4,Yes,4000,2:44:00 PM,Asian,General Medicine,Not Admission,5.0,26,48
+651,65,Male,Diabetes,Insulin Therapy,2024-05-11,2024-06-27,Puducherry,2024,47,No,Stable,3,No,2000,2:46:00 AM,African American,General Medicine,Not Admission,5.0,31,47
+652,30,Female,Fractured Arm,X-Ray and Splint,2025-11-13,2025-12-28,Maharastra,2025,45,No,Recovered,5,No,500,4:57:00 AM,African American,General Medicine,Admission,5.0,58,45
+653,70,Male,Stroke,CT Scan and Medication,2025-11-03,2025-12-25,Manipur,2025,52,Yes,Stable,2,No,10000,3:43:00 AM,Two or More Races,General Medicine,Admission,5.0,60,52
+654,55,Female,Cancer,Surgery and Chemotherapy,2023-03-24,2023-05-17,Mizoram,2023,54,No,Recovered,4,Yes,25000,6:59:00 PM,African American,General Practice,Not Admission,5.0,26,54
+655,68,Male,Hypertension,Medication and Counseling,2025-09-08,2025-10-26,Punjab,2025,48,No,Stable,4,No,1000,2:22:00 AM,White,General Medicine,Not Admission,5.0,49,48
+656,45,Female,Appendicitis,Appendectomy,2023-12-20,2024-02-08,Andhra Pradesh,2023,50,No,Recovered,3,No,8000,3:21:00 PM,Pacific Islander,Orthopedics,Not Admission,5.0,44,50
+657,40,Male,Fractured Leg,Cast and Physical Therapy,2022-03-25,2022-05-14,Himachal Pradesh,2022,50,No,Recovered,4,No,3000,8:01:00 AM,White,Orthopedics,Not Admission,9.0,13,50
+658,78,Female,Heart Attack,Cardiac Catheterization,2024-01-02,2024-02-23,Kerala,2024,52,Yes,Stable,2,No,18000,12:28:00 AM,Two or More Races,General Medicine,Not Admission,5.0,33,52
+659,25,Male,Allergic Reaction,Epinephrine Injection,2025-03-07,2025-04-21,Kerala,2025,45,No,Recovered,5,Yes,100,6:04:00 PM,African American,General Medicine,Not Admission,5.0,36,45
+660,52,Female,Respiratory Infection,Antibiotics and Rest,2025-03-04,2025-04-19,Delhi,2025,46,No,Stable,4,No,800,8:16:00 PM,Asian,General Medicine,Admission,5.0,59,46
+661,58,Male,Prostate Cancer,Radiation Therapy,2022-11-22,2023-01-14,Delhi,2022,53,No,Recovered,3,Yes,20000,5:55:00 AM,White,General Medicine,Admission,5.0,55,53
+662,32,Female,Childbirth,Delivery and Postnatal Care,2023-01-24,2023-03-12,Madhya Pradesh,2023,47,No,Recovered,4,No,12000,11:27:00 AM,Pacific Islander,General Medicine,Not Admission,10.0,59,47
+663,55,Male,Kidney Stones,Lithotripsy,2024-06-11,2024-07-29,Haryana,2024,48,No,Recovered,3,No,6000,4:21:00 PM,White,General Medicine,Not Admission,5.0,51,48
+664,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-12-13,2024-01-31,Chandigarh,2023,49,No,Stable,4,No,4000,7:08:00 AM,Native American/Alaska Native,Orthopedics,Admission,5.0,48,49
+665,55,Female,Heart Disease,Angioplasty,2023-04-14,2023-06-03,Punjab,2023,50,Yes,Recovered,3,Yes,15000,5:51:00 PM,White,General Medicine,Not Admission,5.0,56,50
+666,62,Male,Diabetes,Insulin Therapy,2022-11-07,2022-12-25,Goa,2022,48,No,Stable,4,No,2000,3:22:00 AM,Two or More Races,General Practice,Not Admission,5.0,38,48
+667,35,Female,Fractured Arm,X-Ray and Splint,2022-05-09,2022-06-24,Maharastra,2022,46,Yes,Recovered,5,No,500,4:12:00 AM,White,General Medicine,Admission,5.0,44,46
+668,78,Male,Stroke,CT Scan and Medication,2024-03-01,2024-04-23,Tripura,2024,53,No,Stable,2,Yes,10000,6:32:00 PM,Two or More Races,General Practice,Admission,5.0,52,53
+669,53,Female,Cancer,Surgery and Chemotherapy,2023-11-26,2024-01-20,Mizoram,2023,55,Yes,Recovered,4,No,25000,5:34:00 AM,Asian,Renal,Admission,6.0,59,55
+670,72,Male,Hypertension,Medication and Counseling,2023-12-25,2024-02-12,Arunachal Pradesh,2023,49,No,Stable,4,No,1000,12:05:00 PM,White,General Medicine,Admission,5.0,27,49
+671,60,Female,Appendicitis,Appendectomy,2023-08-24,2023-10-14,Andhra Pradesh,2023,51,Yes,Recovered,3,No,8000,4:39:00 PM,White,General Practice,Admission,5.0,56,51
+672,45,Male,Fractured Leg,Cast and Physical Therapy,2024-05-16,2024-07-06,Himachal Pradesh,2024,51,No,Recovered,4,No,3000,11:18:00 AM,African American,General Medicine,Not Admission,5.0,35,51
+673,75,Female,Heart Attack,Cardiac Catheterization,2024-04-07,2024-05-30,Kerala,2024,53,Yes,Stable,2,No,18000,1:08:00 AM,White,General Medicine,Admission,5.0,14,53
+674,28,Male,Allergic Reaction,Epinephrine Injection,2023-04-21,2023-06-06,Madhya Pradesh,2023,46,No,Recovered,5,No,100,7:16:00 AM,Declined to Identify,General Medicine,Admission,5.0,36,46
+675,52,Female,Respiratory Infection,Antibiotics and Rest,2025-10-29,2025-12-15,Jammu & Kashmir,2025,47,No,Stable,4,Yes,800,6:05:00 AM,Two or More Races,Cardiology,Not Admission,5.0,33,47
+676,67,Male,Prostate Cancer,Radiation Therapy,2024-02-27,2024-04-21,Kerala,2024,54,No,Recovered,3,No,20000,12:07:00 AM,Two or More Races,General Medicine,Admission,5.0,17,54
+677,35,Female,Childbirth,Delivery and Postnatal Care,2024-05-17,2024-07-04,Uttar Pradesh,2024,48,No,Recovered,4,No,12000,11:31:00 PM,African American,General Medicine,Not Admission,5.0,41,48
+678,50,Male,Kidney Stones,Lithotripsy,2024-07-21,2024-09-08,Haryana,2024,49,No,Recovered,3,No,6000,6:36:00 PM,Two or More Races,Orthopedics,Admission,5.0,40,49
+679,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-12-21,2024-02-09,Chandigarh,2023,50,No,Stable,4,Yes,4000,11:13:00 PM,Asian,General Medicine,Not Admission,5.0,13,50
+680,48,Female,Heart Disease,Angioplasty,2024-06-11,2024-08-01,Tamil Nadu,2024,51,Yes,Recovered,4,No,15000,6:32:00 AM,Two or More Races,General Medicine,Not Admission,8.0,13,51
+681,65,Male,Diabetes,Insulin Therapy,2022-02-22,2022-04-12,Puducherry,2022,49,No,Stable,3,Yes,2000,7:38:00 PM,Declined to Identify,General Practice,Admission,5.0,15,49
+682,30,Female,Fractured Arm,X-Ray and Splint,2023-06-01,2023-07-18,Himachal Pradesh,2023,47,No,Recovered,5,No,500,1:31:00 PM,White,General Medicine,Not Admission,5.0,13,47
+683,70,Male,Stroke,CT Scan and Medication,2025-04-27,2025-06-20,Mizoram,2025,54,Yes,Stable,2,Yes,10000,5:16:00 PM,Declined to Identify,General Medicine,Not Admission,5.0,16,54
+684,55,Female,Cancer,Surgery and Chemotherapy,2022-12-13,2023-02-07,Mizoram,2022,56,No,Recovered,4,Yes,25000,2:58:00 PM,African American,General Medicine,Admission,5.0,37,56
+685,68,Male,Hypertension,Medication and Counseling,2025-02-19,2025-04-10,Punjab,2025,50,No,Stable,4,Yes,1000,1:49:00 AM,Pacific Islander,General Medicine,Admission,5.0,28,50
+686,45,Female,Appendicitis,Appendectomy,2023-07-18,2023-09-08,Tamil Nadu,2023,52,No,Recovered,3,Yes,8000,9:17:00 PM,White,General Medicine,Not Admission,5.0,60,52
+687,40,Male,Fractured Leg,Cast and Physical Therapy,2024-07-25,2024-09-15,Gujarat,2024,52,No,Recovered,4,No,3000,12:43:00 AM,White,General Medicine,Not Admission,4.0,18,52
+688,78,Female,Heart Attack,Cardiac Catheterization,2024-06-18,2024-08-11,West Bengal,2024,54,Yes,Stable,2,No,18000,6:36:00 AM,White,General Practice,Admission,5.0,38,54
+689,25,Male,Allergic Reaction,Epinephrine Injection,2022-09-22,2022-11-08,Madhya Pradesh,2022,47,No,Recovered,5,No,100,1:02:00 PM,Native American/Alaska Native,Gastroenterology,Admission,9.0,38,47
+690,52,Female,Respiratory Infection,Antibiotics and Rest,2025-08-23,2025-10-10,Jammu & Kashmir,2025,48,No,Stable,4,No,800,8:03:00 PM,Two or More Races,Gastroenterology,Not Admission,5.0,29,48
+691,58,Male,Prostate Cancer,Radiation Therapy,2025-08-30,2025-10-24,Assam,2025,55,No,Recovered,3,Yes,20000,12:22:00 AM,Pacific Islander,General Medicine,Not Admission,6.0,51,55
+692,32,Female,Childbirth,Delivery and Postnatal Care,2025-08-03,2025-09-21,Bihar,2025,49,No,Recovered,4,No,12000,1:06:00 PM,African American,General Practice,Not Admission,7.0,40,49
+693,55,Male,Kidney Stones,Lithotripsy,2023-02-07,2023-03-29,Haryana,2023,50,No,Recovered,3,No,6000,8:34:00 PM,African American,General Medicine,Admission,5.0,44,50
+694,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-01-13,2023-03-05,Tamil Nadu,2023,51,No,Stable,4,No,4000,11:09:00 AM,African American,General Medicine,Admission,2.0,50,51
+695,55,Female,Heart Disease,Angioplasty,2022-03-16,2022-05-07,Andhra Pradesh,2022,52,Yes,Recovered,3,No,15000,4:30:00 PM,African American,Renal,Admission,5.0,37,52
+696,62,Male,Diabetes,Insulin Therapy,2022-03-31,2022-05-20,Chandigarh,2022,50,No,Stable,4,No,2000,1:40:00 AM,White,Orthopedics,Not Admission,5.0,42,50
+697,35,Female,Fractured Arm,X-Ray and Splint,2023-07-16,2023-09-02,Haryana,2023,48,Yes,Recovered,5,No,500,10:46:00 AM,African American,General Medicine,Admission,5.0,15,48
+698,78,Male,Stroke,CT Scan and Medication,2025-05-04,2025-06-28,Mizoram,2025,55,No,Stable,2,Yes,10000,1:50:00 AM,Pacific Islander,General Medicine,Not Admission,2.0,52,55
+699,53,Female,Cancer,Surgery and Chemotherapy,2024-01-25,2024-03-22,Meghalaya,2024,57,Yes,Recovered,4,No,25000,6:52:00 PM,Asian,General Medicine,Admission,5.0,29,57
+700,72,Male,Hypertension,Medication and Counseling,2025-07-13,2025-09-02,Punjab,2025,51,No,Stable,4,No,1000,3:21:00 AM,White,General Medicine,Not Admission,2.0,32,51
+701,60,Female,Appendicitis,Appendectomy,2024-01-11,2024-03-04,Tamil Nadu,2024,53,Yes,Recovered,3,Yes,8000,3:07:00 PM,African American,General Medicine,Not Admission,8.0,47,53
+702,45,Male,Fractured Leg,Cast and Physical Therapy,2023-09-24,2023-11-16,Punjab,2023,53,No,Recovered,4,Yes,3000,8:47:00 AM,White,General Practice,Admission,5.0,47,53
+703,75,Female,Heart Attack,Cardiac Catheterization,2025-02-18,2025-04-14,West Bengal,2025,55,Yes,Stable,2,No,18000,11:01:00 AM,Declined to Identify,General Medicine,Admission,5.0,47,55
+704,28,Male,Allergic Reaction,Epinephrine Injection,2025-01-08,2025-02-25,Madhya Pradesh,2025,48,No,Recovered,5,No,100,12:25:00 AM,Declined to Identify,Neurology,Admission,5.0,54,48
+705,52,Female,Respiratory Infection,Antibiotics and Rest,2024-05-24,2024-07-12,Jammu & Kashmir,2024,49,No,Stable,4,Yes,800,9:41:00 AM,Native American/Alaska Native,General Practice,Not Admission,5.0,51,49
+706,67,Male,Prostate Cancer,Radiation Therapy,2023-08-05,2023-09-30,Kerala,2023,56,No,Recovered,3,No,20000,3:27:00 AM,Asian,General Medicine,Not Admission,5.0,59,56
+707,35,Female,Childbirth,Delivery and Postnatal Care,2023-11-05,2023-12-25,Uttar Pradesh,2023,50,No,Recovered,4,No,12000,10:43:00 AM,White,Cardiology,Admission,5.0,12,50
+708,50,Male,Kidney Stones,Lithotripsy,2025-11-09,2025-12-30,Rajasthan,2025,51,No,Recovered,3,Yes,6000,11:27:00 PM,Asian,General Medicine,Not Admission,5.0,46,51
+709,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-06-22,2022-08-13,Odisha,2022,52,No,Stable,4,Yes,4000,2:51:00 PM,African American,General Medicine,Admission,5.0,36,52
+710,48,Female,Heart Disease,Angioplasty,2022-12-25,2023-02-16,Tamil Nadu,2022,53,Yes,Recovered,4,No,15000,4:00:00 PM,Two or More Races,General Medicine,Not Admission,7.0,58,53
+711,30,Female,Fractured Arm,X-Ray and Splint,2022-07-18,2022-09-05,Haryana,2022,49,No,Recovered,5,No,500,7:52:00 PM,Asian,Neurology,Not Admission,0.0,37,49
+712,70,Male,Stroke,CT Scan and Medication,2023-12-16,2024-02-10,Mizoram,2023,56,Yes,Stable,2,No,10000,4:25:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,20,56
+713,55,Female,Cancer,Surgery and Chemotherapy,2024-04-14,2024-06-11,Meghalaya,2024,58,No,Recovered,4,Yes,25000,3:22:00 PM,Two or More Races,General Medicine,Admission,5.0,19,58
+714,68,Male,Hypertension,Medication and Counseling,2023-07-24,2023-09-14,Sikkim,2023,52,No,Stable,4,No,1000,3:15:00 AM,African American,Orthopedics,Admission,5.0,26,52
+715,45,Female,Appendicitis,Appendectomy,2023-11-11,2024-01-04,Tamil Nadu,2023,54,No,Recovered,3,Yes,8000,2:41:00 PM,Asian,General Medicine,Not Admission,5.0,37,54
+716,40,Male,Fractured Leg,Cast and Physical Therapy,2022-09-17,2022-11-10,Maharastra,2022,54,No,Recovered,4,Yes,3000,3:24:00 AM,African American,General Medicine,Not Admission,1.0,48,54
+717,78,Female,Heart Attack,Cardiac Catheterization,2022-12-22,2023-02-16,Kerala,2022,56,Yes,Stable,2,No,18000,12:21:00 AM,Pacific Islander,General Medicine,Admission,9.0,40,56
+718,25,Male,Allergic Reaction,Epinephrine Injection,2025-02-22,2025-04-12,Kerala,2025,49,No,Recovered,5,No,100,4:09:00 AM,White,General Medicine,Admission,5.0,14,49
+719,52,Female,Respiratory Infection,Antibiotics and Rest,2022-06-09,2022-07-29,Jammu & Kashmir,2022,50,No,Stable,4,No,800,7:17:00 PM,Declined to Identify,General Medicine,Admission,5.0,37,50
+720,58,Male,Prostate Cancer,Radiation Therapy,2022-01-02,2022-02-28,Assam,2022,57,No,Recovered,3,No,20000,10:36:00 PM,White,General Medicine,Admission,5.0,54,57
+721,32,Female,Childbirth,Delivery and Postnatal Care,2022-07-30,2022-09-19,Uttar Pradesh,2022,51,No,Recovered,4,No,12000,10:33:00 AM,Asian,Physiotherapy,Admission,5.0,49,51
+722,55,Male,Kidney Stones,Lithotripsy,2022-08-29,2022-10-20,Punjab,2022,52,No,Recovered,3,Yes,6000,8:21:00 PM,Asian,General Practice,Not Admission,5.0,33,52
+723,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-12-28,2023-02-19,Odisha,2022,53,No,Stable,4,No,4000,4:18:00 AM,Asian,General Practice,Not Admission,5.0,33,53
+724,55,Female,Heart Disease,Angioplasty,2022-02-28,2022-04-23,Tamil Nadu,2022,54,Yes,Recovered,3,Yes,15000,2:26:00 PM,Two or More Races,General Practice,Admission,5.0,16,54
+725,62,Male,Diabetes,Insulin Therapy,2022-10-11,2022-12-02,Tamil Nadu,2022,52,No,Stable,4,No,2000,4:16:00 PM,Asian,General Medicine,Not Admission,5.0,25,52
+726,35,Female,Fractured Arm,X-Ray and Splint,2022-10-09,2022-11-28,Maharastra,2022,50,Yes,Recovered,5,No,500,10:59:00 PM,Asian,Neurology,Admission,5.0,28,50
+727,78,Male,Stroke,CT Scan and Medication,2023-08-09,2023-10-05,Tripura,2023,57,No,Stable,2,No,10000,11:37:00 AM,Asian,General Practice,Admission,5.0,32,57
+728,53,Female,Cancer,Surgery and Chemotherapy,2023-04-29,2023-06-27,Assam,2023,59,Yes,Recovered,4,Yes,25000,2:12:00 AM,African American,Gastroenterology,Admission,5.0,25,59
+729,72,Male,Hypertension,Medication and Counseling,2023-07-14,2023-09-05,Sikkim,2023,53,No,Stable,4,No,1000,1:38:00 PM,Native American/Alaska Native,General Medicine,Admission,6.0,43,53
+730,60,Female,Appendicitis,Appendectomy,2023-10-19,2023-12-13,Karnataka,2023,55,Yes,Recovered,3,Yes,8000,3:13:00 PM,Two or More Races,General Medicine,Not Admission,5.0,21,55
+731,45,Male,Fractured Leg,Cast and Physical Therapy,2025-12-18,2026-02-11,Maharastra,2025,55,No,Recovered,4,Yes,3000,4:22:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,54,55
+732,75,Female,Heart Attack,Cardiac Catheterization,2025-08-15,2025-10-11,Punjab,2025,57,Yes,Stable,2,Yes,18000,10:36:00 AM,White,General Medicine,Admission,5.0,43,57
+733,28,Male,Allergic Reaction,Epinephrine Injection,2025-09-06,2025-10-26,Madhya Pradesh,2025,50,No,Recovered,5,Yes,100,4:54:00 AM,White,General Medicine,Not Admission,1.0,60,50
+734,52,Female,Respiratory Infection,Antibiotics and Rest,2023-10-24,2023-12-14,Delhi,2023,51,No,Stable,4,Yes,800,5:41:00 AM,Two or More Races,General Medicine,Not Admission,5.0,36,51
+735,67,Male,Prostate Cancer,Radiation Therapy,2022-06-28,2022-08-25,Delhi,2022,58,No,Recovered,3,No,20000,12:17:00 PM,African American,General Practice,Not Admission,5.0,13,58
+736,35,Female,Childbirth,Delivery and Postnatal Care,2025-01-24,2025-03-17,Bihar,2025,52,No,Recovered,4,No,12000,4:30:00 AM,White,Orthopedics,Admission,0.0,50,52
+737,50,Male,Kidney Stones,Lithotripsy,2025-04-11,2025-06-03,Gujarat,2025,53,No,Recovered,3,Yes,6000,2:18:00 AM,Native American/Alaska Native,General Practice,Admission,5.0,36,53
+738,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-05-05,2022-06-28,Odisha,2022,54,No,Stable,4,No,4000,5:30:00 AM,Declined to Identify,Orthopedics,Admission,5.0,24,54
+739,48,Female,Heart Disease,Angioplasty,2023-11-21,2024-01-15,Kerala,2023,55,Yes,Recovered,4,No,15000,8:06:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,29,55
+740,65,Male,Diabetes,Insulin Therapy,2022-08-21,2022-10-13,Kerala,2022,53,No,Stable,3,No,2000,7:38:00 AM,White,General Medicine,Admission,5.0,30,53
+741,30,Female,Fractured Arm,X-Ray and Splint,2022-09-16,2022-11-06,Haryana,2022,51,No,Recovered,5,Yes,500,3:04:00 PM,White,General Medicine,Not Admission,6.0,36,51
+742,70,Male,Stroke,CT Scan and Medication,2025-03-15,2025-05-12,Tripura,2025,58,Yes,Stable,2,No,10000,3:06:00 AM,Declined to Identify,General Practice,Admission,1.0,26,58
+743,55,Female,Cancer,Surgery and Chemotherapy,2025-11-01,2025-12-31,Meghalaya,2025,60,No,Recovered,4,No,25000,7:19:00 AM,Two or More Races,General Medicine,Admission,1.0,40,60
+744,68,Male,Hypertension,Medication and Counseling,2024-12-19,2025-02-11,Sikkim,2024,54,No,Stable,4,No,1000,11:18:00 PM,White,General Practice,Admission,5.0,40,54
+745,45,Female,Appendicitis,Appendectomy,2022-11-14,2023-01-09,Kerala,2022,56,No,Recovered,3,No,8000,9:26:00 PM,Two or More Races,General Medicine,Admission,5.0,54,56
+746,40,Male,Fractured Leg,Cast and Physical Therapy,2023-12-08,2024-02-02,Maharastra,2023,56,No,Recovered,4,Yes,3000,12:11:00 PM,Asian,General Medicine,Admission,5.0,18,56
+747,78,Female,Heart Attack,Cardiac Catheterization,2025-07-03,2025-08-30,Punjab,2025,58,Yes,Stable,2,No,18000,12:15:00 AM,African American,General Medicine,Not Admission,5.0,59,58
+748,25,Male,Allergic Reaction,Epinephrine Injection,2023-08-29,2023-10-19,Tamil Nadu,2023,51,No,Recovered,5,No,100,10:30:00 AM,African American,General Medicine,Not Admission,5.0,28,51
+749,52,Female,Respiratory Infection,Antibiotics and Rest,2022-04-07,2022-05-29,Meghalaya,2022,52,No,Stable,4,Yes,800,11:14:00 AM,White,Orthopedics,Admission,1.0,59,52
+750,58,Male,Prostate Cancer,Radiation Therapy,2024-11-22,2025-01-20,Assam,2024,59,No,Recovered,3,Yes,20000,8:49:00 AM,Two or More Races,General Practice,Admission,8.0,38,59
+751,32,Female,Childbirth,Delivery and Postnatal Care,2025-10-06,2025-11-28,Uttar Pradesh,2025,53,No,Recovered,4,No,12000,1:35:00 PM,Two or More Races,General Medicine,Not Admission,7.0,38,53
+752,55,Male,Kidney Stones,Lithotripsy,2025-02-17,2025-04-12,Rajasthan,2025,54,No,Recovered,3,No,6000,11:28:00 PM,White,General Medicine,Not Admission,5.0,27,54
+753,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-06-12,2022-08-06,Tamil Nadu,2022,55,No,Stable,4,Yes,4000,3:51:00 PM,African American,General Medicine,Admission,5.0,37,55
+754,55,Female,Heart Disease,Angioplasty,2024-12-26,2025-02-20,Tamil Nadu,2024,56,Yes,Recovered,3,No,15000,4:40:00 AM,African American,Orthopedics,Admission,5.0,18,56
+755,62,Male,Diabetes,Insulin Therapy,2025-01-10,2025-03-05,Chandigarh,2025,54,No,Stable,4,No,2000,8:15:00 PM,African American,General Medicine,Admission,5.0,33,54
+756,35,Female,Fractured Arm,X-Ray and Splint,2025-06-29,2025-08-20,Himachal Pradesh,2025,52,Yes,Recovered,5,No,500,1:06:00 AM,African American,General Medicine,Not Admission,2.0,18,52
+757,78,Male,Stroke,CT Scan and Medication,2022-07-06,2022-09-03,Manipur,2022,59,No,Stable,2,Yes,10000,5:21:00 AM,Declined to Identify,General Medicine,Admission,5.0,44,59
+758,53,Female,Cancer,Surgery and Chemotherapy,2025-11-20,2026-01-20,Mizoram,2025,61,Yes,Recovered,4,No,25000,6:02:00 AM,Asian,Orthopedics,Not Admission,5.0,19,61
+759,72,Male,Hypertension,Medication and Counseling,2023-10-24,2023-12-18,Goa,2023,55,No,Stable,4,No,1000,4:28:00 AM,African American,General Practice,Not Admission,6.0,29,55
+760,60,Female,Appendicitis,Appendectomy,2025-05-13,2025-07-09,Karnataka,2025,57,Yes,Recovered,3,Yes,8000,5:43:00 PM,African American,General Medicine,Admission,5.0,30,57
+761,45,Male,Fractured Leg,Cast and Physical Therapy,2022-06-16,2022-08-12,Maharastra,2022,57,No,Recovered,4,No,3000,4:00:00 AM,African American,General Medicine,Admission,5.0,55,57
+762,75,Female,Heart Attack,Cardiac Catheterization,2023-01-31,2023-03-31,Punjab,2023,59,Yes,Stable,2,No,18000,5:58:00 PM,Declined to Identify,General Practice,Admission,5.0,51,59
+763,28,Male,Allergic Reaction,Epinephrine Injection,2024-08-03,2024-09-24,Tamil Nadu,2024,52,No,Recovered,5,No,100,2:47:00 PM,Two or More Races,General Medicine,Not Admission,3.0,19,52
+764,52,Female,Respiratory Infection,Antibiotics and Rest,2025-05-19,2025-07-11,Delhi,2025,53,No,Stable,4,No,800,11:23:00 PM,African American,General Medicine,Admission,5.0,36,53
+765,67,Male,Prostate Cancer,Radiation Therapy,2022-04-12,2022-06-11,Delhi,2022,60,No,Recovered,3,No,20000,8:14:00 PM,White,General Medicine,Not Admission,5.0,47,60
+766,35,Female,Childbirth,Delivery and Postnatal Care,2023-10-30,2023-12-23,Bihar,2023,54,No,Recovered,4,No,12000,2:48:00 AM,Two or More Races,General Practice,Admission,5.0,19,54
+767,50,Male,Kidney Stones,Lithotripsy,2023-06-03,2023-07-28,Haryana,2023,55,No,Recovered,3,No,6000,10:06:00 AM,White,General Medicine,Admission,5.0,48,55
+768,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-07-13,2022-09-07,Chandigarh,2022,56,No,Stable,4,No,4000,8:15:00 AM,White,General Medicine,Not Admission,5.0,16,56
+769,48,Female,Heart Disease,Angioplasty,2022-03-09,2022-05-05,Kerala,2022,57,Yes,Recovered,4,No,15000,11:08:00 PM,Two or More Races,Orthopedics,Not Admission,7.0,44,57
+770,65,Male,Diabetes,Insulin Therapy,2023-07-28,2023-09-21,Tamil Nadu,2023,55,No,Stable,3,No,2000,12:32:00 AM,White,General Practice,Not Admission,5.0,32,55
+771,30,Female,Fractured Arm,X-Ray and Splint,2024-10-18,2024-12-10,Maharastra,2024,53,No,Recovered,5,No,500,6:02:00 PM,Asian,General Medicine,Admission,5.0,52,53
+772,55,Female,Cancer,Surgery and Chemotherapy,2022-02-22,2022-04-25,Mizoram,2022,62,No,Recovered,4,No,25000,4:35:00 AM,Asian,General Medicine,Admission,1.0,25,62
+773,68,Male,Hypertension,Medication and Counseling,2024-08-19,2024-10-14,Arunachal Pradesh,2024,56,No,Stable,4,No,1000,1:16:00 PM,Asian,General Medicine,Not Admission,5.0,44,56
+774,45,Female,Appendicitis,Appendectomy,2023-06-17,2023-08-14,Karnataka,2023,58,No,Recovered,3,No,8000,5:34:00 PM,African American,General Practice,Admission,5.0,11,58
+775,40,Male,Fractured Leg,Cast and Physical Therapy,2024-01-12,2024-03-10,Gujarat,2024,58,No,Recovered,4,Yes,3000,1:25:00 AM,White,General Medicine,Admission,5.0,39,58
+776,78,Female,Heart Attack,Cardiac Catheterization,2024-05-05,2024-07-04,West Bengal,2024,60,Yes,Stable,2,Yes,18000,5:34:00 AM,White,General Medicine,Admission,5.0,35,60
+777,25,Male,Allergic Reaction,Epinephrine Injection,2025-05-03,2025-06-25,Madhya Pradesh,2025,53,No,Recovered,5,No,100,4:32:00 PM,Declined to Identify,Orthopedics,Admission,5.0,15,53
+778,52,Female,Respiratory Infection,Antibiotics and Rest,2025-12-25,2026-02-17,Delhi,2025,54,No,Stable,4,No,800,11:05:00 AM,Pacific Islander,General Medicine,Admission,6.0,28,54
+779,58,Male,Prostate Cancer,Radiation Therapy,2022-02-20,2022-04-22,Kerala,2022,61,No,Recovered,3,No,20000,6:40:00 AM,Declined to Identify,General Practice,Not Admission,5.0,27,61
+780,32,Female,Childbirth,Delivery and Postnatal Care,2025-11-23,2026-01-17,Rajasthan,2025,55,No,Recovered,4,Yes,12000,6:09:00 AM,White,General Medicine,Admission,8.0,17,55
+781,55,Male,Kidney Stones,Lithotripsy,2024-02-13,2024-04-09,Haryana,2024,56,No,Recovered,3,Yes,6000,11:58:00 AM,White,Renal,Not Admission,5.0,51,56
+782,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-08-11,2023-10-07,Tamil Nadu,2023,57,No,Stable,4,Yes,4000,10:13:00 PM,Two or More Races,General Medicine,Not Admission,5.0,29,57
+783,55,Female,Heart Disease,Angioplasty,2023-12-31,2024-02-27,Punjab,2023,58,Yes,Recovered,3,No,15000,7:56:00 PM,Two or More Races,General Medicine,Admission,5.0,29,58
+784,62,Male,Diabetes,Insulin Therapy,2022-09-11,2022-11-06,Tamil Nadu,2022,56,No,Stable,4,No,2000,8:30:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,55,56
+785,35,Female,Fractured Arm,X-Ray and Splint,2022-10-23,2022-12-16,Himachal Pradesh,2022,54,Yes,Recovered,5,Yes,500,3:52:00 AM,African American,General Medicine,Admission,5.0,32,54
+786,78,Male,Stroke,CT Scan and Medication,2025-04-06,2025-06-06,Mizoram,2025,61,No,Stable,2,Yes,10000,3:56:00 AM,Declined to Identify,Neurology,Not Admission,5.0,15,61
+787,53,Female,Cancer,Surgery and Chemotherapy,2022-06-22,2022-08-24,Mizoram,2022,63,Yes,Recovered,4,Yes,25000,1:44:00 PM,Asian,General Medicine,Admission,5.0,54,63
+788,72,Male,Hypertension,Medication and Counseling,2022-06-07,2022-08-03,Arunachal Pradesh,2022,57,No,Stable,4,Yes,1000,9:38:00 PM,Pacific Islander,Orthopedics,Admission,5.0,19,57
+789,60,Female,Appendicitis,Appendectomy,2022-08-01,2022-09-29,Kerala,2022,59,Yes,Recovered,3,No,8000,11:45:00 PM,Pacific Islander,General Medicine,Not Admission,5.0,44,59
+790,45,Male,Fractured Leg,Cast and Physical Therapy,2022-11-18,2023-01-16,Himachal Pradesh,2022,59,No,Recovered,4,No,3000,12:48:00 AM,Two or More Races,General Practice,Not Admission,6.0,57,59
+791,75,Female,Heart Attack,Cardiac Catheterization,2023-05-05,2023-07-05,Kerala,2023,61,Yes,Stable,2,No,18000,4:37:00 PM,Two or More Races,General Medicine,Not Admission,9.0,45,61
+792,28,Male,Allergic Reaction,Epinephrine Injection,2024-03-16,2024-05-09,Kerala,2024,54,No,Recovered,5,Yes,100,10:02:00 PM,Two or More Races,General Medicine,Not Admission,5.0,29,54
+793,52,Female,Respiratory Infection,Antibiotics and Rest,2022-12-06,2023-01-30,Delhi,2022,55,No,Stable,4,No,800,3:34:00 AM,White,Orthopedics,Not Admission,7.0,22,55
+794,67,Male,Prostate Cancer,Radiation Therapy,2022-04-06,2022-06-07,Delhi,2022,62,No,Recovered,3,Yes,20000,5:28:00 PM,Asian,General Medicine,Not Admission,5.0,17,62
+795,35,Female,Childbirth,Delivery and Postnatal Care,2025-05-02,2025-06-27,Madhya Pradesh,2025,56,No,Recovered,4,No,12000,6:54:00 PM,Two or More Races,General Medicine,Not Admission,6.0,36,56
+796,50,Male,Kidney Stones,Lithotripsy,2023-10-27,2023-12-23,Haryana,2023,57,No,Recovered,3,No,6000,6:31:00 AM,Asian,General Practice,Admission,5.0,51,57
+797,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-08-20,2025-10-17,Odisha,2025,58,No,Stable,4,Yes,4000,11:47:00 AM,Native American/Alaska Native,General Medicine,Not Admission,10.0,25,58
+798,48,Female,Heart Disease,Angioplasty,2022-01-16,2022-03-16,Kerala,2022,59,Yes,Recovered,4,Yes,15000,11:19:00 PM,Pacific Islander,Physiotherapy,Not Admission,5.0,38,59
+799,65,Male,Diabetes,Insulin Therapy,2025-09-21,2025-11-17,Goa,2025,57,No,Stable,3,Yes,2000,6:29:00 AM,Two or More Races,General Medicine,Not Admission,5.0,40,57
+800,30,Female,Fractured Arm,X-Ray and Splint,2022-03-10,2022-05-04,Maharastra,2022,55,No,Recovered,5,No,500,8:43:00 PM,African American,General Practice,Admission,5.0,17,55
+801,70,Male,Stroke,CT Scan and Medication,2025-12-05,2026-02-05,Tripura,2025,62,Yes,Stable,2,No,10000,10:00:00 AM,Asian,Cardiology,Admission,1.0,16,62
+802,55,Female,Cancer,Surgery and Chemotherapy,2022-06-03,2022-08-06,Meghalaya,2022,64,No,Recovered,4,No,25000,6:28:00 PM,Two or More Races,General Medicine,Not Admission,5.0,47,64
+803,68,Male,Hypertension,Medication and Counseling,2025-12-22,2026-02-18,Sikkim,2025,58,No,Stable,4,No,1000,3:49:00 PM,White,General Medicine,Not Admission,5.0,54,58
+804,45,Female,Appendicitis,Appendectomy,2023-01-25,2023-03-26,Karnataka,2023,60,No,Recovered,3,No,8000,5:05:00 PM,Pacific Islander,General Practice,Not Admission,0.0,57,60
+805,40,Male,Fractured Leg,Cast and Physical Therapy,2022-02-28,2022-04-29,Himachal Pradesh,2022,60,No,Recovered,4,Yes,3000,6:55:00 PM,White,General Medicine,Admission,5.0,57,60
+806,78,Female,Heart Attack,Cardiac Catheterization,2025-07-19,2025-09-19,Punjab,2025,62,Yes,Stable,2,No,18000,8:59:00 AM,Two or More Races,General Medicine,Not Admission,5.0,48,62
+807,25,Male,Allergic Reaction,Epinephrine Injection,2025-05-22,2025-07-16,Madhya Pradesh,2025,55,No,Recovered,5,No,100,8:17:00 PM,Two or More Races,General Practice,Admission,5.0,10,55
+808,52,Female,Respiratory Infection,Antibiotics and Rest,2022-06-29,2022-08-24,Jammu & Kashmir,2022,56,No,Stable,4,Yes,800,11:43:00 PM,Pacific Islander,General Medicine,Admission,5.0,47,56
+809,58,Male,Prostate Cancer,Radiation Therapy,2023-12-07,2024-02-08,Kerala,2023,63,No,Recovered,3,No,20000,2:42:00 PM,Declined to Identify,General Medicine,Not Admission,5.0,56,63
+810,32,Female,Childbirth,Delivery and Postnatal Care,2023-05-25,2023-07-21,Jharkhand,2023,57,No,Recovered,4,No,12000,10:36:00 PM,African American,General Medicine,Admission,5.0,54,57
+811,55,Male,Kidney Stones,Lithotripsy,2025-12-20,2026-02-16,Haryana,2025,58,No,Recovered,3,No,6000,12:01:00 AM,Two or More Races,General Practice,Admission,2.0,16,58
+812,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-07-22,2025-09-19,Odisha,2025,59,No,Stable,4,No,4000,5:49:00 AM,White,General Practice,Not Admission,5.0,41,59
+813,55,Female,Heart Disease,Angioplasty,2024-10-16,2024-12-15,Punjab,2024,60,Yes,Recovered,3,No,15000,4:55:00 PM,African American,Physiotherapy,Not Admission,5.0,44,60
+814,62,Male,Diabetes,Insulin Therapy,2023-05-23,2023-07-20,Puducherry,2023,58,No,Stable,4,Yes,2000,6:52:00 AM,Asian,General Practice,Admission,5.0,12,58
+815,35,Female,Fractured Arm,X-Ray and Splint,2025-05-26,2025-07-21,Himachal Pradesh,2025,56,Yes,Recovered,5,Yes,500,9:41:00 PM,Native American/Alaska Native,General Practice,Admission,5.0,22,56
+816,78,Male,Stroke,CT Scan and Medication,2023-06-23,2023-08-25,Tripura,2023,63,No,Stable,2,Yes,10000,10:20:00 PM,White,General Practice,Not Admission,6.0,59,63
+817,53,Female,Cancer,Surgery and Chemotherapy,2022-02-09,2022-04-15,Assam,2022,65,Yes,Recovered,4,No,25000,10:43:00 PM,Two or More Races,General Medicine,Not Admission,5.0,53,65
+818,72,Male,Hypertension,Medication and Counseling,2022-04-29,2022-06-27,Sikkim,2022,59,No,Stable,4,No,1000,5:37:00 AM,Asian,General Practice,Admission,5.0,21,59
+819,60,Female,Appendicitis,Appendectomy,2024-09-23,2024-11-23,Kerala,2024,61,Yes,Recovered,3,Yes,8000,4:02:00 PM,Declined to Identify,General Medicine,Not Admission,9.0,23,61
+820,45,Male,Fractured Leg,Cast and Physical Therapy,2023-03-26,2023-05-26,Gujarat,2023,61,No,Recovered,4,Yes,3000,4:57:00 PM,White,General Medicine,Admission,6.0,34,61
+821,75,Female,Heart Attack,Cardiac Catheterization,2023-04-30,2023-07-02,Kerala,2023,63,Yes,Stable,2,No,18000,8:27:00 AM,White,General Medicine,Admission,5.0,39,63
+822,28,Male,Allergic Reaction,Epinephrine Injection,2023-09-03,2023-10-29,Kerala,2023,56,No,Recovered,5,Yes,100,3:38:00 AM,Two or More Races,General Medicine,Not Admission,5.0,59,56
+823,52,Female,Respiratory Infection,Antibiotics and Rest,2025-05-02,2025-06-28,Delhi,2025,57,No,Stable,4,No,800,11:28:00 AM,Two or More Races,General Practice,Admission,5.0,48,57
+824,67,Male,Prostate Cancer,Radiation Therapy,2025-03-07,2025-05-10,Delhi,2025,64,No,Recovered,3,Yes,20000,12:55:00 PM,Two or More Races,General Medicine,Not Admission,5.0,55,64
+825,35,Female,Childbirth,Delivery and Postnatal Care,2022-07-27,2022-09-23,Jharkhand,2022,58,No,Recovered,4,No,12000,1:27:00 AM,African American,General Medicine,Admission,5.0,40,58
+826,50,Male,Kidney Stones,Lithotripsy,2022-06-01,2022-07-30,Rajasthan,2022,59,No,Recovered,3,Yes,6000,12:12:00 PM,White,Orthopedics,Admission,5.0,12,59
+827,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-01-11,2025-03-12,Tamil Nadu,2025,60,No,Stable,4,Yes,4000,10:04:00 PM,Two or More Races,General Practice,Admission,0.0,32,60
+828,48,Female,Heart Disease,Angioplasty,2022-05-19,2022-07-19,Punjab,2022,61,Yes,Recovered,4,No,15000,5:31:00 AM,White,General Medicine,Not Admission,5.0,10,61
+829,65,Male,Diabetes,Insulin Therapy,2022-08-05,2022-10-03,Puducherry,2022,59,No,Stable,3,Yes,2000,12:59:00 PM,White,General Medicine,Not Admission,5.0,34,59
+830,30,Female,Fractured Arm,X-Ray and Splint,2022-08-16,2022-10-12,Maharastra,2022,57,No,Recovered,5,No,500,11:15:00 AM,Native American/Alaska Native,General Medicine,Not Admission,5.0,49,57
+831,70,Male,Stroke,CT Scan and Medication,2023-09-09,2023-11-12,Manipur,2023,64,Yes,Stable,2,No,10000,2:20:00 PM,Two or More Races,General Medicine,Not Admission,5.0,25,64
+832,68,Male,Hypertension,Medication and Counseling,2022-03-02,2022-05-01,Punjab,2022,60,No,Stable,4,No,1000,1:36:00 PM,White,General Practice,Not Admission,5.0,40,60
+833,45,Female,Appendicitis,Appendectomy,2023-06-05,2023-08-06,Tamil Nadu,2023,62,No,Recovered,3,No,8000,9:51:00 AM,Asian,General Medicine,Not Admission,5.0,59,62
+834,40,Male,Fractured Leg,Cast and Physical Therapy,2024-10-22,2024-12-23,Himachal Pradesh,2024,62,No,Recovered,4,No,3000,8:13:00 PM,African American,General Medicine,Admission,5.0,48,62
+835,78,Female,Heart Attack,Cardiac Catheterization,2025-04-29,2025-07-02,West Bengal,2025,64,Yes,Stable,2,Yes,18000,11:37:00 AM,African American,General Medicine,Admission,5.0,47,64
+836,25,Male,Allergic Reaction,Epinephrine Injection,2025-05-03,2025-06-29,Karnataka,2025,57,No,Recovered,5,No,100,5:22:00 AM,African American,General Practice,Not Admission,6.0,56,57
+837,52,Female,Respiratory Infection,Antibiotics and Rest,2023-10-20,2023-12-17,Meghalaya,2023,58,No,Stable,4,No,800,11:11:00 PM,African American,General Practice,Not Admission,5.0,45,58
+838,58,Male,Prostate Cancer,Radiation Therapy,2024-12-01,2025-02-04,Karnataka,2024,65,No,Recovered,3,No,20000,6:27:00 AM,African American,General Medicine,Not Admission,7.0,10,65
+839,32,Female,Childbirth,Delivery and Postnatal Care,2025-03-24,2025-05-22,Jharkhand,2025,59,No,Recovered,4,Yes,12000,1:13:00 PM,African American,General Practice,Admission,5.0,50,59
+840,55,Male,Kidney Stones,Lithotripsy,2025-03-16,2025-05-15,Gujarat,2025,60,No,Recovered,3,No,6000,12:21:00 AM,Two or More Races,General Practice,Not Admission,5.0,37,60
+841,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-12-25,2025-02-24,Odisha,2024,61,No,Stable,4,Yes,4000,3:08:00 AM,African American,General Practice,Admission,10.0,13,61
+842,55,Female,Heart Disease,Angioplasty,2022-04-23,2022-06-24,Kerala,2022,62,Yes,Recovered,3,Yes,15000,5:28:00 AM,White,General Medicine,Not Admission,5.0,50,62
+843,62,Male,Diabetes,Insulin Therapy,2022-02-16,2022-04-17,Puducherry,2022,60,No,Stable,4,No,2000,9:07:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,42,60
+844,35,Female,Fractured Arm,X-Ray and Splint,2025-10-01,2025-11-28,Haryana,2025,58,Yes,Recovered,5,No,500,5:53:00 PM,Two or More Races,General Practice,Not Admission,5.0,53,58
+845,78,Male,Stroke,CT Scan and Medication,2023-11-10,2024-01-14,Tripura,2023,65,No,Stable,2,No,10000,12:33:00 PM,African American,General Medicine,Admission,5.0,60,65
+846,53,Female,Cancer,Surgery and Chemotherapy,2025-04-15,2025-06-21,Assam,2025,67,Yes,Recovered,4,Yes,25000,3:22:00 PM,White,General Medicine,Not Admission,6.0,35,67
+847,72,Male,Hypertension,Medication and Counseling,2023-06-01,2023-08-01,Goa,2023,61,No,Stable,4,Yes,1000,1:37:00 AM,Native American/Alaska Native,General Medicine,Admission,2.0,31,61
+848,60,Female,Appendicitis,Appendectomy,2022-06-01,2022-08-03,Andhra Pradesh,2022,63,Yes,Recovered,3,No,8000,9:57:00 PM,African American,General Medicine,Admission,5.0,26,63
+849,45,Male,Fractured Leg,Cast and Physical Therapy,2025-08-08,2025-10-10,Puducherry,2025,63,No,Recovered,4,No,3000,10:01:00 PM,Two or More Races,General Practice,Admission,5.0,16,63
+850,75,Female,Heart Attack,Cardiac Catheterization,2024-02-03,2024-04-08,Kerala,2024,65,Yes,Stable,2,No,18000,5:34:00 AM,White,General Medicine,Not Admission,5.0,12,65
+851,28,Male,Allergic Reaction,Epinephrine Injection,2023-02-13,2023-04-12,Karnataka,2023,58,No,Recovered,5,No,100,4:52:00 AM,African American,General Medicine,Admission,5.0,55,58
+852,52,Female,Respiratory Infection,Antibiotics and Rest,2022-12-25,2023-02-22,Puducherry,2022,59,No,Stable,4,Yes,800,4:52:00 AM,White,Neurology,Not Admission,5.0,31,59
+853,67,Male,Prostate Cancer,Radiation Therapy,2024-04-22,2024-06-27,Maharastra,2024,66,No,Recovered,3,No,20000,2:53:00 AM,White,General Medicine,Admission,5.0,13,66
+854,35,Female,Childbirth,Delivery and Postnatal Care,2024-01-28,2024-03-28,Jharkhand,2024,60,No,Recovered,4,No,12000,2:46:00 PM,African American,General Medicine,Not Admission,10.0,60,60
+855,50,Male,Kidney Stones,Lithotripsy,2023-08-19,2023-10-19,Gujarat,2023,61,No,Recovered,3,No,6000,3:08:00 AM,Asian,General Medicine,Admission,5.0,38,61
+856,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-03-09,2023-05-10,Tamil Nadu,2023,62,No,Stable,4,No,4000,9:48:00 PM,Asian,Cardiology,Admission,5.0,27,62
+857,48,Female,Heart Disease,Angioplasty,2023-04-08,2023-06-10,Punjab,2023,63,Yes,Recovered,4,No,15000,8:06:00 AM,White,Orthopedics,Not Admission,5.0,36,63
+858,65,Male,Diabetes,Insulin Therapy,2022-06-04,2022-08-04,Puducherry,2022,61,No,Stable,3,Yes,2000,6:29:00 PM,African American,General Practice,Admission,5.0,56,61
+859,30,Female,Fractured Arm,X-Ray and Splint,2022-08-27,2022-10-25,Haryana,2022,59,No,Recovered,5,No,500,6:43:00 AM,White,General Medicine,Admission,4.0,10,59
+860,70,Male,Stroke,CT Scan and Medication,2023-03-04,2023-05-09,Manipur,2023,66,Yes,Stable,2,No,10000,3:40:00 PM,White,General Medicine,Admission,5.0,56,66
+861,55,Female,Cancer,Surgery and Chemotherapy,2025-09-09,2025-11-16,Meghalaya,2025,68,No,Recovered,4,No,25000,9:27:00 AM,African American,General Medicine,Not Admission,5.0,14,68
+862,68,Male,Hypertension,Medication and Counseling,2023-05-18,2023-07-19,Arunachal Pradesh,2023,62,No,Stable,4,No,1000,4:43:00 PM,African American,General Medicine,Not Admission,5.0,46,62
+863,45,Female,Appendicitis,Appendectomy,2025-07-27,2025-09-29,Andhra Pradesh,2025,64,No,Recovered,3,No,8000,5:49:00 PM,African American,General Medicine,Not Admission,5.0,25,64
+864,40,Male,Fractured Leg,Cast and Physical Therapy,2023-02-20,2023-04-25,Puducherry,2023,64,No,Recovered,4,No,3000,1:24:00 AM,Two or More Races,Orthopedics,Not Admission,5.0,35,64
+865,78,Female,Heart Attack,Cardiac Catheterization,2025-06-12,2025-08-17,West Bengal,2025,66,Yes,Stable,2,No,18000,7:08:00 AM,Native American/Alaska Native,General Practice,Not Admission,5.0,11,66
+866,25,Male,Allergic Reaction,Epinephrine Injection,2022-01-26,2022-03-26,Karnataka,2022,59,No,Recovered,5,Yes,100,9:12:00 AM,Two or More Races,Gastroenterology,Admission,5.0,37,59
+867,52,Female,Respiratory Infection,Antibiotics and Rest,2023-07-27,2023-09-25,Jammu & Kashmir,2023,60,No,Stable,4,No,800,7:44:00 AM,African American,General Medicine,Not Admission,4.0,22,60
+868,58,Male,Prostate Cancer,Radiation Therapy,2023-11-15,2024-01-21,Kerala,2023,67,No,Recovered,3,No,20000,12:18:00 PM,White,General Medicine,Not Admission,5.0,56,67
+869,32,Female,Childbirth,Delivery and Postnatal Care,2022-06-01,2022-08-01,Odisha,2022,61,No,Recovered,4,No,12000,7:34:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,14,61
+870,55,Male,Kidney Stones,Lithotripsy,2022-08-25,2022-10-26,Punjab,2022,62,No,Recovered,3,No,6000,10:33:00 AM,Declined to Identify,Renal,Admission,5.0,11,62
+871,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2022-11-24,2023-01-26,Odisha,2022,63,No,Stable,4,No,4000,3:47:00 AM,Declined to Identify,Neurology,Admission,10.0,31,63
+872,55,Female,Heart Disease,Angioplasty,2022-12-02,2023-02-04,Kerala,2022,64,Yes,Recovered,3,No,15000,11:17:00 AM,Pacific Islander,General Medicine,Admission,10.0,59,64
+873,62,Male,Diabetes,Insulin Therapy,2025-05-12,2025-07-13,Puducherry,2025,62,No,Stable,4,Yes,2000,6:44:00 AM,Native American/Alaska Native,General Practice,Not Admission,5.0,48,62
+874,35,Female,Fractured Arm,X-Ray and Splint,2022-10-08,2022-12-07,Maharastra,2022,60,Yes,Recovered,5,Yes,500,1:36:00 AM,White,General Medicine,Admission,5.0,43,60
+875,78,Male,Stroke,CT Scan and Medication,2023-08-24,2023-10-30,Mizoram,2023,67,No,Stable,2,No,10000,9:45:00 PM,White,General Medicine,Admission,5.0,37,67
+876,53,Female,Cancer,Surgery and Chemotherapy,2025-10-12,2025-12-20,Mizoram,2025,69,Yes,Recovered,4,Yes,25000,5:09:00 AM,African American,General Medicine,Not Admission,8.0,12,69
+877,72,Male,Hypertension,Medication and Counseling,2025-06-22,2025-08-24,Arunachal Pradesh,2025,63,No,Stable,4,Yes,1000,1:25:00 AM,Native American/Alaska Native,General Practice,Admission,5.0,47,63
+878,60,Female,Appendicitis,Appendectomy,2023-01-10,2023-03-16,Andhra Pradesh,2023,65,Yes,Recovered,3,Yes,8000,7:36:00 AM,White,General Medicine,Not Admission,5.0,44,65
+879,45,Male,Fractured Leg,Cast and Physical Therapy,2025-06-13,2025-08-17,Puducherry,2025,65,No,Recovered,4,No,3000,10:40:00 PM,Two or More Races,General Medicine,Not Admission,5.0,59,65
+880,75,Female,Heart Attack,Cardiac Catheterization,2023-01-22,2023-03-30,Jammu & Kashmir,2023,67,Yes,Stable,2,Yes,18000,7:09:00 AM,Asian,General Medicine,Admission,5.0,30,67
+881,28,Male,Allergic Reaction,Epinephrine Injection,2022-02-12,2022-04-13,Karnataka,2022,60,No,Recovered,5,No,100,5:11:00 AM,African American,General Medicine,Admission,5.0,29,60
+882,52,Female,Respiratory Infection,Antibiotics and Rest,2023-07-13,2023-09-12,Delhi,2023,61,No,Stable,4,No,800,7:42:00 AM,Asian,General Medicine,Not Admission,9.0,30,61
+883,67,Male,Prostate Cancer,Radiation Therapy,2024-09-28,2024-12-05,Delhi,2024,68,No,Recovered,3,No,20000,10:48:00 PM,Two or More Races,General Medicine,Not Admission,5.0,18,68
+884,35,Female,Childbirth,Delivery and Postnatal Care,2025-02-08,2025-04-11,Jharkhand,2025,62,No,Recovered,4,No,12000,2:26:00 PM,White,General Medicine,Admission,5.0,34,62
+885,50,Male,Kidney Stones,Lithotripsy,2024-08-04,2024-10-06,Rajasthan,2024,63,No,Recovered,3,No,6000,9:39:00 PM,Native American/Alaska Native,General Medicine,Not Admission,3.0,29,63
+886,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-09-22,2023-11-25,Tamil Nadu,2023,64,No,Stable,4,No,4000,11:27:00 AM,Declined to Identify,Renal,Admission,5.0,29,64
+887,48,Female,Heart Disease,Angioplasty,2024-05-25,2024-07-29,Tamil Nadu,2024,65,Yes,Recovered,4,No,15000,4:12:00 PM,Two or More Races,General Medicine,Not Admission,8.0,11,65
+888,65,Male,Diabetes,Insulin Therapy,2025-09-14,2025-11-16,Goa,2025,63,No,Stable,3,No,2000,10:32:00 PM,Pacific Islander,Orthopedics,Not Admission,5.0,41,63
+889,30,Female,Fractured Arm,X-Ray and Splint,2025-03-24,2025-05-24,Himachal Pradesh,2025,61,No,Recovered,5,Yes,500,11:35:00 AM,Two or More Races,Orthopedics,Not Admission,5.0,56,61
+890,70,Male,Stroke,CT Scan and Medication,2024-03-28,2024-06-04,Tripura,2024,68,Yes,Stable,2,No,10000,10:19:00 AM,Declined to Identify,General Medicine,Admission,5.0,31,68
+891,55,Female,Cancer,Surgery and Chemotherapy,2023-11-26,2024-02-04,Meghalaya,2023,70,No,Recovered,4,Yes,25000,2:56:00 AM,Two or More Races,Physiotherapy,Not Admission,5.0,46,70
+892,45,Female,Appendicitis,Appendectomy,2025-10-26,2025-12-31,Andhra Pradesh,2025,66,No,Recovered,3,No,8000,4:55:00 AM,White,General Medicine,Admission,5.0,39,66
+893,40,Male,Fractured Leg,Cast and Physical Therapy,2022-05-03,2022-07-08,Puducherry,2022,66,No,Recovered,4,No,3000,10:32:00 AM,Asian,Orthopedics,Admission,3.0,28,66
+894,78,Female,Heart Attack,Cardiac Catheterization,2023-01-28,2023-04-06,Kerala,2023,68,Yes,Stable,2,No,18000,4:49:00 AM,African American,General Medicine,Not Admission,1.0,40,68
+895,25,Male,Allergic Reaction,Epinephrine Injection,2022-04-29,2022-06-29,Karnataka,2022,61,No,Recovered,5,Yes,100,3:22:00 PM,Asian,Orthopedics,Not Admission,5.0,49,61
+896,52,Female,Respiratory Infection,Antibiotics and Rest,2025-08-18,2025-10-19,Delhi,2025,62,No,Stable,4,No,800,12:41:00 PM,Asian,General Practice,Not Admission,5.0,10,62
+897,58,Male,Prostate Cancer,Radiation Therapy,2024-02-16,2024-04-25,Delhi,2024,69,No,Recovered,3,No,20000,10:01:00 AM,Declined to Identify,Orthopedics,Not Admission,5.0,21,69
+898,32,Female,Childbirth,Delivery and Postnatal Care,2023-04-05,2023-06-07,Uttar Pradesh,2023,63,No,Recovered,4,No,12000,9:11:00 AM,White,General Medicine,Admission,3.0,20,63
+899,55,Male,Kidney Stones,Lithotripsy,2023-04-13,2023-06-16,Gujarat,2023,64,No,Recovered,3,No,6000,2:02:00 AM,Declined to Identify,Physiotherapy,Admission,9.0,11,64
+900,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-05-04,2025-07-08,Chandigarh,2025,65,No,Stable,4,No,4000,11:57:00 AM,African American,General Practice,Not Admission,5.0,60,65
+901,55,Female,Heart Disease,Angioplasty,2025-06-08,2025-08-13,Tamil Nadu,2025,66,Yes,Recovered,3,No,15000,5:46:00 AM,Native American/Alaska Native,General Practice,Admission,5.0,33,66
+902,62,Male,Diabetes,Insulin Therapy,2023-06-19,2023-08-22,Goa,2023,64,No,Stable,4,No,2000,4:06:00 PM,Declined to Identify,General Medicine,Admission,5.0,12,64
+903,35,Female,Fractured Arm,X-Ray and Splint,2024-11-30,2025-01-31,Maharastra,2024,62,Yes,Recovered,5,No,500,1:39:00 PM,African American,General Practice,Not Admission,5.0,55,62
+904,78,Male,Stroke,CT Scan and Medication,2022-10-17,2022-12-25,Tripura,2022,69,No,Stable,2,Yes,10000,5:40:00 PM,White,Orthopedics,Not Admission,5.0,55,69
+905,53,Female,Cancer,Surgery and Chemotherapy,2023-10-15,2023-12-25,Meghalaya,2023,71,Yes,Recovered,4,No,25000,5:39:00 AM,White,Renal,Admission,0.0,49,71
+906,72,Male,Hypertension,Medication and Counseling,2025-09-08,2025-11-12,Arunachal Pradesh,2025,65,No,Stable,4,No,1000,11:19:00 AM,White,General Medicine,Not Admission,5.0,43,65
+907,60,Female,Appendicitis,Appendectomy,2024-12-06,2025-02-11,Kerala,2024,67,Yes,Recovered,3,No,8000,9:58:00 PM,White,General Practice,Not Admission,5.0,34,67
+908,45,Male,Fractured Leg,Cast and Physical Therapy,2025-06-25,2025-08-31,Puducherry,2025,67,No,Recovered,4,No,3000,4:55:00 PM,Two or More Races,General Medicine,Admission,5.0,18,67
+909,75,Female,Heart Attack,Cardiac Catheterization,2022-08-27,2022-11-04,West Bengal,2022,69,Yes,Stable,2,No,18000,3:13:00 AM,White,Orthopedics,Not Admission,5.0,56,69
+910,28,Male,Allergic Reaction,Epinephrine Injection,2022-01-29,2022-04-01,Karnataka,2022,62,No,Recovered,5,Yes,100,5:59:00 PM,Two or More Races,General Medicine,Admission,5.0,53,62
+911,52,Female,Respiratory Infection,Antibiotics and Rest,2025-11-16,2026-01-18,Jammu & Kashmir,2025,63,No,Stable,4,Yes,800,3:00:00 AM,White,General Medicine,Not Admission,5.0,60,63
+912,67,Male,Prostate Cancer,Radiation Therapy,2023-02-26,2023-05-07,Delhi,2023,70,No,Recovered,3,Yes,20000,11:22:00 PM,White,Neurology,Not Admission,3.0,53,70
+913,35,Female,Childbirth,Delivery and Postnatal Care,2023-12-26,2024-02-28,Bihar,2023,64,No,Recovered,4,No,12000,10:49:00 PM,Two or More Races,Orthopedics,Not Admission,2.0,35,64
+914,50,Male,Kidney Stones,Lithotripsy,2025-05-03,2025-07-07,Haryana,2025,65,No,Recovered,3,Yes,6000,1:37:00 AM,Declined to Identify,General Practice,Admission,6.0,49,65
+915,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-05-19,2025-07-24,Chandigarh,2025,66,No,Stable,4,Yes,4000,4:22:00 AM,White,General Medicine,Not Admission,5.0,31,66
+916,48,Female,Heart Disease,Angioplasty,2023-04-23,2023-06-29,Kerala,2023,67,Yes,Recovered,4,Yes,15000,5:38:00 AM,White,Neurology,Admission,9.0,27,67
+917,65,Male,Diabetes,Insulin Therapy,2022-03-15,2022-05-19,Goa,2022,65,No,Stable,3,Yes,2000,5:12:00 PM,White,Renal,Not Admission,5.0,53,65
+918,30,Female,Fractured Arm,X-Ray and Splint,2024-03-25,2024-05-27,Himachal Pradesh,2024,63,No,Recovered,5,No,500,4:03:00 PM,African American,General Medicine,Admission,10.0,40,63
+919,70,Male,Stroke,CT Scan and Medication,2023-09-13,2023-11-22,Mizoram,2023,70,Yes,Stable,2,No,10000,6:40:00 PM,Two or More Races,Orthopedics,Not Admission,5.0,48,70
+920,55,Female,Cancer,Surgery and Chemotherapy,2022-02-08,2022-04-21,Assam,2022,72,No,Recovered,4,No,25000,1:33:00 AM,Pacific Islander,General Medicine,Admission,5.0,14,72
+921,68,Male,Hypertension,Medication and Counseling,2024-10-16,2024-12-21,Goa,2024,66,No,Stable,4,No,1000,12:57:00 PM,Asian,Orthopedics,Not Admission,4.0,60,66
+922,45,Female,Appendicitis,Appendectomy,2022-12-15,2023-02-21,Karnataka,2022,68,No,Recovered,3,Yes,8000,9:56:00 AM,Two or More Races,General Medicine,Not Admission,5.0,27,68
+923,40,Male,Fractured Leg,Cast and Physical Therapy,2022-06-10,2022-08-17,Gujarat,2022,68,No,Recovered,4,Yes,3000,1:28:00 PM,African American,General Medicine,Not Admission,5.0,21,68
+924,78,Female,Heart Attack,Cardiac Catheterization,2025-03-13,2025-05-22,Kerala,2025,70,Yes,Stable,2,No,18000,7:39:00 AM,African American,General Medicine,Not Admission,5.0,51,70
+925,25,Male,Allergic Reaction,Epinephrine Injection,2024-06-30,2024-09-01,Karnataka,2024,63,No,Recovered,5,No,100,1:21:00 PM,African American,General Medicine,Admission,5.0,56,63
+926,52,Female,Respiratory Infection,Antibiotics and Rest,2024-11-07,2025-01-10,Delhi,2024,64,No,Stable,4,No,800,4:10:00 PM,Declined to Identify,Orthopedics,Admission,4.0,25,64
+927,58,Male,Prostate Cancer,Radiation Therapy,2023-03-07,2023-05-17,Delhi,2023,71,No,Recovered,3,No,20000,2:19:00 AM,African American,General Medicine,Admission,5.0,11,71
+928,32,Female,Childbirth,Delivery and Postnatal Care,2024-05-17,2024-07-21,Rajasthan,2024,65,No,Recovered,4,Yes,12000,9:57:00 AM,White,General Practice,Admission,5.0,19,65
+929,55,Male,Kidney Stones,Lithotripsy,2023-11-21,2024-01-26,Haryana,2023,66,No,Recovered,3,No,6000,10:13:00 PM,White,General Practice,Admission,5.0,58,66
+930,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2023-02-19,2023-04-27,Odisha,2023,67,No,Stable,4,Yes,4000,4:09:00 PM,Asian,General Practice,Admission,5.0,49,67
+931,55,Female,Heart Disease,Angioplasty,2024-12-15,2025-02-21,Tamil Nadu,2024,68,Yes,Recovered,3,No,15000,6:30:00 PM,African American,General Medicine,Admission,0.0,23,68
+932,62,Male,Diabetes,Insulin Therapy,2025-12-21,2026-02-25,Tamil Nadu,2025,66,No,Stable,4,No,2000,5:04:00 PM,Pacific Islander,General Medicine,Admission,10.0,28,66
+933,35,Female,Fractured Arm,X-Ray and Splint,2024-08-05,2024-10-08,Himachal Pradesh,2024,64,Yes,Recovered,5,No,500,9:02:00 AM,African American,Physiotherapy,Admission,5.0,44,64
+934,78,Male,Stroke,CT Scan and Medication,2023-02-04,2023-04-16,Mizoram,2023,71,No,Stable,2,No,10000,11:00:00 AM,Declined to Identify,General Medicine,Not Admission,5.0,43,71
+935,53,Female,Cancer,Surgery and Chemotherapy,2022-12-14,2023-02-25,Meghalaya,2022,73,Yes,Recovered,4,Yes,25000,5:48:00 PM,White,Neurology,Admission,5.0,11,73
+936,72,Male,Hypertension,Medication and Counseling,2024-04-07,2024-06-13,Punjab,2024,67,No,Stable,4,No,1000,6:05:00 PM,Pacific Islander,General Medicine,Admission,5.0,21,67
+937,60,Female,Appendicitis,Appendectomy,2023-07-06,2023-09-13,Karnataka,2023,69,Yes,Recovered,3,No,8000,11:29:00 AM,White,General Medicine,Admission,5.0,15,69
+938,45,Male,Fractured Leg,Cast and Physical Therapy,2022-01-01,2022-03-11,Gujarat,2022,69,No,Recovered,4,No,3000,1:38:00 AM,Pacific Islander,General Medicine,Admission,5.0,13,69
+939,75,Female,Heart Attack,Cardiac Catheterization,2023-01-05,2023-03-17,West Bengal,2023,71,Yes,Stable,2,Yes,18000,4:52:00 AM,White,General Medicine,Admission,5.0,48,71
+940,28,Male,Allergic Reaction,Epinephrine Injection,2022-01-07,2022-03-12,Madhya Pradesh,2022,64,No,Recovered,5,No,100,3:52:00 AM,African American,General Practice,Admission,10.0,19,64
+941,52,Female,Respiratory Infection,Antibiotics and Rest,2024-01-12,2024-03-17,Jammu & Kashmir,2024,65,No,Stable,4,No,800,11:08:00 PM,White,General Medicine,Not Admission,5.0,22,65
+942,67,Male,Prostate Cancer,Radiation Therapy,2024-11-10,2025-01-21,Kerala,2024,72,No,Recovered,3,Yes,20000,3:14:00 AM,African American,Cardiology,Not Admission,5.0,51,72
+943,35,Female,Childbirth,Delivery and Postnatal Care,2023-11-17,2024-01-22,Bihar,2023,66,No,Recovered,4,No,12000,12:10:00 AM,African American,General Medicine,Admission,2.0,28,66
+944,50,Male,Kidney Stones,Lithotripsy,2025-12-04,2026-02-09,Gujarat,2025,67,No,Recovered,3,Yes,6000,7:42:00 AM,Pacific Islander,General Medicine,Not Admission,7.0,19,67
+945,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2025-04-09,2025-06-16,Chandigarh,2025,68,No,Stable,4,No,4000,5:26:00 PM,Two or More Races,General Practice,Not Admission,5.0,15,68
+946,48,Female,Heart Disease,Angioplasty,2022-05-20,2022-07-28,Kerala,2022,69,Yes,Recovered,4,Yes,15000,4:04:00 AM,Two or More Races,Gastroenterology,Not Admission,5.0,43,69
+947,65,Male,Diabetes,Insulin Therapy,2024-05-26,2024-08-01,Kerala,2024,67,No,Stable,3,No,2000,10:50:00 AM,African American,Physiotherapy,Not Admission,2.0,50,67
+948,30,Female,Fractured Arm,X-Ray and Splint,2022-05-13,2022-07-17,Maharastra,2022,65,No,Recovered,5,Yes,500,1:46:00 AM,African American,Physiotherapy,Admission,5.0,37,65
+949,70,Male,Stroke,CT Scan and Medication,2024-04-11,2024-06-22,Manipur,2024,72,Yes,Stable,2,No,10000,3:43:00 AM,African American,General Medicine,Not Admission,5.0,17,72
+950,55,Female,Cancer,Surgery and Chemotherapy,2023-01-06,2023-03-21,Meghalaya,2023,74,No,Recovered,4,No,25000,7:13:00 AM,Two or More Races,General Medicine,Not Admission,5.0,23,74
+951,68,Male,Hypertension,Medication and Counseling,2022-05-05,2022-07-12,Sikkim,2022,68,No,Stable,4,Yes,1000,1:04:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,45,68
+952,40,Male,Fractured Leg,Cast and Physical Therapy,2022-08-10,2022-10-19,Gujarat,2022,70,No,Recovered,4,No,3000,10:15:00 PM,White,General Medicine,Not Admission,5.0,60,70
+953,78,Female,Heart Attack,Cardiac Catheterization,2022-10-17,2022-12-28,Punjab,2022,72,Yes,Stable,2,No,18000,3:47:00 PM,African American,General Medicine,Not Admission,5.0,31,72
+954,25,Male,Allergic Reaction,Epinephrine Injection,2022-10-29,2023-01-02,Karnataka,2022,65,No,Recovered,5,Yes,100,10:35:00 PM,Two or More Races,General Practice,Admission,5.0,49,65
+955,52,Female,Respiratory Infection,Antibiotics and Rest,2022-04-22,2022-06-27,Jammu & Kashmir,2022,66,No,Stable,4,No,800,4:26:00 PM,Declined to Identify,Gastroenterology,Admission,5.0,33,66
+956,58,Male,Prostate Cancer,Radiation Therapy,2025-04-24,2025-07-06,Kerala,2025,73,No,Recovered,3,Yes,20000,12:48:00 AM,Two or More Races,General Medicine,Admission,7.0,56,73
+957,32,Female,Childbirth,Delivery and Postnatal Care,2024-05-12,2024-07-18,Bihar,2024,67,No,Recovered,4,No,12000,5:13:00 PM,Two or More Races,General Medicine,Not Admission,5.0,29,67
+958,55,Male,Kidney Stones,Lithotripsy,2022-06-05,2022-08-12,Haryana,2022,68,No,Recovered,3,No,6000,5:30:00 PM,White,Orthopedics,Not Admission,7.0,18,68
+959,65,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-10-09,2024-12-17,Chandigarh,2024,69,No,Stable,4,No,4000,2:28:00 AM,African American,General Medicine,Not Admission,5.0,38,69
+960,55,Female,Heart Disease,Angioplasty,2023-11-21,2024-01-30,Tamil Nadu,2023,70,Yes,Recovered,3,No,15000,4:33:00 AM,Two or More Races,General Medicine,Not Admission,5.0,56,70
+961,62,Male,Diabetes,Insulin Therapy,2024-07-22,2024-09-28,Kerala,2024,68,No,Stable,4,No,2000,11:28:00 PM,White,Orthopedics,Not Admission,5.0,41,68
+962,35,Female,Fractured Arm,X-Ray and Splint,2024-12-25,2025-03-01,Maharastra,2024,66,Yes,Recovered,5,Yes,500,8:07:00 PM,Asian,General Medicine,Not Admission,5.0,11,66
+963,78,Male,Stroke,CT Scan and Medication,2023-08-30,2023-11-11,Manipur,2023,73,No,Stable,2,No,10000,11:07:00 PM,White,Cardiology,Not Admission,4.0,32,73
+964,53,Female,Cancer,Surgery and Chemotherapy,2025-03-05,2025-05-19,Meghalaya,2025,75,Yes,Recovered,4,Yes,25000,1:13:00 AM,Asian,Orthopedics,Not Admission,5.0,59,75
+965,72,Male,Hypertension,Medication and Counseling,2023-02-20,2023-04-30,Arunachal Pradesh,2023,69,No,Stable,4,No,1000,10:41:00 PM,White,General Practice,Admission,5.0,50,69
+966,60,Female,Appendicitis,Appendectomy,2024-02-09,2024-04-20,Karnataka,2024,71,Yes,Recovered,3,No,8000,7:47:00 PM,African American,General Practice,Not Admission,5.0,16,71
+967,45,Male,Fractured Leg,Cast and Physical Therapy,2025-04-16,2025-06-26,Puducherry,2025,71,No,Recovered,4,Yes,3000,1:32:00 AM,African American,General Practice,Not Admission,5.0,10,71
+968,75,Female,Heart Attack,Cardiac Catheterization,2023-02-25,2023-05-09,West Bengal,2023,73,Yes,Stable,2,No,18000,1:28:00 AM,African American,Orthopedics,Not Admission,1.0,18,73
+969,28,Male,Allergic Reaction,Epinephrine Injection,2024-05-10,2024-07-16,Karnataka,2024,67,No,Recovered,5,No,100,2:18:00 PM,Declined to Identify,General Medicine,Admission,5.0,45,67
+970,52,Female,Respiratory Infection,Antibiotics and Rest,2024-03-13,2024-05-20,Jammu & Kashmir,2024,68,No,Stable,4,Yes,800,11:42:00 AM,Asian,Gastroenterology,Not Admission,5.0,48,68
+971,67,Male,Prostate Cancer,Radiation Therapy,2022-09-23,2022-12-06,Delhi,2022,74,No,Recovered,3,No,20000,9:38:00 AM,Two or More Races,General Practice,Admission,0.0,41,74
+972,35,Female,Childbirth,Delivery and Postnatal Care,2025-07-10,2025-09-16,Bihar,2025,68,No,Recovered,4,Yes,12000,8:18:00 AM,White,General Medicine,Not Admission,5.0,21,68
+973,50,Male,Kidney Stones,Lithotripsy,2022-05-01,2022-07-09,Rajasthan,2022,69,No,Recovered,3,No,6000,11:59:00 AM,Two or More Races,General Practice,Admission,7.0,21,69
+974,60,Female,Osteoarthritis,Physical Therapy and Pain Management,2024-03-27,2024-06-05,Chandigarh,2024,70,No,Stable,4,Yes,4000,2:29:00 PM,White,General Medicine,Admission,4.0,48,70
+975,48,Female,Heart Disease,Angioplasty,2022-02-21,2022-05-03,Punjab,2022,71,Yes,Recovered,4,No,15000,4:48:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,43,71
+976,65,Male,Diabetes,Insulin Therapy,2024-10-22,2024-12-30,Kerala,2024,69,No,Stable,3,No,2000,8:19:00 PM,White,Orthopedics,Admission,5.0,60,69
+977,30,Female,Fractured Arm,X-Ray and Splint,2022-04-14,2022-06-20,Himachal Pradesh,2022,67,No,Recovered,5,Yes,500,5:43:00 AM,White,General Practice,Not Admission,5.0,54,67
+978,70,Male,Stroke,CT Scan and Medication,2023-06-03,2023-08-16,Mizoram,2023,74,Yes,Stable,2,No,10000,10:54:00 AM,Two or More Races,General Medicine,Not Admission,5.0,21,74
+979,55,Female,Cancer,Surgery and Chemotherapy,2022-08-23,2022-11-07,Assam,2022,76,No,Recovered,4,Yes,25000,10:25:00 AM,Pacific Islander,General Medicine,Not Admission,5.0,14,76
+980,68,Male,Hypertension,Medication and Counseling,2023-02-28,2023-05-09,Sikkim,2023,70,No,Stable,4,Yes,1000,6:27:00 PM,African American,General Practice,Admission,5.0,34,70
+981,45,Female,Appendicitis,Appendectomy,2024-02-28,2024-05-10,Andhra Pradesh,2024,72,No,Recovered,3,No,8000,8:13:00 PM,White,General Practice,Admission,5.0,34,72
+982,40,Male,Fractured Leg,Cast and Physical Therapy,2025-02-20,2025-05-03,Puducherry,2025,72,No,Recovered,4,No,3000,5:39:00 AM,White,Orthopedics,Not Admission,5.0,54,72
+983,78,Female,Heart Attack,Cardiac Catheterization,2024-09-07,2024-11-20,Punjab,2024,74,Yes,Stable,2,Yes,18000,3:20:00 AM,Two or More Races,General Medicine,Not Admission,5.0,45,74
+984,25,Male,Allergic Reaction,Epinephrine Injection,2022-11-30,2023-02-06,Kerala,2022,68,No,Recovered,5,No,100,1:01:00 AM,Asian,Cardiology,Admission,5.0,19,68
